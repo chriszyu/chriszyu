@@ -1,36 +1,54 @@
-<!-- First draft. Keep this Markdown editable; the hero can become an SVG later. -->
+<!-- The card is editable Markdown. Keep the art separate from the copy for a future SVG. -->
 
-```text
-        .-'''''''-.
-     .-'###########'-.
-   .'#################'.
-  /#####################\
- |#######################|
-|##########.---.##########|
-|==========( O )==========|
-|          '---'          |
- |                       |
-  \                     /
-   '.                 .'
-     '-.___________.-'
-```
+<h1 align="center">Chris Z. Yu</h1>
+<p align="center"><strong>Designer. Builder. Tinkerer.</strong></p>
 
-# Lore
+<pre align="center">
+        .-'''''''-.        
+     .-'###########'-.     
+  + /#################\ +  
+   /###################\   
+  |########.---.########|  
+  |=======(  O  )=======|  
+  |        '---'        |  
+   \                   /   
+  * '.               .' *  
+      '-._________.-'      
+</pre>
 
-**Designer. Builder. Tinkerer.**
+### Lore
 
-My experience spans cybersecurity, workflow automation, enterprise software, and AI agents. In my spare time I build tools to optimize my craft, digital art, and silly games.
+I trained in architecture. Now I design tools that help people investigate security threats, automate workflows, and build AI agents. I still spend a lot of time figuring out where people get lost.
 
-**Experience:** Docusign · Arista Networks · Smartsheet · Bank of America
+In my spare time, I build tools for designers, make digital art, and sneak silly games into serious places.
+
+**XP** &nbsp; Docusign · Arista Networks · Smartsheet · Bank of America
+
+### Passives
+
+**Muscle Memory** · *Stacks across projects*  
+I built a design harness that remembers what I changed and why. When I start a new prototype, my AI tools can draw on past critiques, even if I switch models.
+
+**Déjà Vu**  
+The second time I do a repetitive task, there’s a chance I’ll spend the weekend automating it.
+
+### Active abilities
+
+**[Find the Plot](https://github.com/chriszyu/design-storytelling)**  
+Shuffle research, screenshots, and meeting notes. Reveal the decision that changed the project. Build the story around it.
+
+**[Spot the Difference](https://github.com/chriszyu/ux-redesign-video-skill)**  
+Choose two versions of a design. Animate the changes so everyone can see what moved, what disappeared, and what’s new.
+
+<details>
+<summary><strong>Unlock side quest</strong></summary>
+
+> “It’s just a password screen. How long could it take?”
+
+Somewhere along the way, I built a game of Brick Breaker into the password screen of my portfolio deck.
+
+</details>
+
+---
 
 [Portfolio](https://chriszyu.com) · [LinkedIn](https://www.linkedin.com/in/chriszyu/)
-
-## Passives
-
-**My expertise compounds. So does my tooling.**
-
-I'm an AI-native product designer. AI is embedded throughout my workflow, from research and exploration to prototyping, critique, and implementation.
-
-I don't just bring my experience to a team. I bring an evolving design practice: a personal design harness that learns from my decisions, feedback, and experiments. It captures what works, carries that knowledge forward, and gets sharper with every project.
-
-The goal isn't simply to produce more. It's to make better design decisions with less friction and more time for craft.
