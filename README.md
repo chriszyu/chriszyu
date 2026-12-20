@@ -15,17 +15,17 @@
      '-.___________.-'
 ```
 
-# Chris Z. Yu
+# Lore
 
-**Designer. Systems thinker. Tinkerer.**
+**Designer. Builder. Tinkerer.**
 
-I design complex products and make them feel simple. My experience spans cybersecurity, workflow automation, enterprise software, and AI agents.
+My experience spans cybersecurity, workflow automation, enterprise software, and AI agents. In my spare time I build tools to optimize my craft, digital art, and silly games.
 
-**Experience:** DocuSign · Arista Networks · Smartsheet · Bank of America
+**Experience:** Docusign · Arista Networks · Smartsheet · Bank of America
 
 [Portfolio](https://chriszyu.com) · [LinkedIn](https://www.linkedin.com/in/chriszyu/)
 
-## Why Chris?
+## Passives
 
 **My expertise compounds. So does my tooling.**
 
@@ -34,17 +34,3 @@ I'm an AI-native product designer. AI is embedded throughout my workflow, from r
 I don't just bring my experience to a team. I bring an evolving design practice: a personal design harness that learns from my decisions, feedback, and experiments. It captures what works, carries that knowledge forward, and gets sharper with every project.
 
 The goal isn't simply to produce more. It's to make better design decisions with less friction and more time for craft.
-
-## Principles
-
-- Function over form.
-- Clarity over consistency.
-- Play is design.
-
-## The workbench
-
-Where I explore the intersection of design, engineering, and AI.
-
-- Design harnesses and AI-native workflows
-- Creative coding and interactive experiments
-- Tools that make complex work feel simple
