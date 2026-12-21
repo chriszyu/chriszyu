@@ -289,51 +289,48 @@
 </g>
 <rect class="line" x="15" y="80" width="330" height="338" fill="url(#halftone)"/>
 <path class="ink" d="M11.5 76.5h7v7h-7ZM341.5 76.5h7v7h-7ZM11.5 414.5h7v7h-7ZM341.5 414.5h7v7h-7Z"/>
-<g id="blue-agent" transform="translate(55 210) scale(.7)">
+<!-- Both faeries use the portrait scale and its approximate 7.5-unit pixel grid. -->
+<g id="blue-agent" transform="translate(55 210) scale(0.62)">
   <g class="blue-familiar">
-    <circle class="aura" fill="url(#blue-halo)" r="39"/>
-    <g shape-rendering="crispEdges" fill="#254a70" transform="scale(3) translate(-.5 -.5)">
-      <g class="wings-up">
-        <path d="M-8-6h3v1h2v1h1v1h1v4h-5v-1h-1v-2h-1ZM9-6H6v1H4v1H3v1H2v4h5v-1h1v-2h1Z"/>
-        <path fill="white" d="M-7-5h2v1h2v1h1v3h-3v-1h-1v-1h-1ZM8-5H6v1H4v1H3v3h3v-1h1v-1h1Z"/>
-        <path fill="#c7f9ff" d="M-6-3h1v1h2v2h-2v-1h-1ZM7-3H6v1H4v2h2v-1h1Z"/>
+    <circle class="aura" fill="url(#blue-halo)" r="48"/>
+    <g shape-rendering="crispEdges" fill="#294669" transform="scale(7.5) translate(-.5 -.5)">
+      <g class="wings-up" fill="#4095c2">
+        <path d="M-5-5h2v1h1v1h1v4h-2v-1h-1v-2h-1ZM6-5H4v1H3v1H2v4h2v-1h1v-2h1Z"/>
+        <path fill="#d8faff" d="M-4-4h1v1h1v3h-1v-2h-1ZM5-4H4v1H3v3h1v-2h1Z"/>
+        <path fill="white" d="M-4-4h1v1h1v1h-2ZM5-4H4v1H3v1h2Z"/>
       </g>
-      <g class="wings-out">
-        <path d="M-9-2h6v1h1v3h-5v-1h-1V0h-1ZM10-2H4v1H3v3h5v-1h1V0h1Z"/>
-        <path fill="white" d="M-8-1h5v2h-4V0h-1ZM9-1H4v2h4V0h1Z"/>
+      <g class="wings-out" fill="#4095c2">
+        <path d="M-5-2h4v4h-2V1h-1V0h-1ZM6-2H2v4h2V1h1V0h1Z"/>
+        <path fill="#d8faff" d="M-5-1h3v2h-1V0h-2ZM6-1H3v2h1V0h2Z"/>
+        <path fill="white" d="M-5-1h2v1h-2ZM6-1H4v1h2Z"/>
       </g>
-      <path d="M-5 0h3v3h-4V1h1ZM6 0H3v3h4V1H6Z"/>
-      <path fill="#c7f9ff" d="M-5 1h2v1h-2ZM6 1H4v1h2Z"/>
-      <path d="M-1-3h3v1h1v1h1v3H3v1H2v1h-3V3h-1V2h-1v-3h1v-1h1Z"/>
-      <path fill="#329aca" d="M-1-2h3v1h1v3H2v1h-3V2h-1v-3h1Z"/>
-      <path fill="#79e5ff" d="M-1-2h3v1h1v2H2v1h-3v-1h-1v-2h1Z"/>
-      <path fill="#c7f9ff" d="M-1-2h2v1h1v2h-3v-1h-1v-1h1Z"/>
-      <path fill="white" d="M-1-1h2v2h-2Z"/>
-      <path fill="#329aca" d="M-6 5h1v1h-1ZM4-8h1v1H4ZM8 3h1v1h1v1H9v1H8V5H7V4h1Z"/>
+      <path d="M-1-2h3v1h1v3H2v1h-3V2h-1v-3h1Z"/>
+      <path fill="#4095c2" d="M-1-1h3v3h-3Z"/>
+      <path fill="#88e6ff" d="M-1-1h3v2H1v1h-2Z"/>
+      <path fill="#d8faff" d="M-1-1h2v3h-2Z"/>
+      <path fill="white" d="M0-1h1v2H0ZM-1 0h3v1h-3Z"/>
     </g>
   </g>
 </g>
-<g id="amber-agent" transform="translate(303 149) scale(.7)">
+<g id="amber-agent" transform="translate(303 149) scale(0.62)">
   <g class="amber-familiar">
-    <circle class="aura" fill="url(#amber-halo)" r="39"/>
-    <g shape-rendering="crispEdges" fill="#773e26" transform="scale(3) translate(-.5 -.5)">
-      <g class="wings-up">
-        <path d="M-8-6h3v1h2v1h1v1h1v4h-5v-1h-1v-2h-1ZM9-6H6v1H4v1H3v1H2v4h5v-1h1v-2h1Z"/>
-        <path fill="white" d="M-7-5h2v1h2v1h1v3h-3v-1h-1v-1h-1ZM8-5H6v1H4v1H3v3h3v-1h1v-1h1Z"/>
-        <path fill="#fff1a5" d="M-6-3h1v1h2v2h-2v-1h-1ZM7-3H6v1H4v2h2v-1h1Z"/>
+    <circle class="aura" fill="url(#amber-halo)" r="48"/>
+    <g shape-rendering="crispEdges" fill="#75402a" transform="scale(7.5) translate(-.5 -.5)">
+      <g class="wings-up" fill="#d3832c">
+        <path d="M-5-5h2v1h1v1h1v4h-2v-1h-1v-2h-1ZM6-5H4v1H3v1H2v4h2v-1h1v-2h1Z"/>
+        <path fill="#fff5bf" d="M-4-4h1v1h1v3h-1v-2h-1ZM5-4H4v1H3v3h1v-2h1Z"/>
+        <path fill="white" d="M-4-4h1v1h1v1h-2ZM5-4H4v1H3v1h2Z"/>
       </g>
-      <g class="wings-out">
-        <path d="M-9-2h6v1h1v3h-5v-1h-1V0h-1ZM10-2H4v1H3v3h5v-1h1V0h1Z"/>
-        <path fill="white" d="M-8-1h5v2h-4V0h-1ZM9-1H4v2h4V0h1Z"/>
+      <g class="wings-out" fill="#d3832c">
+        <path d="M-5-2h4v4h-2V1h-1V0h-1ZM6-2H2v4h2V1h1V0h1Z"/>
+        <path fill="#fff5bf" d="M-5-1h3v2h-1V0h-2ZM6-1H3v2h1V0h2Z"/>
+        <path fill="white" d="M-5-1h2v1h-2ZM6-1H4v1h2Z"/>
       </g>
-      <path d="M-5 0h3v3h-4V1h1ZM6 0H3v3h4V1H6Z"/>
-      <path fill="#fff1a5" d="M-5 1h2v1h-2ZM6 1H4v1h2Z"/>
-      <path d="M-1-3h3v1h1v1h1v3H3v1H2v1h-3V3h-1V2h-1v-3h1v-1h1Z"/>
-      <path fill="#d6822d" d="M-1-2h3v1h1v3H2v1h-3V2h-1v-3h1Z"/>
-      <path fill="#ffcb52" d="M-1-2h3v1h1v2H2v1h-3v-1h-1v-2h1Z"/>
-      <path fill="#fff1a5" d="M-1-2h2v1h1v2h-3v-1h-1v-1h1Z"/>
-      <path fill="white" d="M-1-1h2v2h-2Z"/>
-      <path fill="#d6822d" d="M-6 5h1v1h-1ZM4-8h1v1H4ZM8 3h1v1h1v1H9v1H8V5H7V4h1Z"/>
+      <path d="M-1-2h3v1h1v3H2v1h-3V2h-1v-3h1Z"/>
+      <path fill="#d3832c" d="M-1-1h3v3h-3Z"/>
+      <path fill="#ffca55" d="M-1-1h3v2H1v1h-2Z"/>
+      <path fill="#fff5bf" d="M-1-1h2v3h-2Z"/>
+      <path fill="white" d="M0-1h1v2H0ZM-1 0h3v1h-3Z"/>
     </g>
   </g>
 </g>
