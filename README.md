@@ -1,14 +1,12 @@
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/pixelmancer-mobile.svg">
-  <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu the Pixelmancer, illustrated with a quill, a scroll, and two pixel-art faeries representing AI agents. His background and skills are also available as text below.">
+  <img src="./assets/pixelmancer.svg" width="100%" alt="Pixelmancer Chris Yu [SSR], illustrated with a quill, a scroll, and two pixel-art faeries representing AI agents. His background and skills are also available as text below.">
 </picture> 
 
 <details>
 <summary><strong>[ Read the profile as text ]</strong></summary>
 
-### Chris Yu
-
-the Pixelmancer
+### Pixelmancer Chris Yu [SSR]
 
 Chris is a product design leader who still builds. He hones his craft by coding prototypes & design tools.
 
