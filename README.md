@@ -1,36 +1,44 @@
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/pixelmancer-mobile.svg">
-  <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu the Pixelmancer, a design engineer with a quill and scroll. Open the text version below for his background and four abilities.">
+  <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu, product designer and design engineer, illustrated with a quill and scroll. His background and skills are also available as text below.">
 </picture>
-
-`CLASS: PIXELMANCER` · `SUBCLASS: DESIGN ENGINEER`
 
 [Portfolio](https://chriszyu.com) · [LinkedIn](https://www.linkedin.com/in/chriszyu/) · [Design Storytelling](https://github.com/chriszyu/design-storytelling) · [Blueprint Morph](https://github.com/chriszyu/ux-redesign-video-skill)
 
 <details>
-<summary><strong>Read the character card as text</strong></summary>
+<summary><strong>Read the profile as text</strong></summary>
 
-### Lore
+### Chris Yu
+
+Product Designer & Design Engineer
 
 Chris trained in architecture. Now he designs security tools, workflows, and AI agents. His first question hasn’t changed. Where do people get lost?
 
-**XP**　Docusign · Arista Networks · Smartsheet · Bank of America
+**Experience**　Docusign · Arista Networks · Smartsheet · Bank of America
 
-### Passive Abilities
+### Skills
 
-**Design Engine** — His AI tools gain +1 judgment per critique. Stacks forever.
+**Workflow design**  
+Finds where work stalls between teams and removes extra steps.
 
-**Déjà Vu** — Repeat a task twice. Lose a Saturday. Gain a shortcut.
+---
 
-### Active Abilities
+**Design leadership**  
+Helps teams decide what to build, what to cut, and why.
 
-**Untangle** — Remove a step from a workflow. If no one misses it, play again.
+---
 
-**Find the Plot** — Shuffle the notes. Draw the decision that changed the story.
+**Prototyping in code**  
+Builds the part everyone’s debating so they can try it.
+
+---
+
+**AI tools for designers**  
+Turns past design critiques into checks for the next draft.
 
 </details>
 
-### Current Side Quests
+### Just for Fun
 
 **Unnecessary Features**
 
