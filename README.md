@@ -1,23 +1,11 @@
-# Chris Yu
-
-**Designer. Builder. Tinkerer.**
+[![Chris Yu — Designer. Builder. Tinkerer. Pixelmancer character card with a quill and scroll.](./assets/pixelmancer.svg)](./assets/pixelmancer.svg)
 
 `CLASS: PIXELMANCER` · `SUBCLASS: DESIGN ENGINEER`
 
-<pre align="center">
-          +           .
-               ▪
-         ╭───────────╮
-         │           │
-         │  ■     ■  │
-         │     ▿     │
-         ╰─────┬─────╯
-           ╭───┴───╮
-       ────┤ ▪ ▫ ▪ ├────
-           ╰───────╯
-             ╱   ╲
-            ▔     ▔
-</pre>
+[Portfolio](https://chriszyu.com) · [LinkedIn](https://www.linkedin.com/in/chriszyu/) · [Design Storytelling](https://github.com/chriszyu/design-storytelling) · [Blueprint Morph](https://github.com/chriszyu/ux-redesign-video-skill)
+
+<details>
+<summary><strong>Read the character card as text</strong></summary>
 
 ### Lore
 
@@ -73,6 +61,8 @@ An agent skill that turns complex design work into clear, compelling stories.
 
 An agent skill that transforms static before-and-after designs into animated visual narratives.
 
+</details>
+
 ### Current Side Quests
 
 **Unnecessary Features**
@@ -84,6 +74,3 @@ Somewhere along the way, Chris built a game of Brick Breaker into the password s
 **Creative Mode**
 
 An ongoing collection of digital art, creative coding, AI experiments, and things that exist simply because they were fun to make.
-
-
-[Portfolio](https://chriszyu.com) · [LinkedIn](https://www.linkedin.com/in/chriszyu/)
