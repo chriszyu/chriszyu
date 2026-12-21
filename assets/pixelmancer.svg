@@ -1,0 +1,292 @@
+<svg width="1344" height="756" viewBox="0 0 1344 756" xmlns="http://www.w3.org/2000/svg"><title>Chris Yu · Pixelmancer</title>
+<desc>Chris Yu, designer, builder and tinkerer. Pixelmancer, Design Engineer. A pixel artist with a quill and scroll stands beside his lore, abilities and equipment.</desc>
+<!-- All art is vector. The rules below animate groups, leaving the original path transforms intact. -->
+<style>
+  text { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-variant-ligatures:none }
+  #Name-8 { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif }
+  #magic { fill:#AE6819 }
+  .ice { fill:#416488 }
+  #sleep { opacity:0 }
+  @media (prefers-color-scheme:dark) {
+    #paper { fill:#0d1117 }
+    text, [id^="Corner-"] { fill:#f0f4f8 }
+    [id^="Outline-"], [id^="Rule-"][stroke="#191919"] { stroke:#c9d1d9 }
+    [id^="Rule-"][stroke="#747474"] { stroke:#65717e }
+    [id^="Halftone-"] { stroke:#515e6b }
+    [id^="Icon-"] path[fill="none"] { stroke:#dee8f1 }
+    #magic { fill:#ffd480 }
+    .ice { fill:#8fbfe4 }
+    #Cast-shadow-12 { fill:#343e4b }
+    #Silhouette-14, #Head-outline-36, #Feather-silhouette-69 { stroke:#98aaba; stroke-width:1.5 }
+  }
+  @keyframes idle { 0%,100% {transform:translateY(0)} 45%,55% {transform:translateY(-5px)} }
+  @keyframes read { 0%,40%,100% {transform:translate(0,0)} 49%,66% {transform:translate(4px,2px)} 77%,86% {transform:translate(-3px,0)} }
+  @keyframes blink { 0%,25%,27%,76%,78%,100% {opacity:1} 26%,77% {opacity:0} }
+  @keyframes lids { 0%,25%,27%,76%,78%,100% {opacity:0} 26%,77% {opacity:1} }
+  @keyframes quill { 0%,50%,100% {transform:rotate(0)} 12%,21% {transform:rotate(3deg)} 28% {transform:rotate(1deg)} 34% {transform:rotate(2deg)} }
+  @keyframes parchment { 0%,40%,100% {transform:translateY(0)} 49%,64% {transform:translateY(-6px)} }
+  @keyframes mote {
+    0%,82%,100% {opacity:0; transform:translate(0,10px) scale(.4)}
+    18% {opacity:.85; transform:translate(0,0) scale(1)}
+    38% {opacity:1; transform:translate(6px,-8px) scale(1)}
+    65% {opacity:.45; transform:translate(6px,-19px) scale(.55)}
+  }
+  @keyframes trace { from {stroke-dashoffset:2400} to {stroke-dashoffset:0} }
+  @keyframes screen { 0%,100% {opacity:1} 50% {opacity:.62} }
+  @keyframes turn { 0%,73% {transform:rotate(0)} 100% {transform:rotate(90deg)} }
+  @keyframes charge { 0%,76%,100% {transform:scale(1)} 82%,88% {transform:scale(1.24)} }
+  @media (prefers-reduced-motion:no-preference) {
+    #Portrait-35 {animation:idle 3.6s steps(5) infinite}
+    #eyes-open {animation:blink 7.2s steps(1,end) infinite}
+    #sleep {animation:lids 7.2s steps(1,end) infinite}
+    #gaze {animation:read 7.2s steps(3) infinite}
+    #Quill-68 {transform-origin:132px 493px; animation:quill 7.2s steps(5) infinite}
+    #Scroll-55 {animation:parchment 7.2s steps(4) infinite}
+    #magic path {transform-box:fill-box;transform-origin:center;animation:mote 3.6s steps(6) infinite}
+    #magic .two {animation-delay:-1.2s}
+    #magic .three {animation-delay:-2.4s}
+    #magic .four {animation-delay:-.6s}
+    #magic .five {animation-delay:-1.85s}
+    [id^="Outline-"] {stroke-dasharray:2400; animation:trace .95s ease-out both}
+    #Outline-100 {animation-delay:.06s}
+    #Outline-127 {animation-delay:.12s}
+    #Outline-161 {animation-delay:.18s}
+    #Halftone-10 {animation:screen 7.2s ease-in-out infinite}
+    #Icon-Gear-109 {transform-origin:472px 236px;animation:turn 7.2s steps(8) -3s infinite}
+    #Icon-Lightning-157 {transform-origin:472px 543.6px;animation:charge 7.2s steps(3) infinite}
+  }
+</style>
+<g id="Chris-Yu-Pixelmancer-1">
+<rect id="paper" width="1344" height="756" fill="#F7F7F6"/>
+<g id="Identity-2">
+<path id="Outline-3" transform="translate(21.7 21.7)" d="M0 0H404.6V712.6H0Z" fill="none" stroke="#191919" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Corner-4" transform="translate(18.099999999999998 18.099999999999998)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-5" transform="translate(18.099999999999998 730.7)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-6" transform="translate(422.7 18.099999999999998)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-7" transform="translate(422.7 730.7)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<text id="Name-8" textLength="370" lengthAdjust="spacingAndGlyphs" x="37" y="119.5" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="100" font-weight="700" letter-spacing="-3.700" fill="#090909" xml:space="preserve">Chris Yu</text>
+<text id="Tagline-9" textLength="369" lengthAdjust="spacingAndGlyphs" x="39" y="155" font-family="Menlo,monospace" font-size="23" font-weight="700" letter-spacing="-0.647" fill="#090909" xml:space="preserve">Designer. Builder. Tinkerer.</text>
+<path id="Halftone-10" transform="translate(29 173)" d="M0 0H390M2 2H390M0 4H390M2 6H390M0 8H390M2 10H390M0 12H390M2 14H390M0 16H390M2 18H390M0 20H390M2 22H390M0 24H390M2 26H390M0 28H390M2 30H390M0 32H390M2 34H390M0 36H390M2 38H390M0 40H390M2 42H390M0 44H390M2 46H390M0 48H390M2 50H390M0 52H390M2 54H390M0 56H390M2 58H390M0 60H390M2 62H390M0 64H390M2 66H390M0 68H390M2 70H390M0 72H390M2 74H390M0 76H390M2 78H390M0 80H390M2 82H390M0 84H390M2 86H390M0 88H390M2 90H390M0 92H390M2 94H390M0 96H390M2 98H390M0 100H390M2 102H390M0 104H390M2 106H390M0 108H390M2 110H390M0 112H390M2 114H390M0 116H390M2 118H390M0 120H390M2 122H390M0 124H390M2 126H390M0 128H390M2 130H390M0 132H390M2 134H390M0 136H390M2 138H390M0 140H390M2 142H390M0 144H390M2 146H390M0 148H390M2 150H390M0 152H390M2 154H390M0 156H390M2 158H390M0 160H390M2 162H390M0 164H390M2 166H390M0 168H390M2 170H390M0 172H390M2 174H390M0 176H390M2 178H390M0 180H390M2 182H390M0 184H390M2 186H390M0 188H390M2 190H390M0 192H390M2 194H390M0 196H390M2 198H390M0 200H390M2 202H390M0 204H390M2 206H390M0 208H390M2 210H390M0 212H390M2 214H390M0 216H390M2 218H390M0 220H390M2 222H390M0 224H390M2 226H390M0 228H390M2 230H390M0 232H390M2 234H390M0 236H390M2 238H390M0 240H390M2 242H390M0 244H390M2 246H390M0 248H390M2 250H390M0 252H390M2 254H390M0 256H390M2 258H390M0 260H390M2 262H390M0 264H390M2 266H390M0 268H390M2 270H390M0 272H390M2 274H390M0 276H390M2 278H390M0 280H390M2 282H390M0 284H390M2 286H390M0 288H390M2 290H390M0 292H390M2 294H390M0 296H390M2 298H390M0 300H390M2 302H390M0 304H390M2 306H390M0 308H390M2 310H390M0 312H390M2 314H390M0 316H390M2 318H390M0 320H390M2 322H390M0 324H390M2 326H390M0 328H390M2 330H390M0 332H390M2 334H390M0 336H390M2 338H390M0 340H390M2 342H390M0 344H390M2 346H390M0 348H390M2 350H390M0 352H390M2 354H390M0 356H390M2 358H390M0 360H390M2 362H390M0 364H390M2 366H390M0 368H390M2 370H390M0 372H390M2 374H390M0 376H390M2 378H390M0 380H390M2 382H390M0 384H390M2 386H390M0 388H390M2 390H390M0 392H390M2 394H390M0 396H390M2 398H390M0 400H390M2 402H390M0 404H390M2 406H390M0 408H390M2 410H390M0 412H390M2 414H390M0 416H390M2 418H390M0 420H390M2 422H390M0 424H390M2 426H390M0 428H390M2 430H390M0 432H390M2 434H390M0 436H390M2 438H390M0 440H390M2 442H390M0 444H390M2 446H390M0 448H390M2 450H390M0 452H390M2 454H390M0 456H390M2 458H390M0 460H390M2 462H390M0 464H390M2 466H390M0 468H390M2 470H390M0 472H390M2 474H390M0 476H390M2 478H390M0 480H390M2 482H390M0 484H390M2 486H390M0 488H390M2 490H390M0 492H390M2 494H390M0 496H390M2 498H390M0 500H390M2 502H390M0 504H390M2 506H390M0 508H390M2 510H390M0 512H390M2 514H390M0 516H390M2 518H390M0 520H390" fill="none" stroke="#BEBEBD" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="0.9 3.1"/>
+<g id="magic" shape-rendering="crispEdges">
+<path d="M124 231h5v6h6v5h-6v6h-5v-6h-6v-5h6Z"/>
+<path class="two ice" d="M70 225h7v7h-7Z"/>
+<path class="three" d="M165 269h6v6h-6Z"/>
+<path class="four ice" d="M351 338h4v6h6v4h-6v6h-4v-6h-6v-4h6Z"/>
+<path class="five" d="M328 297h7v7h-7Z"/>
+<path class="two" d="M373 425h6v6h-6Z"/>
+<path class="three ice" d="M76 526h5v5h5v5h-5v5h-5v-5h-5v-5h5Z"/>
+</g>
+<g id="Pixelmancer-11">
+<path id="Cast-shadow-12" transform="translate(127 600)" d="M0 7H23V0H187V7H201V15H187V23H165V31H45V23H24V15H0V7Z" fill="#afb1b8" />
+<g id="Cape-and-boots-13">
+<path id="Silhouette-14" transform="translate(119 401)" d="M0 150H7V118H22V81H37V56H45V48H53V32H60V23H75V8H149V0H172V7H180V23H188V31H194V56H198V73H209V99H216V115H223V132H230V149H237V182H230V190H223V199H202V182H187V190H166V199H173V214H166V222H130V190H104V214H53V199H67V190H60V182H45V174H29V198H15V190H7V182H0V150Z" fill="#1C1C20" />
+<path id="Cloak-15" transform="translate(127 421)" d="M0 136H7V111H15V86H29V54H37V37H51V20H59V8H103V0H163V5H173V21H179V41H186V68H200V87H207V104H215V126H222V159H213V170H202V152H178V145H141V136H66V140H28V137H17V161H0Z" fill="#232C40" />
+<path id="Velvet-lining-16" transform="translate(142 484)" d="M0 49H21V8H140V0H175V40H182V99H132V106H77V97H21V91H0V77Z" fill="#481C28" />
+<path id="Lower-cape-17" transform="translate(222 588)" d="M0 0h28v3h-28Z" fill="#1C1C20" />
+<path id="Crimson-folds-18" transform="translate(148 516)" d="M0 2h23v14h-23ZM6 25h12v28h-12ZM23 0h9v8h-9ZM28 52h22v7h-22ZM80 50h15v16h-15ZM136 51h22v14h-22ZM156 18h15v33h-15Z" fill="#812434" />
+<path id="Hem-19" transform="translate(134 517)" d="M187 0h7v40h-7ZM194 25h7v50h-7ZM201 58h7v16h-7ZM0 23h8v35h-8Z" fill="#C28644" />
+<path id="Fold-light-20" transform="translate(126 523)" d="M202 0h6v17h-6ZM209 18h7v34h-7ZM216 53h7v7h-7ZM0 28h8v24h-8Z" fill="#526783" />
+<path id="Boot-leather-21" transform="translate(179 575)" d="M7 0h30v32h-30ZM0 25h30v8h-30ZM70 6h30v34h-30ZM98 23h7v11h-7Z" fill="#3C3028" />
+<path id="Stitching-22" transform="translate(179 583)" d="M0 17h22v7h-22ZM15 0h7v17h-7ZM77 9h15v23h-15ZM92 24h7v8h-7Z" fill="#674D39" />
+<path id="Boot-cuffs-23" transform="translate(186 575)" d="M0 0h30v8h-30ZM63 7h29v9h-29Z" fill="#2F3540" />
+</g>
+<g id="Tunic-and-clasp-24">
+<path id="Coat-outline-25" transform="translate(150 409)" d="M0 64H7V47H15V39H28V24H42V15H91V9H117V0H141V16H149V31H157V48H165V74H139V124H118V165H93V174H79V157H73V134H60V158H53V167H30V160H21V118H28V84H0Z" fill="#1C1C20" />
+<path id="Tunic-26" transform="translate(157 424)" d="M0 42H15V26H29V9H58V19H91V10H119V0H133V9H143V27H151V56H116V79H107V127H91V145H78V127H71V110H51V118H44V134H36V142H22V135V102H30V85V58H8V68H0V79Z" fill="#36435B" />
+<path id="Seams-27" transform="translate(164 440)" d="M0 26h9v33h-9ZM9 41h21v27h-21ZM30 35h9v16h-9ZM15 86h7v33h-7ZM38 84h7v16h-7ZM65 84h13v18h-13ZM78 15h22v45h-22ZM105 0h22v9h-22ZM120 9h20v9h-20ZM35 3h14v7h-14Z" fill="#232C40" />
+<path id="Woven-highlights-28" transform="translate(156 432)" d="M23 1h15v8h-15ZM30 9h15v8h-15ZM16 17h22v8h-22ZM8 25h14v8h-14ZM0 51h8v16h-8ZM46 50h7v18h-7ZM30 68h23v9h-23ZM86 9h20v8h-20ZM106 0h20v8h-20ZM113 17h22v8h-22ZM106 25h46v9h-46ZM30 94h15v17h-15ZM23 111h8v15h-8ZM73 94h13v8h-13Z" fill="#526783" />
+<path id="Sash-29" transform="translate(179 449)" d="M30 17h20v43h-20ZM22 0h8v23h-8ZM56 0h8v23h-8ZM30 77h20v16h-20ZM49 109h9v16h-9ZM0 109h9v9h-9Z" fill="#812434" />
+<path id="Piping-30" transform="translate(171 449)" d="M0 17h8v9h-8ZM7 25h16v8h-16ZM23 16h8v10h-8ZM30 0h8v8h-8ZM30 17h8v8h-8ZM38 8h27v9h-27ZM65 0h7v8h-7ZM65 17h7v8h-7ZM72 25h8v8h-8ZM44 25h8v36h-8ZM44 76h8v16h-8ZM37 92h8v9h-8ZM30 100h8v16h-8ZM23 109h8v16h-8ZM14 117h10v8h-10ZM58 93h7v16h-7ZM65 109h7v9h-7ZM72 118h9v7h-9Z" fill="#C28644" />
+<path id="Clasp-glint-31" transform="translate(171 449)" d="M0 17h7v7h-7ZM8 25h13v7h-13ZM30 0h6v7h-6ZM38 8h26v7h-26ZM65 1h7v6h-7ZM73 25h7v7h-7ZM45 34h6v17h-6ZM31 93h7v17h-7ZM23 110h7v14h-7ZM59 95h5v12h-5Z" fill="#F3BB62" />
+<path id="Belt-32" transform="translate(179 508)" d="M0 0h76v16h-76Z" fill="#261F1B" />
+<path id="Leather-33" transform="translate(187 508)" d="M0 0h59v9h-59Z" fill="#594332" />
+<path id="Buckle-34" transform="translate(209 508)" d="M0 0h14v9h-14Z" fill="#A88E73" />
+</g>
+<g id="Portrait-35">
+<path id="Head-outline-36" transform="translate(149 281)" d="M0 50H7V42H15V16H37V8H59V0H107V8H121V16H135V24H143V33H150V41H158V84H150V92H158V117H150V126H142V133H128V142H113V151H98V160H86V168H59V160H44V152H37V143H30V118H22V84H15V58H0V50Z" fill="#261F1B" />
+<path id="Hair-37" transform="translate(158 288)" d="M0 43H13V16H28V9H51V0H97V8H110V17H126V26H134V34H142V69H132V78H115V93H102V66H52V50H27V65H13V51H0V43Z" fill="#342920" />
+<path id="Hair-midtones-38" transform="translate(171 289)" d="M0 18h16v8h-16ZM8 24h29v18h-29ZM16 8h30v18h-30ZM38 0h47v16h-47ZM46 16h32v9h-32ZM77 9h15v16h-15ZM92 33h22v9h-22ZM106 26h14v8h-14ZM113 41h8v10h-8ZM99 43h7v14h-7ZM25 34h14v8h-14Z" fill="#4E3C2F" />
+<path id="Reflected-light-39" transform="translate(171 297)" d="M15 0h16v10h-16ZM15 17h24v8h-24ZM39 9h7v8h-7ZM53 9h8v8h-8ZM107 25h7v9h-7ZM0 16h8v9h-8Z" fill="#705847" />
+<path id="Fringe-40" transform="translate(171 322)" d="M15 1h17v9h-17ZM31 0h16v19h-16ZM48 1h37v9h-37ZM85 8h7v9h-7ZM92 16h7v9h-7ZM99 25h7v19h-7ZM113 36h16v8h-16ZM0 17h9v18h-9Z" fill="#261F1B" />
+<path id="Face-outline-41" transform="translate(179 330)" d="M0 18H7V9H16V0H24V19H38V10H46V0H76V9H84V19H91V35H98V52H105V44H121V51H127V67H119V76H104V79H92V85H81V94H68V102H62V111H22V103H14V95H7V85H0V18Z" fill="#933F2B" />
+<path id="Shadow-42" transform="translate(179 331)" d="M0 19H8V9H15V0H23V17H31V9H46V0H77V8H84V15H90V34H97V52H105V44H120V67H113V75H91V83H83V93H68V102H14V92H7V84H0V19Z" fill="#DD9164" />
+<path id="Face-43" transform="translate(182 331)" d="M4 17H12V8H20V17H27V9H42V0H73V9H80V17H86V34H80V67H88V84H73V94H65V101H12V92H4V84H0V42H4V17Z" fill="#F7CB9D" />
+<path id="Ear-44" transform="translate(277 374)" d="M0 8h9v24h-9ZM8 0h14v8h-14ZM15 8h7v17h-7Z" fill="#F7CB9D" />
+<path id="Ear-shadow-45" transform="translate(285 382)" d="M0 0h7v16h-7Z" fill="#8E432D" />
+<path id="Jaw-shadow-46" transform="translate(179 399)" d="M0 0h7v16h-7ZM7 16h7v9h-7Z" fill="#933F2B" />
+<path id="Eyebrows-47" transform="translate(186 357)" d="M0 0h16v8h-16ZM50 0h20v8h-20Z" fill="#342920" />
+<g id="eyes-open">
+<path id="Eyes-48" transform="translate(185 380)" d="M0 1h23v19h-23ZM46 0h29v21h-29Z" fill="#FFF4DC" />
+<g id="gaze"><path id="Pupils-49" transform="translate(194 381)" d="M0 0h8v18h-8ZM46 0h8v18h-8Z" fill="#261F1B" /></g>
+</g>
+<path id="sleep" d="M187 391h14v3h-14ZM235 391h16v3h-16Z" fill="#362823"/>
+<path id="Highlights-50" transform="translate(194 331)" d="M0 0h7v8h-7ZM16 8h7v8h-7Z" fill="#99563B" />
+<g id="Glasses-51">
+<path id="Frame-52" transform="translate(171 373)" d="M0 0h38v8h-38ZM1 8h7v17h-7ZM31 8h7v18h-7ZM38 9h16v8h-16ZM54 0h38v8h-38ZM54 8h7v18h-7ZM85 8h7v18h-7ZM92 9h14v8h-14ZM105 1h9v9h-9Z" fill="#29292D" />
+<path id="Pewter-53" transform="translate(179 382)" d="M0 17h23v8h-23ZM23 8h7v9h-7ZM53 17h24v8h-24ZM46 8h7v9h-7ZM76 8h8v9h-8ZM38 0h8v8h-8Z" fill="#817972" />
+<path id="Reflections-54" transform="translate(186 382)" d="M0 0h6v16h-6ZM46 0h6v16h-6ZM63 0h6v16h-6Z" fill="#D9D4C5" />
+</g>
+</g>
+<g id="Scroll-55">
+<path id="Parchment-contour-56" transform="translate(242 466)" d="M0 50H7V16H14V8H21V0H88V8H96V25H72V33H56V42H57V75H72V84H79V102H71V108H14V102H7V93H0V50Z" fill="#5C422A" />
+<path id="Parchment-shadows-57" transform="translate(248 470)" d="M0 47H7V20H14V4H24V0H81V6H84V18H65V24H45V37H46V72H65V81H68V95H15V99H2V88H0V47Z" fill="#B59E79" />
+<path id="Parchment-58" transform="translate(249 490)" d="M0 27H8V0H27V7H44V8H39V17H40V51H32V56H6V60V74H0V68V27Z" fill="#F1E2BA" />
+<path id="Rolled-edges-59" transform="translate(256 482)" d="M6 0h9v8h-9ZM15 8h9v8h-9ZM23 15h31v6h-31ZM37 8h20v7h-20ZM54 2h20v6h-20ZM1 64h39v6h-39ZM0 69h7v13h-7ZM8 77h8v8h-8ZM19 83h35v4h-35Z" fill="#876A4B" />
+<path id="Upper-roll-60" transform="translate(264 473)" d="M0 5H7V0H61V4H66V11H46V14H30V18H15V13H13V4H4V9H0V5Z" fill="#FAEDC8" />
+<path id="Lower-roll-61" transform="translate(267 552)" d="M0 0h46v8h-46ZM5 7h37v5h-37Z" fill="#EFDCB6" />
+<path id="Map-ink-62" transform="translate(258 498)" d="M5 0h9v5h-9ZM17 5h11v4h-11ZM1 10h10v4h-10ZM15 10h15v4h-15ZM4 18h9v4h-9ZM18 18h11v4h-11ZM0 26h10v4h-10ZM13 26h14v4h-14ZM1 33h20v4h-20Z" fill="#AB906A" />
+<path id="Hand-outline-63" transform="translate(289 499)" d="M0 7h33v25h-33ZM5 0h27v36h-27Z" fill="#4D291E" />
+<path id="Right-hand-64" transform="translate(295 507)" d="M0 0h19v24h-19Z" fill="#C27850" />
+<path id="Fingers-65" transform="translate(296 508)" d="M0 0h12v15h-12ZM12 8h6v8h-6Z" fill="#F7CB9D" />
+<path id="Cuff-66" transform="translate(315 500)" d="M0 0h12v22h-12Z" fill="#526783" />
+<path id="Cuff-trim-67" transform="translate(322 524)" d="M0 0h6v15h-6Z" fill="#C28644" />
+</g>
+<g id="Quill-68">
+<path id="Feather-silhouette-69" transform="translate(71 257)" d="M0 24H7V8H15V0H23V8H32V16H40V24H47V41H55V65H63V91H70V133H78V150H70V175H40V168H32V159H23V150H15V133H23V125H15V117H7V88H15V82H7V74H0V24Z" fill="#6F6B64" />
+<path id="Feather-light-70" transform="translate(78 265)" d="M0 16H8V0H16V9H24V16H32V33H40V58H48V83H55V110H61V133H55V159H39V150H32V140H25V125H16V117H8V84H25V92H16V83H8V74H0V65V16Z" fill="#F7F3E6" />
+<path id="Vane-tips-71" transform="translate(79 331)" d="M0 0h7v8h-7ZM7 8h8v8h-8ZM7 43h8v16h-8ZM16 51h8v8h-8Z" fill="#716D67" />
+<path id="Feather-midtone-72" transform="translate(86 290)" d="M0 0h10v7h-10ZM8 9h8v16h-8ZM16 26h8v15h-8ZM0 25h8v7h-8ZM8 33h8v8h-8ZM17 41h8v9h-8ZM32 57h8v18h-8ZM40 75h7v24h-7ZM8 66h10v10h-10ZM17 76h8v7h-8ZM25 84h7v9h-7ZM17 102h15v6h-15ZM24 117h15v7h-15ZM33 125h14v10h-14Z" fill="#DDD5C6" />
+<path id="Spine-73" transform="translate(94 298)" d="M9 0h7v24h-7ZM16 24h7v43h-7ZM23 67h7v34h-7ZM30 101h7v26h-7ZM16 94h7v7h-7ZM0 42h8v8h-8ZM8 51h8v8h-8Z" fill="#B8A58F" />
+<path id="Pen-shaft-74" transform="translate(104 424)" d="M0 7H7V0H37V8H44V17H37V26H30V42H37V91H44V159H50V184H46V191H37V183H30V166H22V92H15V26H7V17H0V7Z" fill="#4F2E1B" />
+<path id="Walnut-75" transform="translate(125 449)" d="M0 0h7v24h-7ZM8 65h6v36h-6ZM16 101h6v34h-6Z" fill="#89603C" />
+<path id="Ferrule-76" transform="translate(111 432)" d="M0 0h30v8h-30ZM7 9h16v8h-16ZM29 157h11v18h-11Z" fill="#B67534" />
+<path id="Brass-77" transform="translate(118 433)" d="M0 0h16v7h-16ZM24 159h6v14h-6Z" fill="#F3BB62" />
+<path id="Glint-78" transform="translate(126 433)" d="M0 0h7v6h-7ZM15 159h3v8h-3Z" fill="#FFE39A" />
+<path id="Cuff-79" transform="translate(147 466)" d="M0 0h9v51h-9ZM8 34h10v17h-10Z" fill="#1C1C20" />
+<path id="Arm-band-80" transform="translate(156 482)" d="M0 0h7v17h-7Z" fill="#BA8140" />
+<path id="Hand-outline-81" transform="translate(111 474)" d="M0 0h38v34h-38ZM8 33h22v9h-22Z" fill="#63301D" />
+<path id="Hand-shadow-82" transform="translate(118 474)" d="M0 0h23v33h-23ZM23 1h7v17h-7Z" fill="#DD9164" />
+<path id="Hand-83" transform="translate(119 474)" d="M0 0h14v25h-14ZM7 17h15v15h-15ZM22 0h7v16h-7Z" fill="#F7CB9D" />
+<path id="Thumb-crease-84" transform="translate(133 474)" d="M0 0h8v17h-8ZM9 16h5v17h-5Z" fill="#A75538" />
+</g>
+</g>
+<path id="Rule-85" transform="translate(38 700.5)" d="M0 0H371" fill="none" stroke="#747474" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="XP-86" textLength="372" lengthAdjust="spacingAndGlyphs" x="37.5" y="719.5" font-family="Menlo,monospace" font-size="11.2" font-weight="400" letter-spacing="-0.643" fill="#090909" xml:space="preserve"><tspan font-weight="700">XP</tspan>  Docusign · Arista Networks · Smartsheet · Bank of America</text>
+</g>
+<g id="Lore-87">
+<path id="Outline-88" transform="translate(448 21.7)" d="M0 0H874V134.3H0Z" fill="none" stroke="#191919" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Corner-89" transform="translate(444.4 18.099999999999998)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-90" transform="translate(444.4 152.4)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-91" transform="translate(1318.4 18.099999999999998)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-92" transform="translate(1318.4 152.4)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<text id="Lore-93" x="462" y="46" font-family="Menlo,monospace" font-size="17.2" font-weight="700" letter-spacing="-0.755" fill="#090909" xml:space="preserve">Lore</text>
+<path id="Halftone-94" transform="translate(513 30)" d="M0 0H802M2 2H802M0 4H802M2 6H802M0 8H802M2 10H802M0 12H802M2 14H802M0 16H802M2 18H802M0 20H802" fill="none" stroke="#BEBEBD" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="0.9 3.1"/>
+<path id="Rule-95" transform="translate(448 58)" d="M0 0H874" fill="none" stroke="#191919" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="Origin-96" x="462" y="80.5" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.783" fill="#090909" xml:space="preserve">Chris trained in architecture. Now he designs software that helps people investigate security threats, automate workflows, and build AI<tspan x="462" y="94.5">agents. He still spends a lot of time figuring out where people get lost and how to guide them to where they want to go.</tspan></text>
+<path id="Rule-97" transform="translate(462 120.7)" d="M0 0H846" fill="none" stroke="#747474" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="Interests-98" x="462" y="141.5" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.703" fill="#090909" xml:space="preserve">In his spare time, he builds tools for designers, makes digital art, and sneaks silly games into serious places.</text>
+</g>
+<g id="Passive-Abilities-99">
+<path id="Outline-100" transform="translate(448 177.6)" d="M0 0H874V170.20000000000002H0Z" fill="none" stroke="#191919" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Corner-101" transform="translate(444.4 174)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-102" transform="translate(444.4 344.2)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-103" transform="translate(1318.4 174)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-104" transform="translate(1318.4 344.2)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<text id="Passive-Abilities-105" x="462" y="201" font-family="Menlo,monospace" font-size="17.2" font-weight="700" letter-spacing="-0.755" fill="#090909" xml:space="preserve">Passive Abilities</text>
+<path id="Halftone-106" transform="translate(638 185)" d="M0 0H677M2 2H677M0 4H677M2 6H677M0 8H677M2 10H677M0 12H677M2 14H677M0 16H677M2 18H677M0 20H677" fill="none" stroke="#BEBEBD" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="0.9 3.1"/>
+<path id="Rule-107" transform="translate(448 211.5)" d="M0 0H874" fill="none" stroke="#191919" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Design-Engine-Stacks-across-projects-108">
+<g id="Icon-Gear-109">
+<path id="Detail-1-110" transform="translate(462 226)" d="M8 1h4l.6 2.4 1.6.7 2.2-1.2 2 2.5-1.2 2.1.6 1.5 2.1.2v3l-2.5.5-.6 1.4 1.1 2.3-2.3 1.9-2.1-1.2-1.5.5-.4 2.2H8l-.5-2.4-1.5-.6-2.3 1.1-2-2.3 1.2-2.1-.6-1.6-2.1-.5V8.3l2.4-.5.7-1.6L2.2 4l2.3-1.9 2.1 1.2 1.1-.4Z" fill="#A1B4C4" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-2-111" transform="translate(462 226)" d="M15 10A5 5 0 1 1 5 10A5 5 0 1 1 15 10Z" fill="#D3DCE6" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-3-112" transform="translate(462 226)" d="M12 10A2 2 0 1 1 8 10A2 2 0 1 1 12 10Z" fill="#788DA4" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-113" x="490" y="233.5" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.793" fill="#090909" xml:space="preserve"><tspan font-weight="700">Design Engine · Stacks across projects</tspan> – Chris’s design harness learns from his decisions, critiques, and experiments. His AI tools<tspan x="490" y="247.5">carry that knowledge across projects and models, continuously refining how he works. His expertise compounds. So does his tooling.</tspan></text>
+</g>
+<path id="Rule-114" transform="translate(462 258.2)" d="M0 0H846" fill="none" stroke="#747474" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="D-j-Vu-Triggers-on-repetitive-tasks-115">
+<g id="Icon-Clock-116">
+<path id="Detail-1-117" transform="translate(462 269.5)" d="M18 10a8 8 0 1 1-2-5L18 7M18 2v5h-5M10 5v5l3 2" fill="none" stroke="#181818" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-118" x="490" y="277.2" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.793" fill="#090909" xml:space="preserve"><tspan font-weight="700">Déjà Vu · Triggers on repetitive tasks</tspan> – Every time Chris encounters a repetitive task, there’s a chance he’ll spend the weekend<tspan x="490" y="291.2">automating it so he never has to do it manually again.</tspan></text>
+</g>
+<path id="Rule-119" transform="translate(462 301.7)" d="M0 0H846" fill="none" stroke="#747474" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Deep-Cut-Always-active-120">
+<g id="Icon-Compass-121">
+<path id="Detail-1-122" transform="translate(462 313)" d="M10 0v4M8 6 2 18l6-6 3-5M12 6l6 12-6-6-3-5M4 10q6 6 12 0M2 18l1-3m15 3-1-3" fill="#A2ADB4" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-2-123" transform="translate(462 313)" d="M13 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z" fill="#ECEBE3" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-3-124" transform="translate(462 313)" d="M10 5h.1" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-125" x="490" y="320.5" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.793" fill="#090909" xml:space="preserve"><tspan font-weight="700">Deep Cut · Always active</tspan> – Chris has a tendency to wander outside his discipline and draw inspiration from obscure places.<tspan x="490" y="334.5">Knowledge acquired from architecture, engineering, business, and art occasionally finds its way back into his design work.</tspan></text>
+</g>
+</g>
+<g id="Active-Abilities-126">
+<path id="Outline-127" transform="translate(448 369.5)" d="M0 0H874V197.5H0Z" fill="none" stroke="#191919" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Corner-128" transform="translate(444.4 365.9)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-129" transform="translate(444.4 563.4)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-130" transform="translate(1318.4 365.9)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-131" transform="translate(1318.4 563.4)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<text id="Active-Abilities-132" x="462" y="393" font-family="Menlo,monospace" font-size="17.2" font-weight="700" letter-spacing="-0.755" fill="#090909" xml:space="preserve">Active Abilities</text>
+<path id="Halftone-133" transform="translate(630 377)" d="M0 0H685M2 2H685M0 4H685M2 6H685M0 8H685M2 10H685M0 12H685M2 14H685M0 16H685M2 18H685M0 20H685" fill="none" stroke="#BEBEBD" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="0.9 3.1"/>
+<path id="Rule-134" transform="translate(448 403)" d="M0 0H874" fill="none" stroke="#191919" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Untangle-135">
+<g id="Icon-Knot-136">
+<path id="Detail-1-137" transform="translate(462 411)" d="M5 13C-2 8 6 0 11 5S4 17 2 13 9 2 14 4 20 10 15 12 4 5 10 2 21 3 17 8 3 22 2 16 17 6 18 13 12 20 9 17 14 9 14 14 5 19 5 15 12 6 9 8 5 12 6 11" fill="none" stroke="#30393D" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-138" x="490" y="425" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.713" fill="#090909" xml:space="preserve"><tspan font-weight="700">Untangle</tspan> – Target a complex problem. Separate what matters from what doesn’t. Reduce complexity without sacrificing capability.</text>
+</g>
+<path id="Rule-139" transform="translate(462 437.5)" d="M0 0H846" fill="none" stroke="#747474" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Connect-the-Dots-140">
+<g id="Icon-Network-141">
+<path id="Detail-1-142" transform="translate(462 448.5)" d="M3 3L10 10 17 3M3 16 10 10 17 17" fill="none" stroke="#191919" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-2-143" transform="translate(462 448.5)" d="M1 3a2 2 0 1 0 4 0a2 2 0 1 0-4 0Z" fill="#9DCCDB" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-3-144" transform="translate(462 448.5)" d="M15 3a2 2 0 1 0 4 0a2 2 0 1 0-4 0Z" fill="#C4D6CE" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-4-145" transform="translate(462 448.5)" d="M1 16a2 2 0 1 0 4 0a2 2 0 1 0-4 0Z" fill="#CBDEED" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-5-146" transform="translate(462 448.5)" d="M15 17a2 2 0 1 0 4 0a2 2 0 1 0-4 0Z" fill="#C58E8B" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-6-147" transform="translate(462 448.5)" d="M8 10a2 2 0 1 0 4 0a2 2 0 1 0-4 0Z" fill="#ADB8C8" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-148" x="490" y="455.8" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.713" fill="#090909" xml:space="preserve"><tspan font-weight="700">Connect the Dots</tspan> – Reveal hidden relationships between users, systems, and business needs. Turn fragmented experiences into<tspan x="490" y="469.8">something that feels whole.</tspan></text>
+</g>
+<path id="Rule-149" transform="translate(462 480)" d="M0 0H846" fill="none" stroke="#747474" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Find-the-Plot-150">
+<g id="Icon-Manuscript-151">
+<path id="Detail-1-152" transform="translate(462 491)" d="M3 6H1V3Q1 1 3 1H14Q16 1 16 4V15H7L8 18H6Q4 18 4 16V4Q4 2 2 2M7 14H19Q19 18 17 18H6Q8 18 7 14Z" fill="#F6E1B8" stroke="#624525" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-2-153" transform="translate(462 491)" d="M7 5H13M7 8H12M7 11H13M9 16H16" fill="none" stroke="#8F6845" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-154" x="490" y="498.8" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.713" fill="#090909" xml:space="preserve"><tspan font-weight="700">Find the Plot</tspan> – Shuffle research, screenshots, and meeting notes. Reveal the decision that changed the project. Build the story<tspan x="490" y="512.8">around it.</tspan></text>
+</g>
+<path id="Rule-155" transform="translate(462 522.6)" d="M0 0H846" fill="none" stroke="#747474" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Rapid-Manifestation-156">
+<g id="Icon-Lightning-157">
+<path id="Detail-1-158" transform="translate(462 533.6)" d="M13 0L3 11H9L6 20 17 8H11Z" fill="#FFDA77" stroke="#6E5134" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-159" x="490" y="541.2" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.713" fill="#090909" xml:space="preserve"><tspan font-weight="700">Rapid Manifestation</tspan> – Turn an abstract idea into something people can see, touch, and challenge. Reduce the distance between<tspan x="490" y="555.2">imagination and implementation.</tspan></text>
+</g>
+</g>
+<g id="Equipped-160">
+<path id="Outline-161" transform="translate(448 589)" d="M0 0H874V145.29999999999995H0Z" fill="none" stroke="#191919" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Corner-162" transform="translate(444.4 585.4)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-163" transform="translate(444.4 730.6999999999999)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-164" transform="translate(1318.4 585.4)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<path id="Corner-165" transform="translate(1318.4 730.6999999999999)" d="M0 0h7.2v7.2h-7.2Z" fill="#191919" />
+<text id="Equipped-166" x="462" y="612" font-family="Menlo,monospace" font-size="17.2" font-weight="700" letter-spacing="-0.755" fill="#090909" xml:space="preserve">Equipped Gear</text>
+<path id="Halftone-167" transform="translate(598 596)" d="M0 0H717M2 2H717M0 4H717M2 6H717M0 8H717M2 10H717M0 12H717M2 14H717M0 16H717M2 18H717M0 20H717" fill="none" stroke="#BEBEBD" stroke-width="0.85" stroke-linejoin="round" stroke-dasharray="0.9 3.1"/>
+<path id="Rule-168" transform="translate(448 622.4)" d="M0 0H874" fill="none" stroke="#191919" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Design-Harness-Continuously-evolving-169">
+<g id="Icon-Tools-170">
+<path id="Detail-1-171" transform="translate(462 634.5)" d="M3 1L1 4 6 8 8 8 15 17 18 19 20 16 11 9 8 6 7 3Z" fill="#B7CDD7" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-2-172" transform="translate(462 634.5)" d="M2 14L13 6Q13 1 18 1L16 4 17 5 20 4Q20 9 15 9L5 19Q1 20 2 14Z" fill="#A0BFC9" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-3-173" transform="translate(462 634.5)" d="M5 16h.1M10 8l2 2M3 3l3 2" fill="none" stroke="#5B4336" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-174" x="490" y="642.5" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.723" fill="#090909" xml:space="preserve"><tspan font-weight="700">Design Harness · Continuously evolving</tspan> – A personal learning engine that carries design judgment, principles, and feedback across<tspan x="490" y="656.5">AI tools and projects.</tspan></text>
+</g>
+<path id="Rule-175" transform="translate(462 666.6)" d="M0 0H846" fill="none" stroke="#747474" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Design-Storytelling-176">
+<g id="Icon-Book-177">
+<path id="Detail-1-178" transform="translate(462 674)" d="M1 3L10 5 19 3V17L10 18 1 17Z" fill="#A36F61" stroke="#4A302A" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-2-179" transform="translate(462 674)" d="M2 2L9 4V16L2 14ZM18 2L10 5V16L18 14Z" fill="#F7EBD6" stroke="#685747" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-3-180" transform="translate(462 674)" d="M10 11L16 2 20 1 18 6 10 11Z" fill="#94BFCE" stroke="#2D353B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-181" x="490" y="687.8" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.703" fill="#090909" xml:space="preserve"><tspan font-weight="700">Design Storytelling</tspan> – An agent skill that turns complex design work into clear, compelling stories.</text>
+</g>
+<path id="Rule-182" transform="translate(462 700.3)" d="M0 0H846" fill="none" stroke="#747474" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="Blueprint-Morph-183">
+<g id="Icon-Blueprint-184">
+<path id="Detail-1-185" transform="translate(462 707.5)" d="M1 2H19V18H1Z" fill="#548ECC" stroke="#123F74" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Detail-2-186" transform="translate(462 707.5)" d="M4 2V18M7 5H16V15H7ZM7 11H12V15M12 5V8H16M6 9H9M2 4H4M2 9H4M2 15H4" fill="none" stroke="#CDE5FE" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text id="Description-187" x="490" y="721.5" font-family="Menlo,monospace" font-size="11.4" font-weight="400" letter-spacing="-0.703" fill="#090909" xml:space="preserve"><tspan font-weight="700">Blueprint Morph</tspan> – An agent skill that transforms static before-and-after designs into animated visual narratives.</text>
+</g>
+</g>
+</g>
+</svg>
