@@ -10,7 +10,7 @@
 
 the Pixelmancer
 
-Chris is a product design leader who still builds. He hones his craft by coding prototypes and making tools for other designers.
+Chris is a product design leader who still builds. He hones his craft by coding prototypes & design tools.
 
 **Experience**　Docusign · Arista Networks · Smartsheet · Bank of America
 
