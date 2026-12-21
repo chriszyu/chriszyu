@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="950" viewBox="0 0 360 950" role="img" aria-labelledby="title description">
-<title id="title">Chris Yu · Product Designer &amp; Design Engineer</title>
-<desc id="description">Chris with a quill, a scroll, and two pixel-art faeries representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris is a product design leader who still builds. He hones his craft by coding prototypes and making tools for other designers. Polymath (passive). Draws on architecture, art, and code to solve design problems. Sets Vision. Builds working prototypes to show teams what’s possible. Connect the Dots. Finds the shared problem behind seemingly unrelated behavior. Raise Tides. Builds a culture where people help each other grow.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="929" viewBox="0 0 360 929" role="img" aria-labelledby="title description">
+<title id="title">Chris Yu the Pixelmancer</title>
+<desc id="description">Chris with a quill, a scroll, and two pixel-art faeries representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris is a product design leader who still builds. He hones his craft by coding prototypes &amp; design tools. Polymath (passive). Draws on architecture, art, and code to solve design problems. Sets Vision. Builds working prototypes to show teams what’s possible. Connect the Dots. Finds the shared problem behind seemingly unrelated behavior. Raise Tides. Builds a culture where people help each other grow.</desc>
 <style>
   .paper { fill:#f8f8f6 }
   .line { stroke:#141414 }
@@ -126,10 +126,10 @@
     <stop offset="1" stop-color="#ffb735" stop-opacity="0"/>
   </radialGradient>
 </defs>
-<rect class="paper line" x=".75" y=".75" width="358.5" height="948.5" stroke-width="1.5"/>
+<rect class="paper line" x=".75" y=".75" width="358.5" height="927.5" stroke-width="1.5"/>
 <g id="identity">
   <text x="15" y="37" font-size="30" class="heading">Chris Yu</text>
-  <text x="15" y="62" font-size="15.5">Product Designer &amp; Design Engineer</text>
+  <text x="15" y="62" font-size="15.5">the Pixelmancer</text>
   <g id="experience" shape-rendering="geometricPrecision">
     <g id="docusign" transform="translate(226 13) scale(1.3)">
       <title>Docusign</title>
@@ -431,11 +431,11 @@
 </g>
 </g>
 <g id="background">
-<rect class="paper line" x="23" y="352" width="314" height="132" fill="#f8f8f6"/>
-<path class="ink" d="M19.5 348.5h7v7h-7ZM333.5 348.5h7v7h-7ZM19.5 480.5h7v7h-7ZM333.5 480.5h7v7h-7Z"/>
-<text x="32" y="379" font-size="15.25"><tspan x="32" y="379">Chris is a product design</tspan><tspan x="32" y="400">leader who still builds.</tspan><tspan x="32" y="421">He hones his craft by coding</tspan><tspan x="32" y="442">prototypes and making tools</tspan><tspan x="32" y="463">for other designers.</tspan></text>
+<rect class="paper line" x="23" y="352" width="314" height="111" fill="#f8f8f6"/>
+<path class="ink" d="M19.5 348.5h7v7h-7ZM333.5 348.5h7v7h-7ZM19.5 459.5h7v7h-7ZM333.5 459.5h7v7h-7Z"/>
+<text x="32" y="379" font-size="15.25"><tspan x="32" y="379">Chris is a product design</tspan><tspan x="32" y="400">leader who still builds.</tspan><tspan x="32" y="421">He hones his craft by coding</tspan><tspan x="32" y="442">prototypes &amp; design tools.</tspan></text>
 </g>
-<g id="skills">
+<g id="skills" transform="translate(0 -21)">
   <g id="polymath">
     <g class="skill-symbol" transform="translate(15 516) scale(0.94)">
       <path d="M12 2.2 22 7.6 12 13 2 7.6Z M2 12l10 5.4L22 12M2 16.4l10 5.4 10-5.4"/>

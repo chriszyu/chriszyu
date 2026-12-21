@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/pixelmancer-mobile.svg">
-  <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu, product designer and design engineer, illustrated with a quill, a scroll, and two pixel-art faeries representing AI agents. His background and skills are also available as text below.">
+  <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu the Pixelmancer, illustrated with a quill, a scroll, and two pixel-art faeries representing AI agents. His background and skills are also available as text below.">
 </picture> 
 
 <details>
@@ -8,9 +8,9 @@
 
 ### Chris Yu
 
-Product Designer & Design Engineer
+the Pixelmancer
 
-Chris is a product design leader who still builds. He hones his craft by coding prototypes and making tools for other designers.
+Chris is a product design leader who still builds. He hones his craft by coding prototypes & design tools.
 
 **Experience**　Docusign · Arista Networks · Smartsheet · Bank of America
 
