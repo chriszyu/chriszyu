@@ -59,7 +59,7 @@ Shuffle research, screenshots, and meeting notes. Reveal the decision that chang
 
 Turn an abstract idea into something people can see, touch, and challenge. Reduce the distance between imagination and implementation.
 
-### Equipped
+### Equipped Gear
 
 **Design Harness** · *Continuously evolving*
 
@@ -73,7 +73,7 @@ An agent skill that turns complex design work into clear, compelling stories.
 
 An agent skill that transforms static before-and-after designs into animated visual narratives.
 
-### Side Quests
+### Current Side Quests
 
 **Unnecessary Features**
 
@@ -85,8 +85,5 @@ Somewhere along the way, Chris built a game of Brick Breaker into the password s
 
 An ongoing collection of digital art, creative coding, AI experiments, and things that exist simply because they were fun to make.
 
----
-
-*Function over form.*
 
 [Portfolio](https://chriszyu.com) · [LinkedIn](https://www.linkedin.com/in/chriszyu/)
