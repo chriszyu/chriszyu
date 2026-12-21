@@ -1,54 +1,92 @@
-<!-- The card is editable Markdown. Keep the art separate from the copy for a future SVG. -->
+# Chris Yu
 
-<h1 align="center">Chris Z. Yu</h1>
-<p align="center"><strong>Designer. Builder. Tinkerer.</strong></p>
+**Designer. Builder. Tinkerer.**
+
+`CLASS: PIXELMANCER` · `SUBCLASS: DESIGN ENGINEER`
 
 <pre align="center">
-        .-'''''''-.        
-     .-'###########'-.     
-  + /#################\ +  
-   /###################\   
-  |########.---.########|  
-  |=======(  O  )=======|  
-  |        '---'        |  
-   \                   /   
-  * '.               .' *  
-      '-._________.-'      
+          +           .
+               ▪
+         ╭───────────╮
+         │           │
+         │  ■     ■  │
+         │     ▿     │
+         ╰─────┬─────╯
+           ╭───┴───╮
+       ────┤ ▪ ▫ ▪ ├────
+           ╰───────╯
+             ╱   ╲
+            ▔     ▔
 </pre>
 
 ### Lore
 
-I trained in architecture. Now I design tools that help people investigate security threats, automate workflows, and build AI agents. I still spend a lot of time figuring out where people get lost.
+Chris trained in architecture. Now he designs software that helps people investigate security threats, automate workflows, and build AI agents. He still spends a lot of time figuring out where people get lost and how to guide them to where they want to go.
 
-In my spare time, I build tools for designers, make digital art, and sneak silly games into serious places.
+In his spare time, he builds tools for designers, makes digital art, and sneaks silly games into serious places.
 
-**XP** &nbsp; Docusign · Arista Networks · Smartsheet · Bank of America
+**XP**　Docusign · Arista Networks · Smartsheet · Bank of America
 
-### Passives
+### Passive Abilities
 
-**Muscle Memory** · *Stacks across projects*  
-I built a design harness that remembers what I changed and why. When I start a new prototype, my AI tools can draw on past critiques, even if I switch models.
+**Design Engine** · *Stacks across projects*
 
-**Déjà Vu**  
-The second time I do a repetitive task, there’s a chance I’ll spend the weekend automating it.
+Chris's design harness learns from his decisions, critiques, and experiments. His AI tools carry that knowledge across projects and models, continuously refining how he works. His expertise compounds. So does his tooling.
 
-### Active abilities
+**Déjà Vu** · *Triggers on repetitive tasks*
 
-**[Find the Plot](https://github.com/chriszyu/design-storytelling)**  
+Every time Chris encounters a repetitive task, there's a chance he'll spend the weekend automating it so he never has to do it manually again.
+
+**Deep Cut** · *Always active*
+
+Chris has a tendency to wander outside his discipline and draw inspiration from obscure places. Knowledge acquired from architecture, engineering, business, and art occasionally finds its way back into his design work.
+
+### Active Abilities
+
+**Untangle**
+
+Target a complex problem. Separate what matters from what doesn't. Reduce complexity without sacrificing capability.
+
+**Connect the Dots**
+
+Reveal hidden relationships between users, systems, and business needs. Turn fragmented experiences into something that feels whole.
+
+**Find the Plot**
+
 Shuffle research, screenshots, and meeting notes. Reveal the decision that changed the project. Build the story around it.
 
-**[Spot the Difference](https://github.com/chriszyu/ux-redesign-video-skill)**  
-Choose two versions of a design. Animate the changes so everyone can see what moved, what disappeared, and what’s new.
+**Rapid Manifestation**
 
-<details>
-<summary><strong>Unlock side quest</strong></summary>
+Turn an abstract idea into something people can see, touch, and challenge. Reduce the distance between imagination and implementation.
 
-> “It’s just a password screen. How long could it take?”
+### Equipped
 
-Somewhere along the way, I built a game of Brick Breaker into the password screen of my portfolio deck.
+**Design Harness** · *Continuously evolving*
 
-</details>
+A personal learning engine that carries design judgment, principles, and feedback across AI tools and projects.
+
+**[Design Storytelling](https://github.com/chriszyu/design-storytelling)**
+
+An agent skill that turns complex design work into clear, compelling stories.
+
+**[Blueprint Morph](https://github.com/chriszyu/ux-redesign-video-skill)**
+
+An agent skill that transforms static before-and-after designs into animated visual narratives.
+
+### Side Quests
+
+**Unnecessary Features**
+
+*“It's just a password screen. How long could it take?”*
+
+Somewhere along the way, Chris built a game of Brick Breaker into the password screen of his portfolio deck.
+
+**Creative Mode**
+
+An ongoing collection of digital art, creative coding, AI experiments, and things that exist simply because they were fun to make.
 
 ---
+
+*Function over form.*
 
 [Portfolio](https://chriszyu.com) · [LinkedIn](https://www.linkedin.com/in/chriszyu/)
