@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="950" viewBox="0 0 360 950" role="img" aria-labelledby="title description">
+<title id="title">Chris Yu · Product Designer &amp; Design Engineer</title>
+<desc id="description">Chris as the Pixelmancer with a quill and scroll. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris trained in architecture. Now he designs security tools, workflows, and AI agents. His first question hasn’t changed. Where do people get lost? Workflow design. Finds where work stalls between teams and removes extra steps. Design leadership. Helps teams decide what to build, what to cut, and why. Prototyping in code. Builds the part everyone’s debating so they can try it. AI tools for designers. Turns past design critiques into checks for the next draft.</desc>
+<style>
+  .paper { fill:#f8f8f6 }
+  .line { stroke:#141414 }
+  path.line { fill:none }
+  .ink, text { fill:#101010 }
+  .mark { fill:white }
+  text { font-family: Menlo, Consolas, "Liberation Mono", monospace; font-variant-ligatures:none }
+  .heading { font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; font-weight:700; letter-spacing:-.7px }
+  .skill { font-weight:700 }
+  #magic { fill:#ae6819 }
+  .ice { fill:#416488 }
+  #sleep { opacity:0 }
+  @media (prefers-color-scheme:dark) {
+    .paper { fill:#10151b }
+    .line { stroke:#e8edf2 }
+    .ink, text { fill:#f0f4f8 }
+    .mark { fill:#10151b }
+    #magic { fill:#ffd480 }
+    .ice { fill:#8fbfe4 }
+    #Cast-shadow-12 { fill:#343e4b }
+    #Silhouette-14, #Head-outline-36, #Feather-silhouette-69 { stroke:#98aaba; stroke-width:1.5 }
+  }
+  @keyframes idle { 0%,100% {transform:translateY(0)} 45%,55% {transform:translateY(-5px)} }
+  @keyframes read { 0%,40%,100% {transform:translate(0,0)} 49%,66% {transform:translate(4px,2px)} 77%,86% {transform:translate(-3px,0)} }
+  @keyframes blink { 0%,25%,27%,76%,78%,100% {opacity:1} 26%,77% {opacity:0} }
+  @keyframes lids { 0%,25%,27%,76%,78%,100% {opacity:0} 26%,77% {opacity:1} }
+  @keyframes quill { 0%,50%,100% {transform:rotate(0)} 12%,21% {transform:rotate(3deg)} 28% {transform:rotate(1deg)} 34% {transform:rotate(2deg)} }
+  @keyframes parchment { 0%,40%,100% {transform:translateY(0)} 49%,64% {transform:translateY(-6px)} }
+  @keyframes mote {
+    0%,82%,100% {opacity:0; transform:translate(0,10px) scale(.4)}
+    18% {opacity:.85; transform:translate(0,0) scale(1)}
+    38% {opacity:1; transform:translate(6px,-8px) scale(1)}
+    65% {opacity:.45; transform:translate(6px,-19px) scale(.55)}
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    #Portrait-35 {animation:idle 3.6s steps(5) infinite}
+    #eyes-open {animation:blink 7.2s steps(1,end) infinite}
+    #sleep {animation:lids 7.2s steps(1,end) infinite}
+    #gaze {animation:read 7.2s steps(3) infinite}
+    #Quill-68 {transform-origin:132px 493px; animation:quill 7.2s steps(5) infinite}
+    #Scroll-55 {animation:parchment 7.2s steps(4) infinite}
+    #magic path {transform-box:fill-box;transform-origin:center;animation:mote 3.6s steps(6) infinite}
+    #magic .two {animation-delay:-1.2s}
+    #magic .three {animation-delay:-2.4s}
+    #magic .four {animation-delay:-.6s}
+    #magic .five {animation-delay:-1.85s}
+    }
+</style>
+<defs>
+  <pattern id="halftone" width="4" height="4" patternUnits="userSpaceOnUse">
+    <path class="ink" opacity=".24" d="M0 0h1v1H0ZM2 2h1v1H2Z"/>
+  </pattern>
+</defs>
+<rect class="paper line" x=".75" y=".75" width="358.5" height="948.5" stroke-width="1.5"/>
+<g id="identity">
+  <text x="15" y="37" font-size="30" class="heading">Chris Yu</text>
+  <text x="15" y="62" font-size="15.5">Product Designer &amp; Design Engineer</text>
+  <g id="experience" shape-rendering="crispEdges">
+    <g id="docusign" transform="translate(226 13) scale(1.3)">
+      <title>Docusign</title>
+      <rect class="ink" width="20" height="20"/>
+      <path class="mark" d="M7 3H14V4H16V5H17V11H16V12H15V13H13V9H12V8H11V7H7Z M3 7H7V13H13V17H3Z"/>
+    </g>
+    <g id="arista-networks" transform="translate(257 13) scale(1.3)">
+      <title>Arista Networks</title>
+      <rect class="ink" width="20" height="20"/>
+      <path class="mark" d="M2 15H3V13H4V12H5V10H6V9H7V7H8V5H9V4H11V5H12V7H13V9H14V10H15V12H16V13H17V15H18V16H15V15H14V13H13V12H12V10H11V8H9V10H8V11H12V12H11V13H7V14H6V15H5V16H2Z"/>
+    </g>
+    <g id="smartsheet" transform="translate(288 13) scale(1.3)">
+      <title>Smartsheet</title>
+      <rect class="ink" width="20" height="20"/>
+      <path class="mark" d="M4 3H16V4H15V5H14V6H13V7H12V8H11V9H10V10H9V9H8V8H6V9H5V10H7V11H8V13H9V15H10V13H11V11H12V10H13V8H14V7H15V6H16V17H14V16H11V15H10V16H8V17H3V16H4Z"/>
+    </g>
+    <g id="bank-of-america" transform="translate(319 13) scale(1.3)">
+      <title>Bank of America</title>
+      <rect class="ink" width="20" height="20"/>
+      <path class="mark" d="M1 9H2V8H4V7H6V8H5V9H3V10H1Z M3 11H4V10H6V9H8V10H7V11H5V12H3Z M6 13H7V12H9V11H11V10H13V9H15V8H17V10H15V11H13V12H11V13H9V14H6Z M9 15H11V14H13V13H15V12H17V11H19V13H17V14H15V15H13V16H9Z M6 6H9V7H11V8H13V9H10V8H8V7H6Z M9 4H12V5H14V6H16V7H13V6H11V5H9Z"/>
+    </g>
+  </g>
+</g>
+<g id="portrait-field">
+<rect class="line" x="15" y="80" width="330" height="338" fill="url(#halftone)"/>
+<path class="ink" d="M11.5 76.5h7v7h-7ZM341.5 76.5h7v7h-7ZM11.5 414.5h7v7h-7ZM341.5 414.5h7v7h-7Z"/>
+<g transform="translate(180 219) scale(0.62) translate(-213.5 -444)">
+<g id="magic" transform="translate(0 32)" shape-rendering="crispEdges">
+<path d="M124 231h5v6h6v5h-6v6h-5v-6h-6v-5h6Z"/>
+<path class="two ice" d="M70 225h7v7h-7Z"/>
+<path class="three" d="M165 269h6v6h-6Z"/>
+<path class="four ice" d="M351 338h4v6h6v4h-6v6h-4v-6h-6v-4h6Z"/>
+<path class="five" d="M328 297h7v7h-7Z"/>
+<path class="two" d="M373 425h6v6h-6Z"/>
+<path class="three ice" d="M76 526h5v5h5v5h-5v5h-5v-5h-5v-5h5Z"/>
+</g>
+<g id="Pixelmancer-11">
+<path id="Cast-shadow-12" transform="translate(127 600)" d="M0 7H23V0H187V7H201V15H187V23H165V31H45V23H24V15H0V7Z" fill="#afb1b8" />
+<g id="Cape-and-boots-13">
+<path id="Silhouette-14" transform="translate(119 401)" d="M0 150H7V118H22V81H37V56H45V48H53V32H60V23H75V8H149V0H172V7H180V23H188V31H194V56H198V73H209V99H216V115H223V132H230V149H237V182H230V190H223V199H202V182H187V190H166V199H173V214H166V222H130V190H104V214H53V199H67V190H60V182H45V174H29V198H15V190H7V182H0V150Z" fill="#1C1C20" />
+<path id="Cloak-15" transform="translate(127 421)" d="M0 136H7V111H15V86H29V54H37V37H51V20H59V8H103V0H163V5H173V21H179V41H186V68H200V87H207V104H215V126H222V159H213V170H202V152H178V145H141V136H66V140H28V137H17V161H0Z" fill="#232C40" />
+<path id="Velvet-lining-16" transform="translate(142 484)" d="M0 49H21V8H140V0H175V40H182V99H132V106H77V97H21V91H0V77Z" fill="#481C28" />
+<path id="Lower-cape-17" transform="translate(222 588)" d="M0 0h28v3h-28Z" fill="#1C1C20" />
+<path id="Crimson-folds-18" transform="translate(148 516)" d="M0 2h23v14h-23ZM6 25h12v28h-12ZM23 0h9v8h-9ZM28 52h22v7h-22ZM80 50h15v16h-15ZM136 51h22v14h-22ZM156 18h15v33h-15Z" fill="#812434" />
+<path id="Hem-19" transform="translate(134 517)" d="M187 0h7v40h-7ZM194 25h7v50h-7ZM201 58h7v16h-7ZM0 23h8v35h-8Z" fill="#C28644" />
+<path id="Fold-light-20" transform="translate(126 523)" d="M202 0h6v17h-6ZM209 18h7v34h-7ZM216 53h7v7h-7ZM0 28h8v24h-8Z" fill="#526783" />
+<path id="Boot-leather-21" transform="translate(179 575)" d="M7 0h30v32h-30ZM0 25h30v8h-30ZM70 6h30v34h-30ZM98 23h7v11h-7Z" fill="#3C3028" />
+<path id="Stitching-22" transform="translate(179 583)" d="M0 17h22v7h-22ZM15 0h7v17h-7ZM77 9h15v23h-15ZM92 24h7v8h-7Z" fill="#674D39" />
+<path id="Boot-cuffs-23" transform="translate(186 575)" d="M0 0h30v8h-30ZM63 7h29v9h-29Z" fill="#2F3540" />
+</g>
+<g id="Tunic-and-clasp-24">
+<path id="Coat-outline-25" transform="translate(150 409)" d="M0 64H7V47H15V39H28V24H42V15H91V9H117V0H141V16H149V31H157V48H165V74H139V124H118V165H93V174H79V157H73V134H60V158H53V167H30V160H21V118H28V84H0Z" fill="#1C1C20" />
+<path id="Tunic-26" transform="translate(157 424)" d="M0 42H15V26H29V9H58V19H91V10H119V0H133V9H143V27H151V56H116V79H107V127H91V145H78V127H71V110H51V118H44V134H36V142H22V135V102H30V85V58H8V68H0V79Z" fill="#36435B" />
+<path id="Seams-27" transform="translate(164 440)" d="M0 26h9v33h-9ZM9 41h21v27h-21ZM30 35h9v16h-9ZM15 86h7v33h-7ZM38 84h7v16h-7ZM65 84h13v18h-13ZM78 15h22v45h-22ZM105 0h22v9h-22ZM120 9h20v9h-20ZM35 3h14v7h-14Z" fill="#232C40" />
+<path id="Woven-highlights-28" transform="translate(156 432)" d="M23 1h15v8h-15ZM30 9h15v8h-15ZM16 17h22v8h-22ZM8 25h14v8h-14ZM0 51h8v16h-8ZM46 50h7v18h-7ZM30 68h23v9h-23ZM86 9h20v8h-20ZM106 0h20v8h-20ZM113 17h22v8h-22ZM106 25h46v9h-46ZM30 94h15v17h-15ZM23 111h8v15h-8ZM73 94h13v8h-13Z" fill="#526783" />
+<path id="Sash-29" transform="translate(179 449)" d="M30 17h20v43h-20ZM22 0h8v23h-8ZM56 0h8v23h-8ZM30 77h20v16h-20ZM49 109h9v16h-9ZM0 109h9v9h-9Z" fill="#812434" />
+<path id="Piping-30" transform="translate(171 449)" d="M0 17h8v9h-8ZM7 25h16v8h-16ZM23 16h8v10h-8ZM30 0h8v8h-8ZM30 17h8v8h-8ZM38 8h27v9h-27ZM65 0h7v8h-7ZM65 17h7v8h-7ZM72 25h8v8h-8ZM44 25h8v36h-8ZM44 76h8v16h-8ZM37 92h8v9h-8ZM30 100h8v16h-8ZM23 109h8v16h-8ZM14 117h10v8h-10ZM58 93h7v16h-7ZM65 109h7v9h-7ZM72 118h9v7h-9Z" fill="#C28644" />
+<path id="Clasp-glint-31" transform="translate(171 449)" d="M0 17h7v7h-7ZM8 25h13v7h-13ZM30 0h6v7h-6ZM38 8h26v7h-26ZM65 1h7v6h-7ZM73 25h7v7h-7ZM45 34h6v17h-6ZM31 93h7v17h-7ZM23 110h7v14h-7ZM59 95h5v12h-5Z" fill="#F3BB62" />
+<path id="Belt-32" transform="translate(179 508)" d="M0 0h76v16h-76Z" fill="#261F1B" />
+<path id="Leather-33" transform="translate(187 508)" d="M0 0h59v9h-59Z" fill="#594332" />
+<path id="Buckle-34" transform="translate(209 508)" d="M0 0h14v9h-14Z" fill="#A88E73" />
+</g>
+<g id="Portrait-35">
+<path id="Head-outline-36" transform="translate(149 281)" d="M0 50H7V42H15V16H37V8H59V0H107V8H121V16H135V24H143V33H150V41H158V84H150V92H158V117H150V126H142V133H128V142H113V151H98V160H86V168H59V160H44V152H37V143H30V118H22V84H15V58H0V50Z" fill="#261F1B" />
+<path id="Hair-37" transform="translate(158 288)" d="M0 43H13V16H28V9H51V0H97V8H110V17H126V26H134V34H142V69H132V78H115V93H102V66H52V50H27V65H13V51H0V43Z" fill="#342920" />
+<path id="Hair-midtones-38" transform="translate(171 289)" d="M0 18h16v8h-16ZM8 24h29v18h-29ZM16 8h30v18h-30ZM38 0h47v16h-47ZM46 16h32v9h-32ZM77 9h15v16h-15ZM92 33h22v9h-22ZM106 26h14v8h-14ZM113 41h8v10h-8ZM99 43h7v14h-7ZM25 34h14v8h-14Z" fill="#4E3C2F" />
+<path id="Reflected-light-39" transform="translate(171 297)" d="M15 0h16v10h-16ZM15 17h24v8h-24ZM39 9h7v8h-7ZM53 9h8v8h-8ZM107 25h7v9h-7ZM0 16h8v9h-8Z" fill="#705847" />
+<path id="Fringe-40" transform="translate(171 322)" d="M15 1h17v9h-17ZM31 0h16v19h-16ZM48 1h37v9h-37ZM85 8h7v9h-7ZM92 16h7v9h-7ZM99 25h7v19h-7ZM113 36h16v8h-16ZM0 17h9v18h-9Z" fill="#261F1B" />
+<path id="Face-outline-41" transform="translate(179 330)" d="M0 18H7V9H16V0H24V19H38V10H46V0H76V9H84V19H91V35H98V52H105V44H121V51H127V67H119V76H104V79H92V85H81V94H68V102H62V111H22V103H14V95H7V85H0V18Z" fill="#933F2B" />
+<path id="Shadow-42" transform="translate(179 331)" d="M0 19H8V9H15V0H23V17H31V9H46V0H77V8H84V15H90V34H97V52H105V44H120V67H113V75H91V83H83V93H68V102H14V92H7V84H0V19Z" fill="#DD9164" />
+<path id="Face-43" transform="translate(182 331)" d="M4 17H12V8H20V17H27V9H42V0H73V9H80V17H86V34H80V67H88V84H73V94H65V101H12V92H4V84H0V42H4V17Z" fill="#F7CB9D" />
+<path id="Ear-44" transform="translate(277 374)" d="M0 8h9v24h-9ZM8 0h14v8h-14ZM15 8h7v17h-7Z" fill="#F7CB9D" />
+<path id="Ear-shadow-45" transform="translate(285 382)" d="M0 0h7v16h-7Z" fill="#8E432D" />
+<path id="Jaw-shadow-46" transform="translate(179 399)" d="M0 0h7v16h-7ZM7 16h7v9h-7Z" fill="#933F2B" />
+<path id="Eyebrows-47" transform="translate(186 357)" d="M0 0h16v8h-16ZM50 0h20v8h-20Z" fill="#342920" />
+<g id="eyes-open">
+<path id="Eyes-48" transform="translate(185 380)" d="M0 1h23v19h-23ZM46 0h29v21h-29Z" fill="#FFF4DC" />
+<g id="gaze"><path id="Pupils-49" transform="translate(194 381)" d="M0 0h8v18h-8ZM46 0h8v18h-8Z" fill="#261F1B" /></g>
+</g>
+<path id="sleep" d="M187 391h14v3h-14ZM235 391h16v3h-16Z" fill="#362823"/>
+<path id="Highlights-50" transform="translate(194 331)" d="M0 0h7v8h-7ZM16 8h7v8h-7Z" fill="#99563B" />
+<g id="Glasses-51">
+<path id="Frame-52" transform="translate(171 373)" d="M0 0h38v8h-38ZM1 8h7v17h-7ZM31 8h7v18h-7ZM38 9h16v8h-16ZM54 0h38v8h-38ZM54 8h7v18h-7ZM85 8h7v18h-7ZM92 9h14v8h-14ZM105 1h9v9h-9Z" fill="#29292D" />
+<path id="Pewter-53" transform="translate(179 382)" d="M0 17h23v8h-23ZM23 8h7v9h-7ZM53 17h24v8h-24ZM46 8h7v9h-7ZM76 8h8v9h-8ZM38 0h8v8h-8Z" fill="#817972" />
+<path id="Reflections-54" transform="translate(186 382)" d="M0 0h6v16h-6ZM46 0h6v16h-6ZM63 0h6v16h-6Z" fill="#D9D4C5" />
+</g>
+</g>
+<g id="Scroll-55">
+<path id="Parchment-contour-56" transform="translate(242 466)" d="M0 50H7V16H14V8H21V0H88V8H96V25H72V33H56V42H57V75H72V84H79V102H71V108H14V102H7V93H0V50Z" fill="#5C422A" />
+<path id="Parchment-shadows-57" transform="translate(248 470)" d="M0 47H7V20H14V4H24V0H81V6H84V18H65V24H45V37H46V72H65V81H68V95H15V99H2V88H0V47Z" fill="#B59E79" />
+<path id="Parchment-58" transform="translate(249 490)" d="M0 27H8V0H27V7H44V8H39V17H40V51H32V56H6V60V74H0V68V27Z" fill="#F1E2BA" />
+<path id="Rolled-edges-59" transform="translate(256 482)" d="M6 0h9v8h-9ZM15 8h9v8h-9ZM23 15h31v6h-31ZM37 8h20v7h-20ZM54 2h20v6h-20ZM1 64h39v6h-39ZM0 69h7v13h-7ZM8 77h8v8h-8ZM19 83h35v4h-35Z" fill="#876A4B" />
+<path id="Upper-roll-60" transform="translate(264 473)" d="M0 5H7V0H61V4H66V11H46V14H30V18H15V13H13V4H4V9H0V5Z" fill="#FAEDC8" />
+<path id="Lower-roll-61" transform="translate(267 552)" d="M0 0h46v8h-46ZM5 7h37v5h-37Z" fill="#EFDCB6" />
+<path id="Map-ink-62" transform="translate(258 498)" d="M5 0h9v5h-9ZM17 5h11v4h-11ZM1 10h10v4h-10ZM15 10h15v4h-15ZM4 18h9v4h-9ZM18 18h11v4h-11ZM0 26h10v4h-10ZM13 26h14v4h-14ZM1 33h20v4h-20Z" fill="#AB906A" />
+<path id="Hand-outline-63" transform="translate(289 499)" d="M0 7h33v25h-33ZM5 0h27v36h-27Z" fill="#4D291E" />
+<path id="Right-hand-64" transform="translate(295 507)" d="M0 0h19v24h-19Z" fill="#C27850" />
+<path id="Fingers-65" transform="translate(296 508)" d="M0 0h12v15h-12ZM12 8h6v8h-6Z" fill="#F7CB9D" />
+<path id="Cuff-66" transform="translate(315 500)" d="M0 0h12v22h-12Z" fill="#526783" />
+<path id="Cuff-trim-67" transform="translate(322 524)" d="M0 0h6v15h-6Z" fill="#C28644" />
+</g>
+<g id="Quill-68">
+<path id="Feather-silhouette-69" transform="translate(71 257)" d="M0 24H7V8H15V0H23V8H32V16H40V24H47V41H55V65H63V91H70V133H78V150H70V175H40V168H32V159H23V150H15V133H23V125H15V117H7V88H15V82H7V74H0V24Z" fill="#6F6B64" />
+<path id="Feather-light-70" transform="translate(78 265)" d="M0 16H8V0H16V9H24V16H32V33H40V58H48V83H55V110H61V133H55V159H39V150H32V140H25V125H16V117H8V84H25V92H16V83H8V74H0V65V16Z" fill="#F7F3E6" />
+<path id="Vane-tips-71" transform="translate(79 331)" d="M0 0h7v8h-7ZM7 8h8v8h-8ZM7 43h8v16h-8ZM16 51h8v8h-8Z" fill="#716D67" />
+<path id="Feather-midtone-72" transform="translate(86 290)" d="M0 0h10v7h-10ZM8 9h8v16h-8ZM16 26h8v15h-8ZM0 25h8v7h-8ZM8 33h8v8h-8ZM17 41h8v9h-8ZM32 57h8v18h-8ZM40 75h7v24h-7ZM8 66h10v10h-10ZM17 76h8v7h-8ZM25 84h7v9h-7ZM17 102h15v6h-15ZM24 117h15v7h-15ZM33 125h14v10h-14Z" fill="#DDD5C6" />
+<path id="Spine-73" transform="translate(94 298)" d="M9 0h7v24h-7ZM16 24h7v43h-7ZM23 67h7v34h-7ZM30 101h7v26h-7ZM16 94h7v7h-7ZM0 42h8v8h-8ZM8 51h8v8h-8Z" fill="#B8A58F" />
+<path id="Pen-shaft-74" transform="translate(104 424)" d="M0 7H7V0H37V8H44V17H37V26H30V42H37V91H44V159H50V184H46V191H37V183H30V166H22V92H15V26H7V17H0V7Z" fill="#4F2E1B" />
+<path id="Walnut-75" transform="translate(125 449)" d="M0 0h7v24h-7ZM8 65h6v36h-6ZM16 101h6v34h-6Z" fill="#89603C" />
+<path id="Ferrule-76" transform="translate(111 432)" d="M0 0h30v8h-30ZM7 9h16v8h-16ZM29 157h11v18h-11Z" fill="#B67534" />
+<path id="Brass-77" transform="translate(118 433)" d="M0 0h16v7h-16ZM24 159h6v14h-6Z" fill="#F3BB62" />
+<path id="Glint-78" transform="translate(126 433)" d="M0 0h7v6h-7ZM15 159h3v8h-3Z" fill="#FFE39A" />
+<path id="Cuff-79" transform="translate(147 466)" d="M0 0h9v51h-9ZM8 34h10v17h-10Z" fill="#1C1C20" />
+<path id="Arm-band-80" transform="translate(156 482)" d="M0 0h7v17h-7Z" fill="#BA8140" />
+<path id="Hand-outline-81" transform="translate(111 474)" d="M0 0h38v34h-38ZM8 33h22v9h-22Z" fill="#63301D" />
+<path id="Hand-shadow-82" transform="translate(118 474)" d="M0 0h23v33h-23ZM23 1h7v17h-7Z" fill="#DD9164" />
+<path id="Hand-83" transform="translate(119 474)" d="M0 0h14v25h-14ZM7 17h15v15h-15ZM22 0h7v16h-7Z" fill="#F7CB9D" />
+<path id="Thumb-crease-84" transform="translate(133 474)" d="M0 0h8v17h-8ZM9 16h5v17h-5Z" fill="#A75538" />
+</g>
+</g>
+</g>
+</g>
+<g id="background">
+<rect class="paper line" x="23" y="352" width="314" height="132" fill="#f8f8f6"/>
+<path class="ink" d="M19.5 348.5h7v7h-7ZM333.5 348.5h7v7h-7ZM19.5 480.5h7v7h-7ZM333.5 480.5h7v7h-7Z"/>
+<text x="35" y="379" font-size="16"><tspan x="35" y="379">Chris trained in architecture.</tspan><tspan x="35" y="400">Now he designs security tools,</tspan><tspan x="35" y="421">workflows, and AI agents. His</tspan><tspan x="35" y="442">first question hasn’t changed.</tspan><tspan x="35" y="463">Where do people get lost?</tspan></text>
+</g>
+<g id="skills">
+  <g id="workflow-design">
+    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 516) scale(1.4)" d="M1 4H5V5H6V6H7M9 6H10V5H11V4H15M13 2V3H14V4H15V5H14V6H13M1 12H5V11H6V10H7V9H8V7M9 10H10V11H11V12H15M13 10V11H14V12H15V13H14V14H13"/>
+    <text x="47" y="534" font-size="18" class="skill">Workflow design</text>
+    <text x="15" y="560" font-size="16"><tspan x="15" y="560">Finds where work stalls between</tspan><tspan x="15" y="582">teams and removes extra steps.</tspan></text>
+  </g>
+  <path class="line" opacity=".42" d="M15 605H345"/>
+  <g id="design-leadership">
+    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 626) scale(1.4)" d="M1 2H12V9H7V10H6V11H5V12H4V9H1Z M8 12H10V13H11V14H12V12H15V5H14M4 5H5M8 5H9"/>
+    <text x="47" y="644" font-size="18" class="skill">Design leadership</text>
+    <text x="15" y="670" font-size="16"><tspan x="15" y="670">Helps teams decide what to</tspan><tspan x="15" y="692">build, what to cut, and why.</tspan></text>
+  </g>
+  <path class="line" opacity=".42" d="M15 715H345"/>
+  <g id="prototyping-in-code">
+    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 736) scale(1.4)" d="M5 4H4V5H3V6H2V7H1V9H2V10H3V11H4V12H5 M11 4H12V5H13V6H14V7H15V9H14V10H13V11H12V12H11 M9 2V6H8V10H7V14"/>
+    <text x="47" y="754" font-size="18" class="skill">Prototyping in code</text>
+    <text x="15" y="780" font-size="16"><tspan x="15" y="780">Builds the part everyone’s</tspan><tspan x="15" y="802">debating so they can try it.</tspan></text>
+  </g>
+  <path class="line" opacity=".42" d="M15 825H345"/>
+  <g id="ai-tools-for-designers">
+    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 846) scale(1.4)" d="M3 3H13V13H3Z M6 6H10V10H6Z M5 1V3M8 1V3M11 1V3M5 13V15M8 13V15M11 13V15M1 5H3M1 8H3M1 11H3M13 5H15M13 8H15M13 11H15"/>
+    <text x="47" y="864" font-size="18" class="skill">AI tools for designers</text>
+    <text x="15" y="890" font-size="16"><tspan x="15" y="890">Turns past design critiques</tspan><tspan x="15" y="912">into checks for the next draft.</tspan></text>
+  </g>
+</g>
+</svg>
