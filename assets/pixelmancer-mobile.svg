@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="950" viewBox="0 0 360 950" role="img" aria-labelledby="title description">
 <title id="title">Chris Yu · Product Designer &amp; Design Engineer</title>
-<desc id="description">Chris with a quill, a scroll, and two pixel-art faeries representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris trained in Architecture. Now he builds security software, workflows, and AI agents. He still shepherds people with design &amp; technology. Polymath (passive). Draws on architecture, art, and code to solve design problems. Sets Vision. Builds working prototypes to show teams what’s possible. Connect the Dots. Finds the shared problem behind seemingly unrelated behavior. Raise Tides. Builds a culture where people help each other grow.</desc>
+<desc id="description">Chris with a quill, a scroll, and two pixel-art faeries representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris is a product design leader who still builds. He hones his craft by coding prototypes and making tools for other designers. Polymath (passive). Draws on architecture, art, and code to solve design problems. Sets Vision. Builds working prototypes to show teams what’s possible. Connect the Dots. Finds the shared problem behind seemingly unrelated behavior. Raise Tides. Builds a culture where people help each other grow.</desc>
 <style>
   .paper { fill:#f8f8f6 }
   .line { stroke:#141414 }
@@ -433,7 +433,7 @@
 <g id="background">
 <rect class="paper line" x="23" y="352" width="314" height="132" fill="#f8f8f6"/>
 <path class="ink" d="M19.5 348.5h7v7h-7ZM333.5 348.5h7v7h-7ZM19.5 480.5h7v7h-7ZM333.5 480.5h7v7h-7Z"/>
-<text x="32" y="379" font-size="15.25"><tspan x="32" y="379">Chris trained in Architecture.</tspan><tspan x="32" y="400">Now he builds security software,</tspan><tspan x="32" y="421">workflows, and AI agents.</tspan><tspan x="32" y="442">He still shepherds people with</tspan><tspan x="32" y="463">design &amp; technology.</tspan></text>
+<text x="32" y="379" font-size="15.25"><tspan x="32" y="379">Chris is a product design</tspan><tspan x="32" y="400">leader who still builds.</tspan><tspan x="32" y="421">He hones his craft by coding</tspan><tspan x="32" y="442">prototypes and making tools</tspan><tspan x="32" y="463">for other designers.</tspan></text>
 </g>
 <g id="skills">
   <g id="polymath">
