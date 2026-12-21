@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/pixelmancer-mobile.svg">
-  <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu, product designer and design engineer, illustrated with a quill, a scroll, and two floating lights representing AI agents. His background and skills are also available as text below.">
+  <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu, product designer and design engineer, illustrated with a quill, a scroll, and two pixel-art faeries representing AI agents. His background and skills are also available as text below.">
 </picture>
 
 [Portfolio](https://chriszyu.com) · [LinkedIn](https://www.linkedin.com/in/chriszyu/) · [Design Storytelling](https://github.com/chriszyu/design-storytelling) · [Blueprint Morph](https://github.com/chriszyu/ux-redesign-video-skill)
@@ -18,13 +18,8 @@ Chris trained in Architecture. Now he builds security software, workflows, and A
 
 ### Skills
 
-**Untangle**  
-Removes extra steps without hiding important choices.
-
----
-
-**Connect the Dots**  
-Finds the shared problem behind seemingly unrelated requests.
+**Polymath** *(passive)*  
+Draws on architecture, art, and code to solve design problems.
 
 ---
 
@@ -33,8 +28,13 @@ Builds working prototypes to show teams what’s possible.
 
 ---
 
-**Polymath** *(passive)*  
-Draws on architecture, art, and code to solve design problems.
+**Connect the Dots**  
+Finds the shared problem behind seemingly unrelated behavior.
+
+---
+
+**Raise Tides**  
+Builds a culture where people help each other grow.
 
 </details>
 
