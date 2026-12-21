@@ -1,10 +1,10 @@
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/pixelmancer-mobile.svg">
   <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu, product designer and design engineer, illustrated with a quill, a scroll, and two pixel-art faeries representing AI agents. His background and skills are also available as text below.">
-</picture>
+</picture> 
 
 <details>
-<summary><strong>Read the profile as text</strong></summary>
+<summary><strong>[ Read the profile as text ]</strong></summary>
 
 ### Chris Yu
 
