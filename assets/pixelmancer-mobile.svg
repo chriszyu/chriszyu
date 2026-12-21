@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="1005" viewBox="0 0 360 1005" role="img" aria-labelledby="title description">
-<title id="title">Chris Yu the Pixelmancer</title>
-<desc id="description">Chris holds a quill and a scroll. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris trained in architecture. Now he designs security tools, workflows, and AI agents. His first question hasn’t changed. Where do people get lost? Design Engine. His AI tools gain +1 judgment per critique. Stacks forever. Déjà Vu. Repeat a task twice. Lose a Saturday. Gain a shortcut. Untangle. Remove a step from a workflow. If no one misses it, play again. Find the Plot. Shuffle the notes. Draw the decision that changed the story.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="950" viewBox="0 0 360 950" role="img" aria-labelledby="title description">
+<title id="title">Chris Yu · Product Designer &amp; Design Engineer</title>
+<desc id="description">Chris as the Pixelmancer with a quill and scroll. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris trained in architecture. Now he designs security tools, workflows, and AI agents. His first question hasn’t changed. Where do people get lost? Workflow design. Finds where work stalls between teams and removes extra steps. Design leadership. Helps teams decide what to build, what to cut, and why. Prototyping in code. Builds the part everyone’s debating so they can try it. AI tools for designers. Turns past design critiques into checks for the next draft.</desc>
 <style>
   .paper { fill:#f8f8f6 }
   .line { stroke:#141414 }
@@ -54,26 +54,27 @@
     <path class="ink" opacity=".24" d="M0 0h1v1H0ZM2 2h1v1H2Z"/>
   </pattern>
 </defs>
-<rect class="paper line" x=".75" y=".75" width="358.5" height="1003.5" stroke-width="1.5"/>
+<rect class="paper line" x=".75" y=".75" width="358.5" height="948.5" stroke-width="1.5"/>
 <g id="identity">
-  <text x="15" y="31" font-size="24" class="heading"><tspan x="15" y="31">Chris Yu</tspan><tspan x="15" y="57">the Pixelmancer</tspan></text>
+  <text x="15" y="37" font-size="30" class="heading">Chris Yu</text>
+  <text x="15" y="62" font-size="15.5">Product Designer &amp; Design Engineer</text>
   <g id="experience" shape-rendering="crispEdges">
-    <g id="docusign" transform="translate(226 22) scale(1.3)">
+    <g id="docusign" transform="translate(226 13) scale(1.3)">
       <title>Docusign</title>
       <rect class="ink" width="20" height="20"/>
       <path class="mark" d="M7 3H14V4H16V5H17V11H16V12H15V13H13V9H12V8H11V7H7Z M3 7H7V13H13V17H3Z"/>
     </g>
-    <g id="arista-networks" transform="translate(257 22) scale(1.3)">
+    <g id="arista-networks" transform="translate(257 13) scale(1.3)">
       <title>Arista Networks</title>
       <rect class="ink" width="20" height="20"/>
       <path class="mark" d="M2 15H3V13H4V12H5V10H6V9H7V7H8V5H9V4H11V5H12V7H13V9H14V10H15V12H16V13H17V15H18V16H15V15H14V13H13V12H12V10H11V8H9V10H8V11H12V12H11V13H7V14H6V15H5V16H2Z"/>
     </g>
-    <g id="smartsheet" transform="translate(288 22) scale(1.3)">
+    <g id="smartsheet" transform="translate(288 13) scale(1.3)">
       <title>Smartsheet</title>
       <rect class="ink" width="20" height="20"/>
       <path class="mark" d="M4 3H16V4H15V5H14V6H13V7H12V8H11V9H10V10H9V9H8V8H6V9H5V10H7V11H8V13H9V15H10V13H11V11H12V10H13V8H14V7H15V6H16V17H14V16H11V15H10V16H8V17H3V16H4Z"/>
     </g>
-    <g id="bank-of-america" transform="translate(319 22) scale(1.3)">
+    <g id="bank-of-america" transform="translate(319 13) scale(1.3)">
       <title>Bank of America</title>
       <rect class="ink" width="20" height="20"/>
       <path class="mark" d="M1 9H2V8H4V7H6V8H5V9H3V10H1Z M3 11H4V10H6V9H8V10H7V11H5V12H3Z M6 13H7V12H9V11H11V10H13V9H15V8H17V10H15V11H13V12H11V13H9V14H6Z M9 15H11V14H13V13H15V12H17V11H19V13H17V14H15V15H13V16H9Z M6 6H9V7H11V8H13V9H10V8H8V7H6Z M9 4H12V5H14V6H16V7H13V6H11V5H9Z"/>
@@ -179,39 +180,34 @@
 </g>
 </g>
 </g>
-<g id="lore">
+<g id="background">
 <rect class="paper line" x="23" y="352" width="314" height="132" fill="#f8f8f6"/>
 <path class="ink" d="M19.5 348.5h7v7h-7ZM333.5 348.5h7v7h-7ZM19.5 480.5h7v7h-7ZM333.5 480.5h7v7h-7Z"/>
 <text x="35" y="379" font-size="16"><tspan x="35" y="379">Chris trained in architecture.</tspan><tspan x="35" y="400">Now he designs security tools,</tspan><tspan x="35" y="421">workflows, and AI agents. His</tspan><tspan x="35" y="442">first question hasn’t changed.</tspan><tspan x="35" y="463">Where do people get lost?</tspan></text>
 </g>
-<g id="passive-abilities">
-  <text x="15" y="528" font-size="24" class="heading">Passive Abilities</text>
-  <path class="line" d="M15 541H345"/>
-  <g id="design-engine">
-    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 558) scale(1.4)" d="M3 3H13V13H3Z M6 6H10V10H6Z M5 1V3M8 1V3M11 1V3M5 13V15M8 13V15M11 13V15M1 5H3M1 8H3M1 11H3M13 5H15M13 8H15M13 11H15"/>
-    <text x="47" y="576" font-size="18" class="skill">Design Engine</text>
-    <text x="15" y="602" font-size="16"><tspan x="15" y="602">His AI tools gain +1 judgment</tspan><tspan x="15" y="624">per critique. Stacks forever.</tspan></text>
+<g id="skills">
+  <g id="workflow-design">
+    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 516) scale(1.4)" d="M1 4H5V5H6V6H7M9 6H10V5H11V4H15M13 2V3H14V4H15V5H14V6H13M1 12H5V11H6V10H7V9H8V7M9 10H10V11H11V12H15M13 10V11H14V12H15V13H14V14H13"/>
+    <text x="47" y="534" font-size="18" class="skill">Workflow design</text>
+    <text x="15" y="560" font-size="16"><tspan x="15" y="560">Finds where work stalls between</tspan><tspan x="15" y="582">teams and removes extra steps.</tspan></text>
   </g>
-  <path class="line" opacity=".32" d="M15 642H345"/>
-  <g id="deja-vu">
-    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 657) scale(1.4)" d="M3 1H13M3 15H13M4 2V5H5V6H6V7H7V9H6V10H5V11H4V14M12 2V5H11V6H10V7H9V9H10V10H11V11H12V14M6 5H10M6 13H10M7 12H9"/>
-    <text x="47" y="675" font-size="18" class="skill">Déjà Vu</text>
-    <text x="15" y="701" font-size="16"><tspan x="15" y="701">Repeat a task twice.</tspan><tspan x="15" y="723">Lose a Saturday. Gain a shortcut.</tspan></text>
+  <path class="line" opacity=".42" d="M15 605H345"/>
+  <g id="design-leadership">
+    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 626) scale(1.4)" d="M1 2H12V9H7V10H6V11H5V12H4V9H1Z M8 12H10V13H11V14H12V12H15V5H14M4 5H5M8 5H9"/>
+    <text x="47" y="644" font-size="18" class="skill">Design leadership</text>
+    <text x="15" y="670" font-size="16"><tspan x="15" y="670">Helps teams decide what to</tspan><tspan x="15" y="692">build, what to cut, and why.</tspan></text>
   </g>
-</g>
-<g id="active-abilities">
-  <text x="15" y="778" font-size="24" class="heading">Active Abilities</text>
-  <path class="line" d="M15 791H345"/>
-  <g id="untangle">
-    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 808) scale(1.4)" d="M1 4H5V5H6V6H7M9 6H10V5H11V4H15M13 2V3H14V4H15V5H14V6H13M1 12H5V11H6V10H7V9H8V7M9 10H10V11H11V12H15M13 10V11H14V12H15V13H14V14H13"/>
-    <text x="47" y="826" font-size="18" class="skill">Untangle</text>
-    <text x="15" y="852" font-size="16"><tspan x="15" y="852">Remove a step from a workflow.</tspan><tspan x="15" y="874">If no one misses it, play again.</tspan></text>
+  <path class="line" opacity=".42" d="M15 715H345"/>
+  <g id="prototyping-in-code">
+    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 736) scale(1.4)" d="M5 4H4V5H3V6H2V7H1V9H2V10H3V11H4V12H5 M11 4H12V5H13V6H14V7H15V9H14V10H13V11H12V12H11 M9 2V6H8V10H7V14"/>
+    <text x="47" y="754" font-size="18" class="skill">Prototyping in code</text>
+    <text x="15" y="780" font-size="16"><tspan x="15" y="780">Builds the part everyone’s</tspan><tspan x="15" y="802">debating so they can try it.</tspan></text>
   </g>
-  <path class="line" opacity=".32" d="M15 892H345"/>
-  <g id="find-the-plot">
-    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 907) scale(1.4)" d="M2 3H8V4H9V3H14V13H9V14H7V13H2Z M8 4V13M4 6H6M4 9H6M10 6H12M10 9H12"/>
-    <text x="47" y="925" font-size="18" class="skill">Find the Plot</text>
-    <text x="15" y="951" font-size="16"><tspan x="15" y="951">Shuffle the notes. Draw the</tspan><tspan x="15" y="973">decision that changed the story.</tspan></text>
+  <path class="line" opacity=".42" d="M15 825H345"/>
+  <g id="ai-tools-for-designers">
+    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 846) scale(1.4)" d="M3 3H13V13H3Z M6 6H10V10H6Z M5 1V3M8 1V3M11 1V3M5 13V15M8 13V15M11 13V15M1 5H3M1 8H3M1 11H3M13 5H15M13 8H15M13 11H15"/>
+    <text x="47" y="864" font-size="18" class="skill">AI tools for designers</text>
+    <text x="15" y="890" font-size="16"><tspan x="15" y="890">Turns past design critiques</tspan><tspan x="15" y="912">into checks for the next draft.</tspan></text>
   </g>
 </g>
 </svg>
