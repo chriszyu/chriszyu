@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/pixelmancer-mobile.svg">
-  <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu, product designer and design engineer, illustrated with a quill and scroll. His background and skills are also available as text below.">
+  <img src="./assets/pixelmancer.svg" width="100%" alt="Chris Yu, product designer and design engineer, illustrated with a quill, a scroll, and two floating lights representing AI agents. His background and skills are also available as text below.">
 </picture>
 
 [Portfolio](https://chriszyu.com) · [LinkedIn](https://www.linkedin.com/in/chriszyu/) · [Design Storytelling](https://github.com/chriszyu/design-storytelling) · [Blueprint Morph](https://github.com/chriszyu/ux-redesign-video-skill)
@@ -12,29 +12,29 @@
 
 Product Designer & Design Engineer
 
-Chris trained in architecture. Now he designs security tools, workflows, and AI agents. His first question hasn’t changed. Where do people get lost?
+Chris trained in Architecture. Now he builds security software, workflows, and AI agents. He still shepherds people with design & technology.
 
 **Experience**　Docusign · Arista Networks · Smartsheet · Bank of America
 
 ### Skills
 
-**Workflow design**  
-Finds where work stalls between teams and removes extra steps.
+**Untangle**  
+Removes extra steps without hiding important choices.
 
 ---
 
-**Design leadership**  
-Helps teams decide what to build, what to cut, and why.
+**Connect the Dots**  
+Finds the shared problem behind seemingly unrelated requests.
 
 ---
 
-**Prototyping in code**  
-Builds the part everyone’s debating so they can try it.
+**Sets Vision**  
+Builds working prototypes to show teams what’s possible.
 
 ---
 
-**AI tools for designers**  
-Turns past design critiques into checks for the next draft.
+**Polymath** *(passive)*  
+Draws on architecture, art, and code to solve design problems.
 
 </details>
 
