@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="748" height="990" viewBox="0 0 748 990" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="748" height="964" viewBox="0 0 748 964" role="img" aria-labelledby="title description">
 <title id="title">Chris Yu the Pixelmancer</title>
-<desc id="description">Chris with a quill, a scroll, and two pixel-art faeries representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris is a product design leader who still builds. He hones his craft by coding prototypes and making tools for other designers. Polymath (passive). Draws on architecture, art, and code to solve design problems. Sets Vision. Builds working prototypes to show teams what’s possible. Connect the Dots. Finds the shared problem behind seemingly unrelated behavior. Raise Tides. Builds a culture where people help each other grow.</desc>
+<desc id="description">Chris with a quill, a scroll, and two pixel-art faeries representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris is a product design leader who still builds. He hones his craft by coding prototypes &amp; design tools. Polymath (passive). Draws on architecture, art, and code to solve design problems. Sets Vision. Builds working prototypes to show teams what’s possible. Connect the Dots. Finds the shared problem behind seemingly unrelated behavior. Raise Tides. Builds a culture where people help each other grow.</desc>
 <style>
   .paper { fill:#f8f8f6 }
   .line { stroke:#141414 }
@@ -126,7 +126,7 @@
     <stop offset="1" stop-color="#ffb735" stop-opacity="0"/>
   </radialGradient>
 </defs>
-<rect class="paper line" x=".75" y=".75" width="746.5" height="988.5" stroke-width="1.5"/>
+<rect class="paper line" x=".75" y=".75" width="746.5" height="962.5" stroke-width="1.5"/>
 <g id="identity">
   <text x="24" y="47" font-size="34" class="heading">Chris Yu</text>
   <text x="176" y="42" font-size="16.5">the Pixelmancer</text>
@@ -431,11 +431,11 @@
 </g>
 </g>
 <g id="background">
-<rect class="paper line" x="58" y="484" width="632" height="103" fill="#f8f8f6"/>
-<path class="ink" d="M54.5 480.5h7v7h-7ZM686.5 480.5h7v7h-7ZM54.5 583.5h7v7h-7ZM686.5 583.5h7v7h-7Z"/>
-<text x="78" y="514" font-size="17"><tspan x="78" y="514">Chris is a product design leader who still builds.</tspan><tspan x="78" y="540">He hones his craft by coding prototypes and</tspan><tspan x="78" y="566">making tools for other designers.</tspan></text>
+<rect class="paper line" x="58" y="484" width="632" height="77" fill="#f8f8f6"/>
+<path class="ink" d="M54.5 480.5h7v7h-7ZM686.5 480.5h7v7h-7ZM54.5 557.5h7v7h-7ZM686.5 557.5h7v7h-7Z"/>
+<text x="78" y="514" font-size="17"><tspan x="78" y="514">Chris is a product design leader who still builds.</tspan><tspan x="78" y="540">He hones his craft by coding prototypes &amp; design tools.</tspan></text>
 </g>
-<g id="skills">
+<g id="skills" transform="translate(0 -26)">
   <g id="polymath">
     <g class="skill-symbol" transform="translate(24 630) scale(1.32)">
       <path d="M12 2.2 22 7.6 12 13 2 7.6Z M2 12l10 5.4L22 12M2 16.4l10 5.4 10-5.4"/>
