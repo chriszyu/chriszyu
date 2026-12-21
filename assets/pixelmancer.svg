@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="748" height="990" viewBox="0 0 748 990" role="img" aria-labelledby="title description">
 <title id="title">Chris Yu · Product Designer &amp; Design Engineer</title>
-<desc id="description">Chris with a quill, a scroll, and two floating lights representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris trained in Architecture. Now he builds security software, workflows, and AI agents. He still shepherds people with design &amp; technology. Untangle. Removes extra steps without hiding important choices. Connect the Dots. Finds the shared problem behind seemingly unrelated requests. Sets Vision. Builds working prototypes to show teams what’s possible. Polymath (passive). Draws on architecture, art, and code to solve design problems.</desc>
+<desc id="description">Chris with a quill, a scroll, and two pixel-art faeries representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris trained in Architecture. Now he builds security software, workflows, and AI agents. He still shepherds people with design &amp; technology. Polymath (passive). Draws on architecture, art, and code to solve design problems. Sets Vision. Builds working prototypes to show teams what’s possible. Connect the Dots. Finds the shared problem behind seemingly unrelated behavior. Raise Tides. Builds a culture where people help each other grow.</desc>
 <style>
   .paper { fill:#f8f8f6 }
   .line { stroke:#141414 }
@@ -48,19 +48,22 @@
     #magic .four {animation-delay:-.6s}
     #magic .five {animation-delay:-1.85s}
     }
-  .foil { opacity:0 }
-  .iridescence { opacity:.14 }
-  .wing { fill:#fff; fill-opacity:.93; stroke-width:1.4; stroke-linejoin:round }
+  #cracked-ice { opacity:.82 }
+  .facet { opacity:.21 }
+  .iridescence { opacity:.12 }
+  .wings-out { opacity:0 }
   .skill-symbol { fill:none; stroke:#161616; stroke-width:1.85; stroke-linecap:round; stroke-linejoin:round }
   @media (prefers-color-scheme:dark) {
     .skill-symbol { stroke:#f0f4f8 }
     .iridescence { opacity:.09 }
+    #cracked-ice { opacity:.42 }
   }
-  @keyframes glint {
-    0%, 6% { transform:translateX(-580px); opacity:0 }
-    9% { opacity:.85 }
-    26% { opacity:.85 }
-    30%, 100% { transform:translateX(930px); opacity:0 }
+  @keyframes refract {
+    0%, 9%, 100% {opacity:.21}
+    2.3% {opacity:.53}
+    3.8% {opacity:.96}
+    5.2% {opacity:.48}
+    6.4% {opacity:.62}
   }
   @keyframes hover-left {
     0%,100% {transform:translate(0,0)}
@@ -75,20 +78,19 @@
     53% {transform:translate(-8px,26px)}
     76% {transform:translate(8px,14px)}
   }
-  @keyframes flutter {
-    0%,100% {transform:scale(1,1)}
-    50% {transform:scale(1.08,.54)}
-  }
+  @keyframes lift { 0%,100% {opacity:1} 50% {opacity:0} }
+  @keyframes spread { 0%,100% {opacity:0} 50% {opacity:1} }
   @keyframes pulse {
     0%,100% {opacity:.76;transform:scale(.9)}
     50% {opacity:1;transform:scale(1.12)}
   }
   @media (prefers-reduced-motion:no-preference) {
-    .foil { animation:glint 12s linear infinite }
-    .blue-familiar { animation:hover-left 7.6s ease-in-out infinite }
-    .amber-familiar { animation:hover-right 9.2s ease-in-out -4s infinite }
-    .wing { animation:flutter .38s ease-in-out infinite }
-    .amber-familiar .wing { animation-duration:.47s }
+    .facet { animation:refract 12s ease-in-out infinite }
+    .blue-familiar { animation:hover-left 7.6s steps(12) infinite }
+    .amber-familiar { animation:hover-right 9.2s steps(12) -4s infinite }
+    .wings-up { animation:lift .42s steps(1,end) infinite }
+    .wings-out { animation:spread .42s steps(1,end) infinite }
+    .amber-familiar .wings-up, .amber-familiar .wings-out { animation-duration:.52s }
     .aura { animation:pulse 2.4s ease-in-out infinite }
     .amber-familiar .aura { animation-delay:-1.3s }
   }
@@ -102,38 +104,26 @@
     <stop offset=".51" stop-color="#fff5dc" stop-opacity=".32"/><stop offset=".75" stop-color="#ecbaff" stop-opacity=".62"/>
     <stop offset="1" stop-color="#8fdaf6"/>
   </linearGradient>
-  <linearGradient id="spectrum">
-    <stop stop-color="#8ea6ff" stop-opacity="0"/>
-    <stop offset=".21" stop-color="#9ba5ff" stop-opacity=".18"/>
-    <stop offset=".37" stop-color="#56edff" stop-opacity=".32"/>
-    <stop offset=".47" stop-color="#92ffe5" stop-opacity=".42"/>
-    <stop offset=".52" stop-color="#ffffd7" stop-opacity=".6"/>
-    <stop offset=".58" stop-color="#ffdda2" stop-opacity=".32"/>
-    <stop offset=".66" stop-color="#f9aff8" stop-opacity=".35"/>
-    <stop offset=".8" stop-color="#a8a0ff" stop-opacity=".22"/>
-    <stop offset="1" stop-color="#91ccff" stop-opacity="0"/>
+  <linearGradient id="prism-0" gradientUnits="userSpaceOnUse" x2="124" y2="-49" spreadMethod="reflect">
+    <stop offset="0" stop-color="#8ea4fe"/><stop offset="0.25" stop-color="#87f3fe"/><stop offset="0.5" stop-color="#f3ffff"/><stop offset="0.75" stop-color="#dda3f2"/><stop offset="1" stop-color="#a9c7ff"/>
+  </linearGradient>
+  <linearGradient id="prism-1" gradientUnits="userSpaceOnUse" x2="-31" y2="86" spreadMethod="reflect">
+    <stop offset="0" stop-color="#c8b5ff"/><stop offset="0.25" stop-color="#fff7fe"/><stop offset="0.5" stop-color="#9fe7ff"/><stop offset="0.75" stop-color="#84e6cf"/><stop offset="1" stop-color="#fff4ce"/>
+  </linearGradient>
+  <linearGradient id="prism-2" gradientUnits="userSpaceOnUse" x2="57" y2="61" spreadMethod="reflect">
+    <stop offset="0" stop-color="#fff"/><stop offset="0.25" stop-color="#ffdaab"/><stop offset="0.5" stop-color="#ffc9e7"/><stop offset="0.75" stop-color="#bfbaff"/><stop offset="1" stop-color="#f7fdff"/>
+  </linearGradient>
+  <linearGradient id="prism-3" gradientUnits="userSpaceOnUse" x2="-93" y2="-65" spreadMethod="reflect">
+    <stop offset="0" stop-color="#6bb5ee"/><stop offset="0.25" stop-color="#c4e7ff"/><stop offset="0.5" stop-color="#fff"/><stop offset="0.75" stop-color="#bcfff3"/><stop offset="1" stop-color="#b0beff"/>
   </linearGradient>
   <clipPath id="field-clip"><rect width="700" height="460"/></clipPath>
-  <pattern id="foil-dots" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="skewX(24)">
-    <circle cx="1" cy="1" r=".97" fill="white"/><circle cx="4" cy="4" r=".97" fill="white"/>
-  </pattern>
-  <linearGradient id="sparkle-fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
-  <mask id="sparkle-strip" maskUnits="userSpaceOnUse" x="0" y="0" width="218" height="460">
-    <rect width="218" height="460" fill="url(#sparkle-fade)"/>
-  </mask>
   <radialGradient id="blue-halo">
     <stop stop-color="#34cce8" stop-opacity=".93"/><stop offset=".36" stop-color="#34cce8" stop-opacity=".56"/>
     <stop offset="1" stop-color="#34cce8" stop-opacity="0"/>
   </radialGradient>
-  <radialGradient id="blue-orb" cx=".45" cy=".42" r=".59">
-    <stop offset=".23" stop-color="#fff"/><stop offset=".52" stop-color="#d1ffff"/><stop offset="1" stop-color="#34cce8"/>
-  </radialGradient>
   <radialGradient id="amber-halo">
     <stop stop-color="#ffb735" stop-opacity=".93"/><stop offset=".36" stop-color="#ffb735" stop-opacity=".56"/>
     <stop offset="1" stop-color="#ffb735" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="amber-orb" cx=".45" cy=".42" r=".59">
-    <stop offset=".23" stop-color="#fff"/><stop offset=".52" stop-color="#fff2b3"/><stop offset="1" stop-color="#ffb735"/>
   </radialGradient>
 </defs>
 <rect class="paper line" x=".75" y=".75" width="746.5" height="988.5" stroke-width="1.5"/>
@@ -166,14 +156,134 @@
 <g id="portrait-field">
 <g id="hologram" transform="translate(24 72) scale(1.000000 1.007609)" clip-path="url(#field-clip)">
   <rect class="iridescence" width="700" height="460" fill="url(#pearl)"/>
-  <g class="foil">
-    <g transform="skewX(-24)">
-      <rect width="354" height="460" fill="url(#spectrum)"/>
-      <rect x="172" width="4" height="460" fill="#fff" opacity=".38"/>
-      <rect x="161" width="1.5" height="460" fill="#fff" opacity=".64"/>
-      <g transform="translate(58 0)" mask="url(#sparkle-strip)">
-        <rect width="218" height="460" fill="url(#foil-dots)"/>
-      </g>
+  <!-- Fixed ice facets, grouped by the time they catch the light. -->
+  <g id="cracked-ice">
+    <g class="facet" style="animation-delay:0.450s">
+      <path fill="url(#prism-2)" d="M72,-12 -20,40 -20,-12Z"/>
+      <path fill="url(#prism-3)" d="M-7,58 -20,88 -20,40Z"/>
+      <path fill="white" d="M72,-12 -20,40 -20,36Z"/>
+    </g>
+    <g class="facet" style="animation-delay:0.587s">
+      <path fill="url(#prism-0)" d="M-20,40 31,42 -7,58ZM78,81 29,107 31,42ZM29,107 57,125 -13,125ZM-13,125 -20,88 29,107Z"/>
+      <path fill="url(#prism-1)" d="M57,125 64,167 4,157ZM64,167 53,223 -20,217Z"/>
+      <path fill="url(#prism-2)" d="M95,-12 31,42 72,-12ZM98,36 95,-12 127,12ZM29,107 -20,88 -7,58ZM-13,125 57,125 -20,128Z"/>
+      <path fill="url(#prism-3)" d="M72,-12 31,42 -20,40ZM-7,58 31,42 29,107ZM-20,128 -20,88 -13,125ZM89,90 94,138 57,125ZM-20,172 -20,128 4,157ZM4,157 -20,128 57,125Z"/>
+      <path fill="white" d="M98,36 95,-12 96,-11ZM-20,40 31,42 27,44ZM-7,58 31,42 31,49ZM-20,128 -20,88 -19,91ZM57,125 64,167 58,166ZM64,167 53,223 51,223Z"/>
+    </g>
+    <g class="facet" style="animation-delay:0.724s">
+      <path fill="url(#prism-0)" d="M127,12 95,-12 157,-12Z"/>
+      <path fill="url(#prism-1)" d="M78,81 98,36 89,90ZM4,157 64,167 -20,172ZM64,167 -20,217 -20,172Z"/>
+      <path fill="url(#prism-2)" d="M95,-12 98,36 31,42Z"/>
+      <path fill="url(#prism-3)" d="M157,-12 180,39 127,12ZM31,42 98,36 78,81ZM89,90 29,107 78,81ZM89,90 57,125 29,107ZM57,125 94,138 114,178ZM21,396 -20,361 72,358Z"/>
+      <path fill="white" d="M127,12 95,-12 101,-12ZM78,81 98,36 97,42ZM4,157 64,167 61,167ZM57,125 94,138 96,142ZM64,167 -20,217 -20,211Z"/>
+    </g>
+    <g class="facet" style="animation-delay:0.861s">
+      <path fill="url(#prism-0)" d="M57,125 114,178 64,167ZM53,223 29,265 -20,292ZM53,223 -20,292 -20,217Z"/>
+      <path fill="url(#prism-1)" d="M182,170 114,178 132,152ZM53,223 64,167 97,190ZM29,265 -20,322 -20,292Z"/>
+      <path fill="url(#prism-2)" d="M200,15 201,54 180,39ZM98,36 180,39 163,77ZM177,86 94,138 89,90ZM94,138 170,145 132,152Z"/>
+      <path fill="url(#prism-3)" d="M163,77 89,90 98,36ZM29,265 113,308 39,338ZM-20,322 39,338 46,348ZM46,348 -20,361 -20,322Z"/>
+      <path fill="white" d="M98,36 180,39 178,43ZM177,86 94,138 93,133ZM57,125 114,178 108,177ZM182,170 114,178 116,176ZM46,348 -20,361 -20,358Z"/>
+    </g>
+    <g class="facet" style="animation-delay:0.998s">
+      <path fill="url(#prism-0)" d="M127,12 180,39 98,36ZM200,15 157,-12 223,-12ZM251,-12 266,31 231,15ZM231,15 266,31 201,54ZM177,86 89,90 163,77ZM186,94 170,145 177,86ZM97,190 64,167 114,178ZM53,223 101,276 29,265ZM21,396 43,418 -20,428ZM-20,428 -20,361 21,396Z"/>
+      <path fill="url(#prism-1)" d="M97,190 84,218 53,223ZM53,223 84,218 101,276ZM134,281 101,276 144,268ZM46,348 39,338 72,358ZM114,361 43,418 72,358ZM-20,428 39,475 -20,475Z"/>
+      <path fill="url(#prism-2)" d="M163,77 180,39 177,86ZM213,73 177,86 180,39ZM248,78 226,86 201,54ZM132,152 170,145 182,170ZM132,152 114,178 94,138ZM170,145 201,191 182,170ZM157,244 209,224 168,251ZM29,265 39,338 -20,322ZM134,281 138,318 113,308ZM-20,428 43,418 39,475ZM43,418 110,424 96,475Z"/>
+      <path fill="url(#prism-3)" d="M180,39 157,-12 200,15ZM201,54 223,-12 231,15ZM231,15 223,-12 251,-12ZM180,39 201,54 213,73ZM201,54 266,31 248,78ZM114,178 84,218 97,190ZM113,308 101,276 134,281ZM114,361 110,424 43,418Z"/>
+      <path fill="white" d="M231,15 223,-12 226,-12ZM213,73 177,86 177,82ZM186,94 170,145 171,139ZM114,178 84,218 85,215ZM53,223 84,218 85,221ZM53,223 101,276 93,275ZM134,281 138,318 137,317ZM134,281 101,276 106,275ZM114,361 110,424 107,424ZM-20,428 43,418 43,420Z"/>
+    </g>
+    <g class="facet" style="animation-delay:1.135s">
+      <path fill="url(#prism-0)" d="M300,4 251,-12 320,-12ZM177,86 170,145 94,138ZM235,140 170,145 186,94ZM262,185 201,191 241,150ZM84,218 157,244 144,268ZM114,361 146,375 153,401Z"/>
+      <path fill="url(#prism-1)" d="M177,86 226,86 186,94ZM201,191 157,244 182,170ZM222,289 209,224 244,240ZM138,318 114,361 113,308ZM72,358 43,418 21,396Z"/>
+      <path fill="url(#prism-2)" d="M213,73 201,54 226,86ZM248,78 266,31 261,85ZM170,145 235,140 201,191ZM182,170 157,244 84,218ZM29,265 101,276 113,308ZM144,268 138,318 134,281ZM72,358 -20,361 46,348ZM39,338 113,308 114,361Z"/>
+      <path fill="url(#prism-3)" d="M223,-12 201,54 200,15ZM261,85 235,140 226,86ZM182,170 84,218 114,178ZM84,218 144,268 101,276ZM168,251 209,224 222,289ZM144,268 204,317 138,318ZM39,338 114,361 72,358ZM164,413 110,424 153,401ZM43,418 96,475 39,475ZM143,475 96,475 133,459Z"/>
+      <path fill="white" d="M177,86 226,86 223,87ZM235,140 170,145 171,141ZM170,145 235,140 232,144ZM182,170 157,244 149,241ZM84,218 144,268 139,269ZM168,251 209,224 210,229ZM144,268 138,318 138,316ZM144,268 204,317 201,317ZM39,338 114,361 111,361ZM43,418 96,475 90,475ZM143,475 96,475 99,474Z"/>
+    </g>
+    <g class="facet" style="animation-delay:1.272s">
+      <path fill="url(#prism-0)" d="M305,177 299,230 274,204ZM274,204 262,185 305,177ZM222,289 144,268 168,251ZM168,251 144,268 157,244ZM133,459 96,475 110,424ZM220,416 143,475 164,413Z"/>
+      <path fill="url(#prism-1)" d="M312,59 266,31 329,50ZM336,80 329,50 385,47ZM261,85 277,149 235,140ZM241,150 201,191 235,140ZM262,185 209,224 201,191ZM244,240 209,224 251,224ZM133,459 164,413 143,475Z"/>
+      <path fill="url(#prism-2)" d="M266,31 251,-12 300,4ZM235,140 277,149 241,150ZM262,185 251,224 209,224ZM146,375 218,373 156,381ZM110,424 164,413 133,459Z"/>
+      <path fill="url(#prism-3)" d="M226,86 177,86 213,73ZM261,85 226,86 248,78ZM312,59 315,94 261,85ZM261,85 266,31 312,59ZM186,94 226,86 235,140ZM261,85 315,94 299,145ZM201,191 209,224 157,244ZM274,204 299,230 251,224ZM144,268 222,289 204,317ZM138,318 146,375 114,361ZM138,318 218,373 146,375ZM153,401 146,375 164,413Z"/>
+      <path fill="white" d="M266,31 251,-12 256,-10ZM312,59 315,94 314,94ZM312,59 266,31 269,32ZM261,85 315,94 314,98ZM241,150 201,191 205,186ZM262,185 209,224 209,222ZM222,289 144,268 145,267ZM168,251 144,268 145,267ZM153,401 146,375 147,377ZM133,459 164,413 162,419ZM220,416 143,475 145,470Z"/>
+    </g>
+    <g class="facet" style="animation-delay:1.409s">
+      <path fill="url(#prism-0)" d="M329,50 320,-12 362,12ZM329,50 315,94 312,59ZM336,80 366,99 315,94ZM251,224 267,265 244,240ZM220,416 164,413 156,381ZM220,416 225,475 143,475Z"/>
+      <path fill="url(#prism-1)" d="M320,-12 329,50 300,4ZM362,12 385,47 329,50ZM362,12 320,-12 384,-12ZM315,94 329,50 336,80ZM400,72 366,99 385,47ZM138,318 204,317 218,373ZM156,381 218,373 220,416Z"/>
+      <path fill="url(#prism-2)" d="M384,-12 385,47 362,12ZM297,169 262,185 277,149ZM251,224 262,185 274,204ZM156,381 164,413 146,375Z"/>
+      <path fill="url(#prism-3)" d="M300,4 329,50 266,31ZM384,-12 407,-12 392,-3ZM261,85 299,145 277,149ZM315,94 366,99 391,121ZM241,150 277,149 262,185ZM244,240 267,265 222,289ZM222,289 267,265 247,306ZM222,289 247,306 204,317ZM247,306 267,265 295,287ZM295,287 267,265 343,267ZM153,401 110,424 114,361Z"/>
+      <path fill="white" d="M320,-12 329,50 327,47ZM362,12 385,47 381,47ZM329,50 320,-12 321,-11ZM329,50 315,94 315,93ZM336,80 366,99 365,99ZM251,224 262,185 263,186ZM244,240 267,265 263,267ZM222,289 267,265 265,270ZM247,306 267,265 270,267ZM220,416 164,413 163,410Z"/>
+    </g>
+    <g class="facet" style="animation-delay:1.546s">
+      <path fill="url(#prism-0)" d="M392,-3 385,47 384,-12ZM385,47 366,99 336,80ZM225,475 220,416 252,450ZM252,450 220,416 282,422Z"/>
+      <path fill="url(#prism-1)" d="M315,94 391,121 299,145ZM251,224 343,267 267,265ZM204,317 247,306 271,376ZM204,317 271,376 218,373Z"/>
+      <path fill="url(#prism-2)" d="M385,47 445,56 400,72ZM297,169 299,145 305,177ZM299,145 391,121 367,198ZM299,145 367,198 305,177ZM305,177 367,198 358,239ZM295,287 340,316 247,306ZM218,373 271,376 282,422Z"/>
+      <path fill="url(#prism-3)" d="M445,56 385,47 392,-3ZM407,-12 466,-12 479,60ZM418,102 366,99 400,72ZM277,149 299,145 297,169ZM305,177 262,185 297,169ZM247,306 340,316 323,383ZM218,373 282,422 220,416ZM252,450 266,475 225,475Z"/>
+      <path fill="white" d="M385,47 366,99 363,97ZM385,47 445,56 443,57ZM315,94 391,121 382,123ZM305,177 262,185 265,184ZM299,145 391,121 388,130ZM299,145 367,198 362,196ZM305,177 367,198 366,202ZM204,317 247,306 248,308ZM218,373 271,376 272,379ZM225,475 220,416 223,419Z"/>
+    </g>
+    <g class="facet" style="animation-delay:1.683s">
+      <path fill="url(#prism-0)" d="M407,-12 479,60 445,56ZM247,306 323,383 271,376ZM302,415 333,475 266,475Z"/>
+      <path fill="url(#prism-1)" d="M305,177 358,239 299,230ZM472,197 423,238 429,178ZM343,267 356,261 393,317ZM282,422 266,475 252,450Z"/>
+      <path fill="url(#prism-2)" d="M418,102 445,56 436,89ZM436,89 445,56 479,60ZM366,99 451,131 391,121ZM251,224 299,230 343,267ZM358,239 356,261 343,267ZM343,267 340,316 295,287ZM393,317 356,261 419,294ZM400,338 374,380 393,317Z"/>
+      <path fill="url(#prism-3)" d="M392,-3 407,-12 445,56ZM358,239 343,267 299,230ZM323,383 282,422 271,376Z"/>
+      <path fill="white" d="M392,-3 407,-12 409,-9ZM418,102 445,56 444,58ZM472,197 423,238 424,232ZM251,224 299,230 301,232ZM343,267 340,316 337,314ZM343,267 356,261 359,266ZM247,306 323,383 319,382ZM323,383 282,422 281,418Z"/>
+    </g>
+    <g class="facet" style="animation-delay:1.820s">
+      <path fill="url(#prism-0)" d="M516,0 466,-12 523,-12ZM400,72 445,56 418,102ZM505,80 486,89 479,60ZM434,119 451,131 418,102ZM451,131 429,178 367,198ZM367,198 423,238 358,239ZM450,267 418,311 419,294ZM393,317 418,311 400,338ZM355,458 397,475 333,475Z"/>
+      <path fill="url(#prism-1)" d="M436,89 486,89 418,102ZM479,60 560,34 505,80ZM418,102 486,89 434,119ZM451,131 367,198 391,121ZM367,198 429,178 423,238ZM450,267 491,292 455,275ZM340,316 393,317 374,380Z"/>
+      <path fill="url(#prism-2)" d="M530,98 517,135 501,119ZM358,239 450,267 356,261ZM343,267 393,317 340,316ZM419,294 418,311 393,317ZM455,275 418,311 450,267ZM400,338 418,311 410,365ZM374,380 410,365 389,390ZM302,415 266,475 282,422Z"/>
+      <path fill="url(#prism-3)" d="M516,0 560,34 479,60ZM479,60 466,-12 516,0ZM366,99 418,102 451,131ZM434,119 486,89 461,149ZM410,365 418,311 430,347ZM323,383 302,415 282,422Z"/>
+      <path fill="white" d="M516,0 560,34 552,37ZM366,99 418,102 420,104ZM451,131 367,198 368,195ZM367,198 429,178 429,180ZM367,198 423,238 420,238ZM358,239 450,267 438,266ZM450,267 491,292 489,291ZM400,338 418,311 417,317ZM374,380 410,365 408,368ZM302,415 266,475 268,469Z"/>
+    </g>
+    <g class="facet" style="animation-delay:1.957s">
+      <path fill="url(#prism-0)" d="M530,98 486,89 505,80ZM555,178 517,135 571,152ZM358,239 423,238 450,267ZM500,224 450,267 423,238ZM340,316 374,380 323,383ZM323,383 374,380 372,419ZM333,475 302,415 355,458ZM403,458 442,426 411,475Z"/>
+      <path fill="url(#prism-1)" d="M523,-12 560,34 516,0ZM461,149 451,131 434,119ZM461,149 486,89 501,119ZM501,119 486,89 530,98ZM517,135 472,197 461,149ZM475,306 473,372 430,347ZM430,347 418,311 475,306ZM372,419 374,380 389,431ZM411,475 442,426 456,425Z"/>
+      <path fill="url(#prism-2)" d="M479,60 486,89 436,89ZM501,119 517,135 461,149ZM552,111 590,88 584,130ZM461,149 429,178 451,131ZM430,347 473,372 410,365ZM372,419 302,415 323,383Z"/>
+      <path fill="url(#prism-3)" d="M505,80 560,34 530,98ZM461,149 472,197 429,178ZM517,135 555,178 472,197ZM419,294 356,261 450,267ZM410,365 374,380 400,338ZM389,431 302,415 372,419ZM410,365 473,372 468,412ZM410,365 468,412 442,426ZM355,458 302,415 389,431ZM411,475 397,475 403,458Z"/>
+      <path fill="white" d="M479,60 486,89 484,89ZM505,80 560,34 557,40ZM461,149 486,89 488,92ZM552,111 590,88 590,90ZM461,149 429,178 430,176ZM500,224 450,267 449,266ZM410,365 374,380 375,378ZM475,306 473,372 471,371ZM389,431 302,415 311,415ZM411,475 397,475 397,474Z"/>
+    </g>
+    <g class="facet" style="animation-delay:2.094s">
+      <path fill="url(#prism-0)" d="M523,-12 601,-12 608,37ZM555,178 521,245 500,224ZM550,264 532,262 521,245ZM491,292 532,262 503,301ZM503,301 532,262 519,312ZM519,312 475,306 503,301Z"/>
+      <path fill="url(#prism-1)" d="M621,25 601,-12 660,-12ZM552,111 517,135 530,98ZM500,224 521,245 519,247ZM455,275 491,292 475,306ZM389,390 410,365 442,426ZM389,390 389,431 374,380Z"/>
+      <path fill="url(#prism-2)" d="M621,25 625,62 608,37ZM608,37 601,-12 621,25ZM608,37 625,62 660,96ZM571,152 573,170 555,178ZM500,224 491,292 450,267ZM475,306 418,311 455,275ZM580,284 519,312 532,262ZM442,426 389,431 389,390ZM473,372 524,397 468,412ZM389,431 397,475 355,458ZM389,431 442,426 403,458ZM468,412 489,475 456,425Z"/>
+      <path fill="url(#prism-3)" d="M523,-12 608,37 560,34ZM530,98 590,88 552,111ZM571,152 517,135 584,130ZM472,197 500,224 423,238ZM555,178 500,224 472,197ZM519,247 491,292 500,224ZM521,245 586,223 550,264ZM475,306 519,312 519,383ZM475,306 519,383 473,372ZM473,372 519,383 524,397ZM403,458 397,475 389,431ZM456,425 489,475 411,475Z"/>
+      <path fill="white" d="M621,25 625,62 623,60ZM500,224 491,292 487,289ZM519,247 491,292 492,284ZM475,306 418,311 420,309ZM519,312 475,306 476,306ZM580,284 519,312 520,308ZM475,306 519,312 519,320ZM475,306 519,383 517,383ZM389,390 410,365 413,370ZM442,426 389,431 389,426ZM473,372 519,383 520,384ZM473,372 524,397 520,398ZM389,431 442,426 438,429ZM468,412 489,475 488,473ZM456,425 489,475 483,475Z"/>
+    </g>
+    <g class="facet" style="animation-delay:2.231s">
+      <path fill="url(#prism-0)" d="M608,37 590,88 530,98ZM608,37 660,96 590,88ZM584,130 517,135 552,111ZM584,130 573,170 571,152ZM622,171 628,215 586,223ZM602,232 580,284 586,223ZM580,284 583,319 519,312ZM557,408 524,397 519,383ZM456,425 442,426 468,412Z"/>
+      <path fill="url(#prism-1)" d="M584,130 631,141 622,171ZM584,130 622,171 573,170ZM622,171 586,223 573,170ZM541,475 489,475 478,420Z"/>
+      <path fill="url(#prism-2)" d="M720,-12 625,62 660,-12ZM590,88 660,96 608,112ZM631,141 584,130 608,112ZM608,112 584,130 590,88ZM519,247 521,245 532,262ZM580,284 532,262 550,264ZM468,412 524,397 478,420ZM582,424 541,475 524,397Z"/>
+      <path fill="url(#prism-3)" d="M660,-12 625,62 621,25ZM608,37 530,98 560,34ZM555,178 573,170 586,223ZM555,178 586,223 521,245ZM532,262 491,292 519,247ZM503,301 475,306 491,292ZM583,319 519,383 519,312ZM478,420 489,475 468,412Z"/>
+      <path fill="white" d="M660,-12 625,62 625,61ZM720,-12 625,62 626,60ZM584,130 517,135 519,134ZM590,88 660,96 655,98ZM584,130 622,171 617,171ZM555,178 573,170 574,173ZM622,171 628,215 624,216ZM583,319 519,383 519,379ZM468,412 524,397 521,398ZM541,475 489,475 488,471Z"/>
+    </g>
+    <g class="facet" style="animation-delay:2.368s">
+      <path fill="url(#prism-0)" d="M720,38 720,86 660,96ZM586,223 628,215 602,232ZM664,268 580,284 602,232ZM557,408 597,365 582,424Z"/>
+      <path fill="url(#prism-1)" d="M608,112 660,96 631,141ZM660,96 720,149 631,141ZM720,229 664,268 628,215ZM580,284 637,321 583,319Z"/>
+      <path fill="url(#prism-2)" d="M720,-12 720,38 625,62ZM631,141 720,192 622,171ZM720,192 628,215 622,171ZM550,264 586,223 580,284ZM582,424 524,397 557,408ZM582,424 579,475 541,475Z"/>
+      <path fill="url(#prism-3)" d="M720,192 720,229 628,215ZM478,420 524,397 541,475Z"/>
+      <path fill="white" d="M720,-12 720,38 710,40ZM608,112 660,96 659,97ZM660,96 720,149 710,148ZM720,192 720,229 709,227ZM720,192 628,215 628,213ZM550,264 586,223 586,226ZM478,420 524,397 525,403Z"/>
+    </g>
+    <g class="facet" style="animation-delay:2.505s">
+      <path fill="url(#prism-0)" d="M720,38 660,96 625,62Z"/>
+      <path fill="url(#prism-1)" d="M720,229 720,272 664,268ZM580,284 664,268 637,321Z"/>
+      <path fill="url(#prism-2)" d="M602,232 628,215 664,268ZM583,319 597,365 519,383ZM519,383 597,365 557,408ZM646,419 634,475 604,454Z"/>
+      <path fill="url(#prism-3)" d="M660,96 720,86 720,149Z"/>
+      <path fill="white" d="M720,38 660,96 657,93ZM602,232 628,215 630,218ZM720,229 720,272 714,272ZM583,319 597,365 589,367ZM519,383 597,365 592,370Z"/>
+    </g>
+    <g class="facet" style="animation-delay:2.642s">
+      <path fill="url(#prism-0)" d="M701,355 720,332 720,365ZM604,454 582,424 646,419Z"/>
+      <path fill="url(#prism-1)" d="M664,268 720,332 637,321ZM640,378 646,419 582,424ZM640,378 582,424 597,365Z"/>
+      <path fill="url(#prism-2)" d="M631,141 720,149 720,192ZM579,475 582,424 604,454Z"/>
+      <path fill="url(#prism-3)" d="M583,319 637,321 640,378ZM583,319 640,378 597,365ZM701,355 640,378 637,321ZM604,454 634,475 579,475Z"/>
+      <path fill="white" d="M701,355 720,332 720,335ZM701,355 640,378 640,374Z"/>
+    </g>
+    <g class="facet" style="animation-delay:2.779s">
+      <path fill="url(#prism-0)" d="M720,365 646,419 640,378ZM720,406 634,475 646,419Z"/>
+      <path fill="url(#prism-1)" d="M720,365 640,378 701,355Z"/>
+      <path fill="url(#prism-2)" d="M637,321 720,332 701,355ZM720,406 720,475 634,475Z"/>
+      <path fill="url(#prism-3)" d="M664,268 720,272 720,332Z"/>
+      <path fill="white" d="M664,268 720,272 720,276ZM720,365 640,378 646,376Z"/>
+    </g>
+    <g class="facet" style="animation-delay:2.916s">
+      <path fill="url(#prism-1)" d="M720,365 720,406 646,419Z"/>
     </g>
   </g>
 </g>
@@ -181,31 +291,49 @@
 <path class="ink" d="M20.5 68.5h7v7h-7ZM720.5 68.5h7v7h-7ZM20.5 532h7v7h-7ZM720.5 532h7v7h-7Z"/>
 <g id="blue-agent" transform="translate(181 252) scale(1)">
   <g class="blue-familiar">
-    <circle class="aura" fill="url(#blue-halo)" r="35"/>
-    <g class="wing" stroke="#246298">
-      <path d="M-5 1C-14 2-23-8-22-17Q-10-17-5-4Z M5 1C14 2 23-8 22-17Q10-17 5-4Z"/>
-      <path d="M-6-2Q-19 1-15 8Q-10 10-5 4Z M6-2Q19 1 15 8Q10 10 5 4Z" fill="#d1ffff"/>
-    </g>
-    <circle r="9.2" fill="url(#blue-orb)" stroke="#246298" stroke-width="1.55"/>
-    <path d="M-5.4-1.5Q-4.6-5-1-5.5" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
-    <path fill="#fff" d="M0-5Q.8-.8 5 0Q.8.8 0 5Q-.8.8-5 0Q-.8-.8 0-5Z"/>
-    <g fill="#246298" opacity=".75"><circle cx="-15" cy="18" r="1.4"/><circle cx="14" cy="-23" r="1.1"/>
-      <path d="M23 6Q23 11 28 11Q23 11 23 16Q23 11 18 11Q23 11 23 6Z"/>
+    <circle class="aura" fill="url(#blue-halo)" r="39"/>
+    <g shape-rendering="crispEdges" fill="#254a70" transform="scale(3) translate(-.5 -.5)">
+      <g class="wings-up">
+        <path d="M-8-6h3v1h2v1h1v1h1v4h-5v-1h-1v-2h-1ZM9-6H6v1H4v1H3v1H2v4h5v-1h1v-2h1Z"/>
+        <path fill="white" d="M-7-5h2v1h2v1h1v3h-3v-1h-1v-1h-1ZM8-5H6v1H4v1H3v3h3v-1h1v-1h1Z"/>
+        <path fill="#c7f9ff" d="M-6-3h1v1h2v2h-2v-1h-1ZM7-3H6v1H4v2h2v-1h1Z"/>
+      </g>
+      <g class="wings-out">
+        <path d="M-9-2h6v1h1v3h-5v-1h-1V0h-1ZM10-2H4v1H3v3h5v-1h1V0h1Z"/>
+        <path fill="white" d="M-8-1h5v2h-4V0h-1ZM9-1H4v2h4V0h1Z"/>
+      </g>
+      <path d="M-5 0h3v3h-4V1h1ZM6 0H3v3h4V1H6Z"/>
+      <path fill="#c7f9ff" d="M-5 1h2v1h-2ZM6 1H4v1h2Z"/>
+      <path d="M-1-3h3v1h1v1h1v3H3v1H2v1h-3V3h-1V2h-1v-3h1v-1h1Z"/>
+      <path fill="#329aca" d="M-1-2h3v1h1v3H2v1h-3V2h-1v-3h1Z"/>
+      <path fill="#79e5ff" d="M-1-2h3v1h1v2H2v1h-3v-1h-1v-2h1Z"/>
+      <path fill="#c7f9ff" d="M-1-2h2v1h1v2h-3v-1h-1v-1h1Z"/>
+      <path fill="white" d="M-1-1h2v2h-2Z"/>
+      <path fill="#329aca" d="M-6 5h1v1h-1ZM4-8h1v1H4ZM8 3h1v1h1v1H9v1H8V5H7V4h1Z"/>
     </g>
   </g>
 </g>
-<g id="amber-agent" transform="translate(572 170) scale(0.94)">
+<g id="amber-agent" transform="translate(572 170) scale(1)">
   <g class="amber-familiar">
-    <circle class="aura" fill="url(#amber-halo)" r="35"/>
-    <g class="wing" stroke="#a25625">
-      <path d="M-5 1C-14 2-23-8-22-17Q-10-17-5-4Z M5 1C14 2 23-8 22-17Q10-17 5-4Z"/>
-      <path d="M-6-2Q-19 1-15 8Q-10 10-5 4Z M6-2Q19 1 15 8Q10 10 5 4Z" fill="#fff2b3"/>
-    </g>
-    <circle r="9.2" fill="url(#amber-orb)" stroke="#a25625" stroke-width="1.55"/>
-    <path d="M-5.4-1.5Q-4.6-5-1-5.5" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
-    <path fill="#fff" d="M0-5Q.8-.8 5 0Q.8.8 0 5Q-.8.8-5 0Q-.8-.8 0-5Z"/>
-    <g fill="#a25625" opacity=".75"><circle cx="-15" cy="18" r="1.4"/><circle cx="14" cy="-23" r="1.1"/>
-      <path d="M23 6Q23 11 28 11Q23 11 23 16Q23 11 18 11Q23 11 23 6Z"/>
+    <circle class="aura" fill="url(#amber-halo)" r="39"/>
+    <g shape-rendering="crispEdges" fill="#773e26" transform="scale(3) translate(-.5 -.5)">
+      <g class="wings-up">
+        <path d="M-8-6h3v1h2v1h1v1h1v4h-5v-1h-1v-2h-1ZM9-6H6v1H4v1H3v1H2v4h5v-1h1v-2h1Z"/>
+        <path fill="white" d="M-7-5h2v1h2v1h1v3h-3v-1h-1v-1h-1ZM8-5H6v1H4v1H3v3h3v-1h1v-1h1Z"/>
+        <path fill="#fff1a5" d="M-6-3h1v1h2v2h-2v-1h-1ZM7-3H6v1H4v2h2v-1h1Z"/>
+      </g>
+      <g class="wings-out">
+        <path d="M-9-2h6v1h1v3h-5v-1h-1V0h-1ZM10-2H4v1H3v3h5v-1h1V0h1Z"/>
+        <path fill="white" d="M-8-1h5v2h-4V0h-1ZM9-1H4v2h4V0h1Z"/>
+      </g>
+      <path d="M-5 0h3v3h-4V1h1ZM6 0H3v3h4V1H6Z"/>
+      <path fill="#fff1a5" d="M-5 1h2v1h-2ZM6 1H4v1h2Z"/>
+      <path d="M-1-3h3v1h1v1h1v3H3v1H2v1h-3V3h-1V2h-1v-3h1v-1h1Z"/>
+      <path fill="#d6822d" d="M-1-2h3v1h1v3H2v1h-3V2h-1v-3h1Z"/>
+      <path fill="#ffcb52" d="M-1-2h3v1h1v2H2v1h-3v-1h-1v-2h1Z"/>
+      <path fill="#fff1a5" d="M-1-2h2v1h1v2h-3v-1h-1v-1h1Z"/>
+      <path fill="white" d="M-1-1h2v2h-2Z"/>
+      <path fill="#d6822d" d="M-6 5h1v1h-1ZM4-8h1v1H4ZM8 3h1v1h1v1H9v1H8V5H7V4h1Z"/>
     </g>
   </g>
 </g>
@@ -311,36 +439,36 @@
 <text x="78" y="514" font-size="17"><tspan x="78" y="514">Chris trained in Architecture. Now he builds security</tspan><tspan x="78" y="540">software, workflows, and AI agents. He still shepherds</tspan><tspan x="78" y="566">people with design &amp; technology.</tspan></text>
 </g>
 <g id="skills">
-  <g id="untangle">
-    <g class="skill-symbol" transform="translate(24 630) scale(1.32)">
-      <path d="M2 17h3.4c8.5 0 3.8-11 12.6-11h3m-3-3 3 3-3 3M2 6h3.4c2.7 0 4.2 1.1 5 2.6m3.3 5.9c1 1.6 2.1 2.5 4.3 2.5h3m-3-3 3 3-3 3"/>
-    </g>
-    <text x="72" y="641" font-size="20" class="skill">Untangle</text>
-    <text x="72" y="670" font-size="17">Removes extra steps without hiding important choices.</text>
-  </g>
-  <path class="line" opacity=".42" d="M24 695H724"/>
-  <g id="connect-the-dots">
-    <g class="skill-symbol" transform="translate(24 724) scale(1.32)">
-      <circle cx="5" cy="15" r="2.6"/><circle cx="11" cy="5" r="2.6"/><circle cx="19" cy="17" r="2.6"/><path d="m6.35 12.8 3.3-5.6m2.8 0 5.1 7.6M7.6 15.4l8.8 1.2"/>
-    </g>
-    <text x="72" y="735" font-size="20" class="skill">Connect the Dots</text>
-    <text x="72" y="764" font-size="17">Finds the shared problem behind seemingly unrelated requests.</text>
-  </g>
-  <path class="line" opacity=".42" d="M24 789H724"/>
-  <g id="sets-vision">
-    <g class="skill-symbol" transform="translate(24 818) scale(1.32)">
-      <path d="M1.5 12s3.7-7 10.5-7 10.5 7 10.5 7-3.7 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.5"/>
-    </g>
-    <text x="72" y="829" font-size="20" class="skill">Sets Vision</text>
-    <text x="72" y="858" font-size="17">Builds working prototypes to show teams what’s possible.</text>
-  </g>
-  <path class="line" opacity=".42" d="M24 883H724"/>
   <g id="polymath">
-    <g class="skill-symbol" transform="translate(24 912) scale(1.32)">
+    <g class="skill-symbol" transform="translate(24 630) scale(1.32)">
       <path d="M12 2.2 22 7.6 12 13 2 7.6Z M2 12l10 5.4L22 12M2 16.4l10 5.4 10-5.4"/>
     </g>
-    <text x="72" y="923" font-size="20" class="skill">Polymath<tspan font-weight="400" font-size="17" opacity=".74" dx="9">(passive)</tspan></text>
-    <text x="72" y="952" font-size="17">Draws on architecture, art, and code to solve design problems.</text>
+    <text x="72" y="641" font-size="20" class="skill">Polymath<tspan font-weight="400" font-size="17" opacity=".74" dx="9">(passive)</tspan></text>
+    <text x="72" y="670" font-size="17">Draws on architecture, art, and code to solve design problems.</text>
+  </g>
+  <path class="line" opacity=".42" d="M24 695H724"/>
+  <g id="sets-vision">
+    <g class="skill-symbol" transform="translate(24 724) scale(1.32)">
+      <path d="M1.5 12s3.7-7 10.5-7 10.5 7 10.5 7-3.7 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.5"/>
+    </g>
+    <text x="72" y="735" font-size="20" class="skill">Sets Vision</text>
+    <text x="72" y="764" font-size="17">Builds working prototypes to show teams what’s possible.</text>
+  </g>
+  <path class="line" opacity=".42" d="M24 789H724"/>
+  <g id="connect-the-dots">
+    <g class="skill-symbol" transform="translate(24 818) scale(1.32)">
+      <circle cx="5" cy="15" r="2.6"/><circle cx="11" cy="5" r="2.6"/><circle cx="19" cy="17" r="2.6"/><path d="m6.35 12.8 3.3-5.6m2.8 0 5.1 7.6M7.6 15.4l8.8 1.2"/>
+    </g>
+    <text x="72" y="829" font-size="20" class="skill">Connect the Dots</text>
+    <text x="72" y="858" font-size="17">Finds the shared problem behind seemingly unrelated behavior.</text>
+  </g>
+  <path class="line" opacity=".42" d="M24 883H724"/>
+  <g id="raise-tides">
+    <g class="skill-symbol" transform="translate(24 912) scale(1.32)">
+      <path d="M12 12V2.5M8 6.5l4-4 4 4M2 14.5q2.5 2.5 5 0t5 0 5 0 5 0M2 19q2.5 2.5 5 0t5 0 5 0 5 0"/>
+    </g>
+    <text x="72" y="923" font-size="20" class="skill">Raise Tides</text>
+    <text x="72" y="952" font-size="17">Builds a culture where people help each other grow.</text>
   </g>
 </g>
 </svg>
