@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="950" viewBox="0 0 360 950" role="img" aria-labelledby="title description">
 <title id="title">Chris Yu · Product Designer &amp; Design Engineer</title>
-<desc id="description">Chris as the Pixelmancer with a quill and scroll. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris trained in architecture. Now he designs security tools, workflows, and AI agents. His first question hasn’t changed. Where do people get lost? Workflow design. Finds where work stalls between teams and removes extra steps. Design leadership. Helps teams decide what to build, what to cut, and why. Prototyping in code. Builds the part everyone’s debating so they can try it. AI tools for designers. Turns past design critiques into checks for the next draft.</desc>
+<desc id="description">Chris with a quill, a scroll, and two floating lights representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris trained in Architecture. Now he builds security software, workflows, and AI agents. He still shepherds people with design &amp; technology. Untangle. Removes extra steps without hiding important choices. Connect the Dots. Finds the shared problem behind seemingly unrelated requests. Sets Vision. Builds working prototypes to show teams what’s possible. Polymath (passive). Draws on architecture, art, and code to solve design problems.</desc>
 <style>
   .paper { fill:#f8f8f6 }
   .line { stroke:#141414 }
@@ -48,42 +48,167 @@
     #magic .four {animation-delay:-.6s}
     #magic .five {animation-delay:-1.85s}
     }
+  .foil { opacity:0 }
+  .iridescence { opacity:.14 }
+  .wing { fill:#fff; fill-opacity:.93; stroke-width:1.4; stroke-linejoin:round }
+  .skill-symbol { fill:none; stroke:#161616; stroke-width:1.85; stroke-linecap:round; stroke-linejoin:round }
+  @media (prefers-color-scheme:dark) {
+    .skill-symbol { stroke:#f0f4f8 }
+    .iridescence { opacity:.09 }
+  }
+  @keyframes glint {
+    0%, 6% { transform:translateX(-580px); opacity:0 }
+    9% { opacity:.85 }
+    26% { opacity:.85 }
+    30%, 100% { transform:translateX(930px); opacity:0 }
+  }
+  @keyframes hover-left {
+    0%,100% {transform:translate(0,0)}
+    23% {transform:translate(13px,-17px)}
+    48% {transform:translate(24px,4px)}
+    70% {transform:translate(8px,17px)}
+    87% {transform:translate(-5px,7px)}
+  }
+  @keyframes hover-right {
+    0%,100% {transform:translate(0,0)}
+    27% {transform:translate(-20px,10px)}
+    53% {transform:translate(-8px,26px)}
+    76% {transform:translate(8px,14px)}
+  }
+  @keyframes flutter {
+    0%,100% {transform:scale(1,1)}
+    50% {transform:scale(1.08,.54)}
+  }
+  @keyframes pulse {
+    0%,100% {opacity:.76;transform:scale(.9)}
+    50% {opacity:1;transform:scale(1.12)}
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    .foil { animation:glint 12s linear infinite }
+    .blue-familiar { animation:hover-left 7.6s ease-in-out infinite }
+    .amber-familiar { animation:hover-right 9.2s ease-in-out -4s infinite }
+    .wing { animation:flutter .38s ease-in-out infinite }
+    .amber-familiar .wing { animation-duration:.47s }
+    .aura { animation:pulse 2.4s ease-in-out infinite }
+    .amber-familiar .aura { animation-delay:-1.3s }
+  }
 </style>
 <defs>
   <pattern id="halftone" width="4" height="4" patternUnits="userSpaceOnUse">
     <path class="ink" opacity=".24" d="M0 0h1v1H0ZM2 2h1v1H2Z"/>
   </pattern>
+  <linearGradient id="pearl" x1="0" y1="0" x2="1" y2=".65">
+    <stop stop-color="#91a7ff"/><stop offset=".33" stop-color="#99f7ec" stop-opacity=".48"/>
+    <stop offset=".51" stop-color="#fff5dc" stop-opacity=".32"/><stop offset=".75" stop-color="#ecbaff" stop-opacity=".62"/>
+    <stop offset="1" stop-color="#8fdaf6"/>
+  </linearGradient>
+  <linearGradient id="spectrum">
+    <stop stop-color="#8ea6ff" stop-opacity="0"/>
+    <stop offset=".21" stop-color="#9ba5ff" stop-opacity=".18"/>
+    <stop offset=".37" stop-color="#56edff" stop-opacity=".32"/>
+    <stop offset=".47" stop-color="#92ffe5" stop-opacity=".42"/>
+    <stop offset=".52" stop-color="#ffffd7" stop-opacity=".6"/>
+    <stop offset=".58" stop-color="#ffdda2" stop-opacity=".32"/>
+    <stop offset=".66" stop-color="#f9aff8" stop-opacity=".35"/>
+    <stop offset=".8" stop-color="#a8a0ff" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#91ccff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="field-clip"><rect width="700" height="460"/></clipPath>
+  <pattern id="foil-dots" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="skewX(24)">
+    <circle cx="1" cy="1" r=".97" fill="white"/><circle cx="4" cy="4" r=".97" fill="white"/>
+  </pattern>
+  <linearGradient id="sparkle-fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <mask id="sparkle-strip" maskUnits="userSpaceOnUse" x="0" y="0" width="218" height="460">
+    <rect width="218" height="460" fill="url(#sparkle-fade)"/>
+  </mask>
+  <radialGradient id="blue-halo">
+    <stop stop-color="#34cce8" stop-opacity=".93"/><stop offset=".36" stop-color="#34cce8" stop-opacity=".56"/>
+    <stop offset="1" stop-color="#34cce8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="blue-orb" cx=".45" cy=".42" r=".59">
+    <stop offset=".23" stop-color="#fff"/><stop offset=".52" stop-color="#d1ffff"/><stop offset="1" stop-color="#34cce8"/>
+  </radialGradient>
+  <radialGradient id="amber-halo">
+    <stop stop-color="#ffb735" stop-opacity=".93"/><stop offset=".36" stop-color="#ffb735" stop-opacity=".56"/>
+    <stop offset="1" stop-color="#ffb735" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="amber-orb" cx=".45" cy=".42" r=".59">
+    <stop offset=".23" stop-color="#fff"/><stop offset=".52" stop-color="#fff2b3"/><stop offset="1" stop-color="#ffb735"/>
+  </radialGradient>
 </defs>
 <rect class="paper line" x=".75" y=".75" width="358.5" height="948.5" stroke-width="1.5"/>
 <g id="identity">
   <text x="15" y="37" font-size="30" class="heading">Chris Yu</text>
   <text x="15" y="62" font-size="15.5">Product Designer &amp; Design Engineer</text>
-  <g id="experience" shape-rendering="crispEdges">
+  <g id="experience" shape-rendering="geometricPrecision">
     <g id="docusign" transform="translate(226 13) scale(1.3)">
       <title>Docusign</title>
       <rect class="ink" width="20" height="20"/>
-      <path class="mark" d="M7 3H14V4H16V5H17V11H16V12H15V13H13V9H12V8H11V7H7Z M3 7H7V13H13V17H3Z"/>
+      <path class="mark" d="M6.8 3.4Q6.8 3 7.2 3H12C15.1 3 17 5.2 17 8S15.3 12.7 13 13V9.25L10.75 7H6.8Z M3 7.4Q3 7 3.4 7H6.8V12.6Q6.8 13 7.2 13H13V16.6Q13 17 12.6 17H3.4Q3 17 3 16.6Z"/>
     </g>
     <g id="arista-networks" transform="translate(257 13) scale(1.3)">
       <title>Arista Networks</title>
       <rect class="ink" width="20" height="20"/>
-      <path class="mark" d="M2 15H3V13H4V12H5V10H6V9H7V7H8V5H9V4H11V5H12V7H13V9H14V10H15V12H16V13H17V15H18V16H15V15H14V13H13V12H12V10H11V8H9V10H8V11H12V12H11V13H7V14H6V15H5V16H2Z"/>
+      <path class="mark" d="M1.5 16L8.85 4.65Q10 2.85 11.15 4.65L18.5 16H16.05L10 6.55L7.32 10.8H12.2L10.97 12.75H6.06L3.96 16Z"/>
     </g>
     <g id="smartsheet" transform="translate(288 13) scale(1.3)">
       <title>Smartsheet</title>
       <rect class="ink" width="20" height="20"/>
-      <path class="mark" d="M4 3H16V4H15V5H14V6H13V7H12V8H11V9H10V10H9V9H8V8H6V9H5V10H7V11H8V13H9V15H10V13H11V11H12V10H13V8H14V7H15V6H16V17H14V16H11V15H10V16H8V17H3V16H4Z"/>
+      <path class="mark" d="M4.35 2.85H15.7C13.35 5.1 11.77 7.38 10.17 10.4C8.76 8.02 7.62 7.1 6.25 8.68C7.6 8.86 8.73 11.13 9.88 14.33C11.95 9.67 13.3 7.28 15.7 3.89V12.9C15.7 16.59 15.03 16.38 13.46 13.65C11.51 15.02 8.13 16.77 4.2 17.37C4.35 16.58 4.35 16.05 4.35 15Z"/>
     </g>
     <g id="bank-of-america" transform="translate(319 13) scale(1.3)">
       <title>Bank of America</title>
       <rect class="ink" width="20" height="20"/>
-      <path class="mark" d="M1 9H2V8H4V7H6V8H5V9H3V10H1Z M3 11H4V10H6V9H8V10H7V11H5V12H3Z M6 13H7V12H9V11H11V10H13V9H15V8H17V10H15V11H13V12H11V13H9V14H6Z M9 15H11V14H13V13H15V12H17V11H19V13H17V14H15V15H13V16H9Z M6 6H9V7H11V8H13V9H10V8H8V7H6Z M9 4H12V5H14V6H16V7H13V6H11V5H9Z"/>
+      <path class="mark" d="M1.5 9.6Q3.4 8.28 5.42 7.39L6.5 7.72Q4.31 8.83 2.54 10.07Z M3.62 10.59Q5.47 9.22 7.6 8.14L8.8 8.64Q6.51 9.9 4.77 11.28Z M6 12Q9.5 9.27 14.48 7.39L15.83 8.08Q10.94 9.99 7.28 12.87Z M8.51 13.84Q12.28 10.88 17.13 8.85L18.5 9.66Q13.22 12 10 15Z M6.65 6.88L7.81 6.4Q10 6.96 11.11 7.58L10.01 8.06Q8.51 7.33 6.65 6.88Z M8.9 6L10 5.66Q11.86 6.12 13.31 6.85L12.22 7.22Q10.53 6.47 8.9 6Z"/>
     </g>
   </g>
 </g>
 <g id="portrait-field">
+<g id="hologram" transform="translate(15 80) scale(0.471429 0.734783)" clip-path="url(#field-clip)">
+  <rect class="iridescence" width="700" height="460" fill="url(#pearl)"/>
+  <g class="foil">
+    <g transform="skewX(-24)">
+      <rect width="354" height="460" fill="url(#spectrum)"/>
+      <rect x="172" width="4" height="460" fill="#fff" opacity=".38"/>
+      <rect x="161" width="1.5" height="460" fill="#fff" opacity=".64"/>
+      <g transform="translate(58 0)" mask="url(#sparkle-strip)">
+        <rect width="218" height="460" fill="url(#foil-dots)"/>
+      </g>
+    </g>
+  </g>
+</g>
 <rect class="line" x="15" y="80" width="330" height="338" fill="url(#halftone)"/>
 <path class="ink" d="M11.5 76.5h7v7h-7ZM341.5 76.5h7v7h-7ZM11.5 414.5h7v7h-7ZM341.5 414.5h7v7h-7Z"/>
+<g id="blue-agent" transform="translate(55 210) scale(0.7)">
+  <g class="blue-familiar">
+    <circle class="aura" fill="url(#blue-halo)" r="35"/>
+    <g class="wing" stroke="#246298">
+      <path d="M-5 1C-14 2-23-8-22-17Q-10-17-5-4Z M5 1C14 2 23-8 22-17Q10-17 5-4Z"/>
+      <path d="M-6-2Q-19 1-15 8Q-10 10-5 4Z M6-2Q19 1 15 8Q10 10 5 4Z" fill="#d1ffff"/>
+    </g>
+    <circle r="9.2" fill="url(#blue-orb)" stroke="#246298" stroke-width="1.55"/>
+    <path d="M-5.4-1.5Q-4.6-5-1-5.5" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <path fill="#fff" d="M0-5Q.8-.8 5 0Q.8.8 0 5Q-.8.8-5 0Q-.8-.8 0-5Z"/>
+    <g fill="#246298" opacity=".75"><circle cx="-15" cy="18" r="1.4"/><circle cx="14" cy="-23" r="1.1"/>
+      <path d="M23 6Q23 11 28 11Q23 11 23 16Q23 11 18 11Q23 11 23 6Z"/>
+    </g>
+  </g>
+</g>
+<g id="amber-agent" transform="translate(303 149) scale(0.68)">
+  <g class="amber-familiar">
+    <circle class="aura" fill="url(#amber-halo)" r="35"/>
+    <g class="wing" stroke="#a25625">
+      <path d="M-5 1C-14 2-23-8-22-17Q-10-17-5-4Z M5 1C14 2 23-8 22-17Q10-17 5-4Z"/>
+      <path d="M-6-2Q-19 1-15 8Q-10 10-5 4Z M6-2Q19 1 15 8Q10 10 5 4Z" fill="#fff2b3"/>
+    </g>
+    <circle r="9.2" fill="url(#amber-orb)" stroke="#a25625" stroke-width="1.55"/>
+    <path d="M-5.4-1.5Q-4.6-5-1-5.5" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <path fill="#fff" d="M0-5Q.8-.8 5 0Q.8.8 0 5Q-.8.8-5 0Q-.8-.8 0-5Z"/>
+    <g fill="#a25625" opacity=".75"><circle cx="-15" cy="18" r="1.4"/><circle cx="14" cy="-23" r="1.1"/>
+      <path d="M23 6Q23 11 28 11Q23 11 23 16Q23 11 18 11Q23 11 23 6Z"/>
+    </g>
+  </g>
+</g>
 <g transform="translate(180 219) scale(0.62) translate(-213.5 -444)">
 <g id="magic" transform="translate(0 32)" shape-rendering="crispEdges">
 <path d="M124 231h5v6h6v5h-6v6h-5v-6h-6v-5h6Z"/>
@@ -183,31 +308,39 @@
 <g id="background">
 <rect class="paper line" x="23" y="352" width="314" height="132" fill="#f8f8f6"/>
 <path class="ink" d="M19.5 348.5h7v7h-7ZM333.5 348.5h7v7h-7ZM19.5 480.5h7v7h-7ZM333.5 480.5h7v7h-7Z"/>
-<text x="35" y="379" font-size="16"><tspan x="35" y="379">Chris trained in architecture.</tspan><tspan x="35" y="400">Now he designs security tools,</tspan><tspan x="35" y="421">workflows, and AI agents. His</tspan><tspan x="35" y="442">first question hasn’t changed.</tspan><tspan x="35" y="463">Where do people get lost?</tspan></text>
+<text x="32" y="379" font-size="15.25"><tspan x="32" y="379">Chris trained in Architecture.</tspan><tspan x="32" y="400">Now he builds security software,</tspan><tspan x="32" y="421">workflows, and AI agents.</tspan><tspan x="32" y="442">He still shepherds people with</tspan><tspan x="32" y="463">design &amp; technology.</tspan></text>
 </g>
 <g id="skills">
-  <g id="workflow-design">
-    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 516) scale(1.4)" d="M1 4H5V5H6V6H7M9 6H10V5H11V4H15M13 2V3H14V4H15V5H14V6H13M1 12H5V11H6V10H7V9H8V7M9 10H10V11H11V12H15M13 10V11H14V12H15V13H14V14H13"/>
-    <text x="47" y="534" font-size="18" class="skill">Workflow design</text>
-    <text x="15" y="560" font-size="16"><tspan x="15" y="560">Finds where work stalls between</tspan><tspan x="15" y="582">teams and removes extra steps.</tspan></text>
+  <g id="untangle">
+    <g class="skill-symbol" transform="translate(15 516) scale(0.94)">
+      <path d="M2 17h3.4c8.5 0 3.8-11 12.6-11h3m-3-3 3 3-3 3M2 6h3.4c2.7 0 4.2 1.1 5 2.6m3.3 5.9c1 1.6 2.1 2.5 4.3 2.5h3m-3-3 3 3-3 3"/>
+    </g>
+    <text x="47" y="534" font-size="18" class="skill">Untangle</text>
+    <text x="15" y="560" font-size="16"><tspan x="15" y="560">Removes extra steps without</tspan><tspan x="15" y="582">hiding important choices.</tspan></text>
   </g>
   <path class="line" opacity=".42" d="M15 605H345"/>
-  <g id="design-leadership">
-    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 626) scale(1.4)" d="M1 2H12V9H7V10H6V11H5V12H4V9H1Z M8 12H10V13H11V14H12V12H15V5H14M4 5H5M8 5H9"/>
-    <text x="47" y="644" font-size="18" class="skill">Design leadership</text>
-    <text x="15" y="670" font-size="16"><tspan x="15" y="670">Helps teams decide what to</tspan><tspan x="15" y="692">build, what to cut, and why.</tspan></text>
+  <g id="connect-the-dots">
+    <g class="skill-symbol" transform="translate(15 626) scale(0.94)">
+      <circle cx="5" cy="15" r="2.6"/><circle cx="11" cy="5" r="2.6"/><circle cx="19" cy="17" r="2.6"/><path d="m6.35 12.8 3.3-5.6m2.8 0 5.1 7.6M7.6 15.4l8.8 1.2"/>
+    </g>
+    <text x="47" y="644" font-size="18" class="skill">Connect the Dots</text>
+    <text x="15" y="670" font-size="16"><tspan x="15" y="670">Finds the shared problem behind</tspan><tspan x="15" y="692">seemingly unrelated requests.</tspan></text>
   </g>
   <path class="line" opacity=".42" d="M15 715H345"/>
-  <g id="prototyping-in-code">
-    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 736) scale(1.4)" d="M5 4H4V5H3V6H2V7H1V9H2V10H3V11H4V12H5 M11 4H12V5H13V6H14V7H15V9H14V10H13V11H12V12H11 M9 2V6H8V10H7V14"/>
-    <text x="47" y="754" font-size="18" class="skill">Prototyping in code</text>
-    <text x="15" y="780" font-size="16"><tspan x="15" y="780">Builds the part everyone’s</tspan><tspan x="15" y="802">debating so they can try it.</tspan></text>
+  <g id="sets-vision">
+    <g class="skill-symbol" transform="translate(15 736) scale(0.94)">
+      <path d="M1.5 12s3.7-7 10.5-7 10.5 7 10.5 7-3.7 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.5"/>
+    </g>
+    <text x="47" y="754" font-size="18" class="skill">Sets Vision</text>
+    <text x="15" y="780" font-size="16"><tspan x="15" y="780">Builds working prototypes to</tspan><tspan x="15" y="802">show teams what’s possible.</tspan></text>
   </g>
   <path class="line" opacity=".42" d="M15 825H345"/>
-  <g id="ai-tools-for-designers">
-    <path class="line" stroke-width="1.45" stroke-linecap="square" shape-rendering="crispEdges" transform="translate(15 846) scale(1.4)" d="M3 3H13V13H3Z M6 6H10V10H6Z M5 1V3M8 1V3M11 1V3M5 13V15M8 13V15M11 13V15M1 5H3M1 8H3M1 11H3M13 5H15M13 8H15M13 11H15"/>
-    <text x="47" y="864" font-size="18" class="skill">AI tools for designers</text>
-    <text x="15" y="890" font-size="16"><tspan x="15" y="890">Turns past design critiques</tspan><tspan x="15" y="912">into checks for the next draft.</tspan></text>
+  <g id="polymath">
+    <g class="skill-symbol" transform="translate(15 846) scale(0.94)">
+      <path d="M12 2.2 22 7.6 12 13 2 7.6Z M2 12l10 5.4L22 12M2 16.4l10 5.4 10-5.4"/>
+    </g>
+    <text x="47" y="864" font-size="18" class="skill">Polymath<tspan font-weight="400" font-size="15" opacity=".74" dx="9">(passive)</tspan></text>
+    <text x="15" y="890" font-size="16"><tspan x="15" y="890">Draws on architecture, art, and</tspan><tspan x="15" y="912">code to solve design problems.</tspan></text>
   </g>
 </g>
 </svg>
