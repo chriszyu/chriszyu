@@ -90,9 +90,9 @@
   }
   @media (prefers-reduced-motion:no-preference) {
     .facet { animation-timing-function:ease-in-out; animation-iteration-count:infinite }
-    .plane { animation-duration:6.4s; animation-delay:-1.14s }
+    .plane { animation-duration:14.4s; animation-delay:-2.565s }
     .plane path { opacity:.64 }
-    .glint { animation-duration:4.8s; animation-delay:-3.07s }
+    .glint { animation-duration:12s; animation-delay:-7.675s }
     .angle-0 { animation-name:tilt-0 }
     .angle-1 { animation-name:tilt-1 }
     .angle-2 { animation-name:tilt-2 }
