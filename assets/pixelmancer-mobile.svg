@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="929" viewBox="0 0 360 929" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="939" viewBox="0 0 360 939" role="img" aria-labelledby="title description">
 <title id="title">Pixelmancer Chris Yu [SSR]</title>
-<desc id="description">Chris with a quill, a scroll, and two pixel-art faeries representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris is a product design leader who still builds. He hones his craft by coding prototypes &amp; design tools. Polymath (passive). Draws on architecture, art, and code to solve design problems. Sets Vision. Builds working prototypes to show teams what’s possible. Connect the Dots. Finds the shared problem behind seemingly unrelated behavior. Raise Tides. Builds a culture where people help each other grow.</desc>
+<desc id="description">Chris with a quill, a scroll, and two pixel-art faeries representing AI agents. Experience at Docusign, Arista Networks, Smartsheet and Bank of America. Chris leads product design. He codes prototypes, builds design tools &amp; tests new workflows. Polymath (passive). Draws on disparate experiences to solve design problems. Sets Vision. Builds working prototypes to show teams what’s possible. Connect the Dots. Finds the shared thread behind seemingly unrelated things. Raise Tides. Builds a culture where people help each other grow.</desc>
 <style>
   .paper { fill:#f8f8f6 }
   .line { stroke:#141414 }
@@ -23,11 +23,539 @@
     #Cast-shadow-12 { fill:#343e4b }
   }
   @keyframes idle { 0%,100% {transform:translateY(0)} 45%,55% {transform:translateY(-5px)} }
-  @keyframes read { 0%,40%,100% {transform:translate(0,0)} 49%,66% {transform:translate(4px,2px)} 77%,86% {transform:translate(-3px,0)} }
   @keyframes blink { 0%,25%,27%,76%,78%,100% {opacity:1} 26%,77% {opacity:0} }
   @keyframes lids { 0%,25%,27%,76%,78%,100% {opacity:0} 26%,77% {opacity:1} }
-  @keyframes quill { 0%,50%,100% {transform:rotate(0)} 12%,21% {transform:rotate(3deg)} 28% {transform:rotate(1deg)} 34% {transform:rotate(2deg)} }
-  @keyframes parchment { 0%,40%,100% {transform:translateY(0)} 49%,64% {transform:translateY(-6px)} }
+
+  /* The staff rises, releases the pixel, then settles as the slate writes. */
+  @keyframes quill {
+    0%,6%,52%,100% {transform:translate(0,0) rotate(0deg)}
+    9% {transform:translate(0,3px) rotate(1deg)}
+    17%,26% {transform:translate(-5px,-22px) rotate(-4deg)}
+    30%,39% {transform:translate(-3px,-20px) rotate(0deg)}
+    45% {transform:translate(-2px,-13px) rotate(1deg)}
+    68% {transform:translate(0,0) rotate(3deg)}
+    81% {transform:translate(0,0) rotate(1deg)}
+  }
+  @keyframes read {
+    0%,8%,55%,63%,100% {transform:translate(0,0)}
+    16%,26% {transform:translate(-3px,-2px)}
+    32% {transform:translate(4px,-2px)}
+    41%,49%,72%,83% {transform:translate(4px,2px)}
+  }
+  @keyframes parchment {
+    0%,31%,55%,63%,100% {transform:translateY(0)}
+    40%,50%,72%,83% {transform:translateY(-6px)}
+  }
+  @keyframes illuminate {
+    0%,39%,56%,100% {opacity:0}
+    42%,50% {opacity:1}
+  }
+  @keyframes write {
+    0%,47%,54%,100% {fill:#ab906a}
+    48% {fill:#e18524}
+    49%,50% {fill:#fffef2}
+    51% {fill:#e38916}
+  }
+  @keyframes follow-quill {
+    0%,8%,38%,100% {transform:translate(0,0)}
+    19%,26% {transform:translate(0,-22px)}
+  }
+  @keyframes follow-scroll {
+    0%,27%,55%,100% {transform:translate(0,0)}
+    39%,46% {transform:translate(-4px,30px)}
+  }
+  #paper-light {opacity:0}
+  @media (prefers-reduced-motion:no-preference) {
+    #Quill-68 {transform-origin:132px 493px; animation:quill 12s steps(5) infinite}
+    #Scroll-55 {animation:parchment 12s steps(4) infinite}
+    #gaze {animation:read 12s steps(3) infinite}
+    #paper-light {animation:illuminate 12s ease-in-out infinite}
+    #Map-ink-62 path {animation:write 12s linear infinite}
+    .watch-tip {animation:follow-quill 12s steps(7) infinite}
+    .watch-ink {animation:follow-scroll 12s steps(8) infinite}
+  }
+  /* The wood, brass and feather light up one row at a time. */
+  @keyframes quill-light {
+    0%,4.2%,100% {stop-color:var(--base)}
+    .72%,2.7% {stop-color:var(--lit)}
+    1.34%,1.91% {stop-color:var(--hot)}
+  }
+  @keyframes tip-seed {
+    0% {opacity:0;transform:translate(90px,260px)}
+    22.55% {opacity:0;transform:translate(90px,260px)}
+    22.95% {opacity:1;transform:translate(90px,260px)}
+    23.65% {opacity:1;transform:translate(90px,260px)}
+    23.9% {opacity:0;transform:translate(90px,260px)}
+    100% {opacity:0;transform:translate(90px,260px)}
+  }
+  @keyframes tip-pixel {
+    0% {opacity:0;transform:translate(90px,258px)}
+    23.5% {opacity:0;transform:translate(90px,258px)}
+    23.85% {opacity:1;transform:translate(90px,258px)}
+    24.34% {opacity:1;transform:translate(90px,258px)}
+    24.55% {opacity:0;transform:translate(90px,258px)}
+    100% {opacity:0;transform:translate(90px,258px)}
+  }
+  @keyframes tip-full {
+    0% {opacity:0;transform:translate(90px,258px)}
+    24.28% {opacity:0;transform:translate(90px,258px)}
+    24.52% {opacity:1;transform:translate(90px,258px)}
+    25.98% {opacity:1;transform:translate(90px,258px)}
+    26% {opacity:0;transform:translate(90px,258px)}
+    100% {opacity:0;transform:translate(90px,258px)}
+  }
+  @keyframes trail-7 {
+    0% {opacity:0;transform:translate(69px,242px)}
+    28.52% {opacity:0;transform:translate(69px,242px)}
+    29.52% {opacity:1;transform:translate(89px,239px)}
+    31.52% {opacity:1;transform:translate(162px,231px)}
+    33.52% {opacity:1;transform:translate(239px,239px)}
+    35.52% {opacity:1;transform:translate(305px,265px)}
+    37.52% {opacity:1;transform:translate(351px,317px)}
+    39.52% {opacity:1;transform:translate(364px,388px)}
+    41.52% {opacity:1;transform:translate(343px,451px)}
+    42.52% {opacity:1;transform:translate(320.5px,469px)}
+    43.52% {opacity:0.5;transform:translate(298px,487px)}
+    44.52% {opacity:0;transform:translate(272px,507px)}
+    100% {opacity:0;transform:translate(272px,507px)}
+  }
+  @keyframes trail-6 {
+    0% {opacity:0;transform:translate(69px,239px)}
+    28.16% {opacity:0;transform:translate(69px,239px)}
+    29.16% {opacity:1;transform:translate(89px,236px)}
+    31.16% {opacity:1;transform:translate(162px,228px)}
+    33.16% {opacity:1;transform:translate(239px,236px)}
+    35.16% {opacity:1;transform:translate(305px,262px)}
+    37.16% {opacity:1;transform:translate(351px,314px)}
+    39.16% {opacity:1;transform:translate(364px,385px)}
+    41.16% {opacity:1;transform:translate(343px,448px)}
+    42.16% {opacity:1;transform:translate(320.5px,466px)}
+    43.16% {opacity:0.5;transform:translate(298px,484px)}
+    44.16% {opacity:0;transform:translate(272px,504px)}
+    100% {opacity:0;transform:translate(272px,504px)}
+  }
+  @keyframes trail-5 {
+    0% {opacity:0;transform:translate(69px,245px)}
+    27.8% {opacity:0;transform:translate(69px,245px)}
+    28.8% {opacity:1;transform:translate(89px,242px)}
+    30.8% {opacity:1;transform:translate(162px,234px)}
+    32.8% {opacity:1;transform:translate(239px,242px)}
+    34.8% {opacity:1;transform:translate(305px,268px)}
+    36.8% {opacity:1;transform:translate(351px,320px)}
+    38.8% {opacity:1;transform:translate(364px,391px)}
+    40.8% {opacity:1;transform:translate(343px,454px)}
+    41.8% {opacity:1;transform:translate(320.5px,472px)}
+    42.8% {opacity:0.5;transform:translate(298px,490px)}
+    43.8% {opacity:0;transform:translate(272px,510px)}
+    100% {opacity:0;transform:translate(272px,510px)}
+  }
+  @keyframes trail-4 {
+    0% {opacity:0;transform:translate(69px,236px)}
+    27.44% {opacity:0;transform:translate(69px,236px)}
+    28.44% {opacity:1;transform:translate(89px,233px)}
+    30.44% {opacity:1;transform:translate(162px,225px)}
+    32.44% {opacity:1;transform:translate(239px,233px)}
+    34.44% {opacity:1;transform:translate(305px,259px)}
+    36.44% {opacity:1;transform:translate(351px,311px)}
+    38.44% {opacity:1;transform:translate(364px,382px)}
+    40.44% {opacity:1;transform:translate(343px,445px)}
+    41.44% {opacity:1;transform:translate(320.5px,463px)}
+    42.44% {opacity:0.5;transform:translate(298px,481px)}
+    43.44% {opacity:0;transform:translate(272px,501px)}
+    100% {opacity:0;transform:translate(272px,501px)}
+  }
+  @keyframes trail-3 {
+    0% {opacity:0;transform:translate(69px,239px)}
+    27.08% {opacity:0;transform:translate(69px,239px)}
+    28.08% {opacity:1;transform:translate(89px,236px)}
+    30.08% {opacity:1;transform:translate(162px,228px)}
+    32.08% {opacity:1;transform:translate(239px,236px)}
+    34.08% {opacity:1;transform:translate(305px,262px)}
+    36.08% {opacity:1;transform:translate(351px,314px)}
+    38.08% {opacity:1;transform:translate(364px,385px)}
+    40.08% {opacity:1;transform:translate(343px,448px)}
+    41.08% {opacity:1;transform:translate(320.5px,466px)}
+    42.08% {opacity:0.5;transform:translate(298px,484px)}
+    43.08% {opacity:0;transform:translate(272px,504px)}
+    100% {opacity:0;transform:translate(272px,504px)}
+  }
+  @keyframes trail-2 {
+    0% {opacity:0;transform:translate(69px,233px)}
+    26.72% {opacity:0;transform:translate(69px,233px)}
+    27.72% {opacity:1;transform:translate(89px,230px)}
+    29.72% {opacity:1;transform:translate(162px,222px)}
+    31.72% {opacity:1;transform:translate(239px,230px)}
+    33.72% {opacity:1;transform:translate(305px,256px)}
+    35.72% {opacity:1;transform:translate(351px,308px)}
+    37.72% {opacity:1;transform:translate(364px,379px)}
+    39.72% {opacity:1;transform:translate(343px,442px)}
+    40.72% {opacity:1;transform:translate(320.5px,460px)}
+    41.72% {opacity:0.5;transform:translate(298px,478px)}
+    42.72% {opacity:0;transform:translate(272px,498px)}
+    100% {opacity:0;transform:translate(272px,498px)}
+  }
+  @keyframes trail-1 {
+    0% {opacity:0;transform:translate(69px,242px)}
+    26.36% {opacity:0;transform:translate(69px,242px)}
+    27.36% {opacity:1;transform:translate(89px,239px)}
+    29.36% {opacity:1;transform:translate(162px,231px)}
+    31.36% {opacity:1;transform:translate(239px,239px)}
+    33.36% {opacity:1;transform:translate(305px,265px)}
+    35.36% {opacity:1;transform:translate(351px,317px)}
+    37.36% {opacity:1;transform:translate(364px,388px)}
+    39.36% {opacity:1;transform:translate(343px,451px)}
+    40.36% {opacity:1;transform:translate(320.5px,469px)}
+    41.36% {opacity:0.5;transform:translate(298px,487px)}
+    42.36% {opacity:0;transform:translate(272px,507px)}
+    100% {opacity:0;transform:translate(272px,507px)}
+  }
+  @keyframes pixel-blue {
+    0% {opacity:0;transform:translate(69px,239px)}
+    25.94% {opacity:0;transform:translate(69px,239px)}
+    26% {opacity:1;transform:translate(69px,239px)}
+    27% {opacity:1;transform:translate(89px,236px)}
+    29% {opacity:1;transform:translate(162px,228px)}
+    31% {opacity:1;transform:translate(239px,236px)}
+    33% {opacity:1;transform:translate(305px,262px)}
+    35% {opacity:0.5;transform:translate(351px,314px)}
+    37% {opacity:0;transform:translate(364px,385px)}
+    39% {opacity:0;transform:translate(343px,448px)}
+    41% {opacity:0;transform:translate(298px,484px)}
+    42% {opacity:0;transform:translate(272px,504px)}
+    100% {opacity:0;transform:translate(272px,504px)}
+  }
+  @keyframes pixel-gold {
+    0% {opacity:0;transform:translate(69px,239px)}
+    26% {opacity:0;transform:translate(69px,239px)}
+    27% {opacity:0;transform:translate(89px,236px)}
+    29% {opacity:0;transform:translate(162px,228px)}
+    31% {opacity:0;transform:translate(239px,236px)}
+    33% {opacity:0;transform:translate(305px,262px)}
+    35% {opacity:0.5;transform:translate(351px,314px)}
+    37% {opacity:1;transform:translate(364px,385px)}
+    39% {opacity:1;transform:translate(343px,448px)}
+    40.5% {opacity:1;transform:translate(309.25px,475px)}
+    41% {opacity:0.773;transform:translate(298px,484px)}
+    42% {opacity:0.318;transform:translate(272px,504px)}
+    42.7% {opacity:0;transform:translate(272px,504px)}
+    100% {opacity:0;transform:translate(272px,504px)}
+  }
+  @keyframes light-slate {
+    0% {opacity:0}
+    40.6% {opacity:0}
+    42.5% {opacity:1}
+    47.8% {opacity:1}
+    50.8% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes script-0 {
+    0% {opacity:0}
+    41.7% {opacity:0}
+    42.7% {opacity:1}
+    47.6% {opacity:1}
+    50.2% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes script-1 {
+    0% {opacity:0}
+    42.8% {opacity:0}
+    43.8% {opacity:1}
+    47.6% {opacity:1}
+    50.2% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes script-2 {
+    0% {opacity:0}
+    43.9% {opacity:0}
+    44.9% {opacity:1}
+    47.6% {opacity:1}
+    50.2% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes script-3 {
+    0% {opacity:0}
+    45% {opacity:0}
+    46% {opacity:1}
+    47.6% {opacity:1}
+    50.2% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes release-0 {
+    0% {opacity:0;transform:translate(244px,502px)}
+    47% {opacity:0;transform:translate(244px,502px)}
+    48% {opacity:1;transform:translate(241.5px,496px)}
+    49% {opacity:1;transform:translate(239px,490px)}
+    51% {opacity:0;transform:translate(234px,478px)}
+    100% {opacity:0;transform:translate(234px,478px)}
+  }
+  @keyframes release-1 {
+    0% {opacity:0;transform:translate(292px,508px)}
+    47.3% {opacity:0;transform:translate(292px,508px)}
+    48.3% {opacity:1;transform:translate(294.25px,502px)}
+    49.3% {opacity:1;transform:translate(296.5px,496px)}
+    51.3% {opacity:0;transform:translate(301px,484px)}
+    100% {opacity:0;transform:translate(301px,484px)}
+  }
+  @keyframes release-2 {
+    0% {opacity:0;transform:translate(251px,485px)}
+    47.6% {opacity:0;transform:translate(251px,485px)}
+    48.6% {opacity:1;transform:translate(248.5px,479px)}
+    49.6% {opacity:1;transform:translate(246px,473px)}
+    51.6% {opacity:0;transform:translate(241px,461px)}
+    100% {opacity:0;transform:translate(241px,461px)}
+  }
+  @keyframes release-3 {
+    0% {opacity:0;transform:translate(284px,490px)}
+    47.9% {opacity:0;transform:translate(284px,490px)}
+    48.9% {opacity:1;transform:translate(286.25px,484px)}
+    49.9% {opacity:1;transform:translate(288.5px,478px)}
+    51.9% {opacity:0;transform:translate(293px,466px)}
+    100% {opacity:0;transform:translate(293px,466px)}
+  }
+  @keyframes release-4 {
+    0% {opacity:0;transform:translate(268px,479px)}
+    48.2% {opacity:0;transform:translate(268px,479px)}
+    49.2% {opacity:1;transform:translate(265.5px,473px)}
+    50.2% {opacity:1;transform:translate(263px,467px)}
+    52.2% {opacity:0;transform:translate(258px,455px)}
+    100% {opacity:0;transform:translate(258px,455px)}
+  }
+  @keyframes release-5 {
+    0% {opacity:0;transform:translate(299px,499px)}
+    48.5% {opacity:0;transform:translate(299px,499px)}
+    49.5% {opacity:1;transform:translate(301.25px,493px)}
+    50.5% {opacity:1;transform:translate(303.5px,487px)}
+    52.5% {opacity:0;transform:translate(308px,475px)}
+    100% {opacity:0;transform:translate(308px,475px)}
+  }
+  @keyframes reflection-0-0 {
+    0% {opacity:0}
+    4% {opacity:0}
+    8% {opacity:0.41}
+    14% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-0-1 {
+    0% {opacity:0}
+    4.72% {opacity:0}
+    8.72% {opacity:0.344}
+    14.72% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-0-2 {
+    0% {opacity:0}
+    5.44% {opacity:0}
+    9.44% {opacity:0.279}
+    15.44% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-1-0 {
+    0% {opacity:0}
+    11% {opacity:0}
+    15% {opacity:0.41}
+    21% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-1-1 {
+    0% {opacity:0}
+    11.72% {opacity:0}
+    15.72% {opacity:0.344}
+    21.72% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-1-2 {
+    0% {opacity:0}
+    12.44% {opacity:0}
+    16.44% {opacity:0.279}
+    22.44% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-2-0 {
+    0% {opacity:0}
+    16% {opacity:0}
+    20% {opacity:0.41}
+    26% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-2-1 {
+    0% {opacity:0}
+    16.72% {opacity:0}
+    20.72% {opacity:0.344}
+    26.72% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-2-2 {
+    0% {opacity:0}
+    17.44% {opacity:0}
+    21.44% {opacity:0.279}
+    27.44% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-3-0 {
+    0% {opacity:0}
+    21% {opacity:0}
+    25% {opacity:0.58}
+    31% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-3-1 {
+    0% {opacity:0}
+    21.72% {opacity:0}
+    25.72% {opacity:0.487}
+    31.72% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-3-2 {
+    0% {opacity:0}
+    22.44% {opacity:0}
+    26.44% {opacity:0.394}
+    32.44% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-4-0 {
+    0% {opacity:0}
+    25% {opacity:0}
+    29% {opacity:0.41}
+    35% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-4-1 {
+    0% {opacity:0}
+    25.72% {opacity:0}
+    29.72% {opacity:0.344}
+    35.72% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-4-2 {
+    0% {opacity:0}
+    26.44% {opacity:0}
+    30.44% {opacity:0.279}
+    36.44% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-5-0 {
+    0% {opacity:0}
+    29% {opacity:0}
+    33% {opacity:0.41}
+    39% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-5-1 {
+    0% {opacity:0}
+    29.72% {opacity:0}
+    33.72% {opacity:0.344}
+    39.72% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-5-2 {
+    0% {opacity:0}
+    30.44% {opacity:0}
+    34.44% {opacity:0.279}
+    40.44% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-6-0 {
+    0% {opacity:0}
+    33% {opacity:0}
+    37% {opacity:0.41}
+    43% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-6-1 {
+    0% {opacity:0}
+    33.72% {opacity:0}
+    37.72% {opacity:0.344}
+    43.72% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-6-2 {
+    0% {opacity:0}
+    34.44% {opacity:0}
+    38.44% {opacity:0.279}
+    44.44% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-7-0 {
+    0% {opacity:0}
+    39% {opacity:0}
+    43% {opacity:0.58}
+    49% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-7-1 {
+    0% {opacity:0}
+    39.72% {opacity:0}
+    43.72% {opacity:0.487}
+    49.72% {opacity:0}
+    100% {opacity:0}
+  }
+  @keyframes reflection-7-2 {
+    0% {opacity:0}
+    40.44% {opacity:0}
+    44.44% {opacity:0.394}
+    50.44% {opacity:0}
+    100% {opacity:0}
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    .quill-paint stop {stop-color:var(--base);animation:quill-light 12s linear var(--when) infinite backwards}
+    #Feather-silhouette-69 {fill:url(#paint-69)}
+    #Feather-light-70 {fill:url(#paint-70)}
+    #Vane-tips-71 {fill:url(#paint-71)}
+    #Feather-midtone-72 {fill:url(#paint-72)}
+    #Spine-73 {fill:url(#paint-73)}
+    #Pen-shaft-74 {fill:url(#paint-74)}
+    #Walnut-75 {fill:url(#paint-75)}
+    #Ferrule-76 {fill:url(#paint-76)}
+    #Brass-77 {fill:url(#paint-77)}
+    #Glint-78 {fill:url(#paint-78)}
+    #tip-seed {animation:tip-seed 12s linear infinite}
+    #tip-pixel {animation:tip-pixel 12s linear infinite}
+    #tip-full {animation:tip-full 12s linear infinite}
+    #trail-7 {animation:trail-7 12s linear infinite}
+    #trail-6 {animation:trail-6 12s linear infinite}
+    #trail-5 {animation:trail-5 12s linear infinite}
+    #trail-4 {animation:trail-4 12s linear infinite}
+    #trail-3 {animation:trail-3 12s linear infinite}
+    #trail-2 {animation:trail-2 12s linear infinite}
+    #trail-1 {animation:trail-1 12s linear infinite}
+    #pixel-blue {animation:pixel-blue 12s linear infinite}
+    #pixel-gold {animation:pixel-gold 12s linear infinite}
+    #light-slate {animation:light-slate 12s linear infinite}
+    #script-0 {animation:script-0 12s linear infinite}
+    #script-1 {animation:script-1 12s linear infinite}
+    #script-2 {animation:script-2 12s linear infinite}
+    #script-3 {animation:script-3 12s linear infinite}
+    #release-0 {animation:release-0 12s linear infinite}
+    #release-1 {animation:release-1 12s linear infinite}
+    #release-2 {animation:release-2 12s linear infinite}
+    #release-3 {animation:release-3 12s linear infinite}
+    #release-4 {animation:release-4 12s linear infinite}
+    #release-5 {animation:release-5 12s linear infinite}
+    #reflection-0-0 {animation:reflection-0-0 12s linear infinite}
+    #reflection-0-1 {animation:reflection-0-1 12s linear infinite}
+    #reflection-0-2 {animation:reflection-0-2 12s linear infinite}
+    #reflection-1-0 {animation:reflection-1-0 12s linear infinite}
+    #reflection-1-1 {animation:reflection-1-1 12s linear infinite}
+    #reflection-1-2 {animation:reflection-1-2 12s linear infinite}
+    #reflection-2-0 {animation:reflection-2-0 12s linear infinite}
+    #reflection-2-1 {animation:reflection-2-1 12s linear infinite}
+    #reflection-2-2 {animation:reflection-2-2 12s linear infinite}
+    #reflection-3-0 {animation:reflection-3-0 12s linear infinite}
+    #reflection-3-1 {animation:reflection-3-1 12s linear infinite}
+    #reflection-3-2 {animation:reflection-3-2 12s linear infinite}
+    #reflection-4-0 {animation:reflection-4-0 12s linear infinite}
+    #reflection-4-1 {animation:reflection-4-1 12s linear infinite}
+    #reflection-4-2 {animation:reflection-4-2 12s linear infinite}
+    #reflection-5-0 {animation:reflection-5-0 12s linear infinite}
+    #reflection-5-1 {animation:reflection-5-1 12s linear infinite}
+    #reflection-5-2 {animation:reflection-5-2 12s linear infinite}
+    #reflection-6-0 {animation:reflection-6-0 12s linear infinite}
+    #reflection-6-1 {animation:reflection-6-1 12s linear infinite}
+    #reflection-6-2 {animation:reflection-6-2 12s linear infinite}
+    #reflection-7-0 {animation:reflection-7-0 12s linear infinite}
+    #reflection-7-1 {animation:reflection-7-1 12s linear infinite}
+    #reflection-7-2 {animation:reflection-7-2 12s linear infinite}
+  }
   @keyframes mote {
     0%,82%,100% {opacity:0; transform:translate(0,10px) scale(.4)}
     18% {opacity:.85; transform:translate(0,0) scale(1)}
@@ -38,9 +566,6 @@
     #Portrait-35 {animation:idle 3.6s steps(5) infinite}
     #eyes-open {animation:blink 7.2s steps(1,end) infinite}
     #sleep {animation:lids 7.2s steps(1,end) infinite}
-    #gaze {animation:read 7.2s steps(3) infinite}
-    #Quill-68 {transform-origin:132px 493px; animation:quill 7.2s steps(5) infinite}
-    #Scroll-55 {animation:parchment 7.2s steps(4) infinite}
     #magic path {transform-box:fill-box;transform-origin:center;animation:mote 3.6s steps(6) infinite}
     #magic .two {animation-delay:-1.2s}
     #magic .three {animation-delay:-2.4s}
@@ -134,6 +659,106 @@
   }
 </style>
 <defs>
+  <linearGradient id="paint-69" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="0" y2="358" stop-color="#6F6B64" style="--base:#6F6B64;--lit:#239ecb;--hot:#7bebff">
+    <stop offset="0.000000" style="--when:2.629s"/><stop offset="0.044693" style="--when:2.629s"/>
+    <stop offset="0.044693" style="--when:2.519s"/><stop offset="0.092179" style="--when:2.519s"/>
+    <stop offset="0.092179" style="--when:2.416s"/><stop offset="0.136872" style="--when:2.416s"/>
+    <stop offset="0.136872" style="--when:2.312s"/><stop offset="0.181564" style="--when:2.312s"/>
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+    <stop offset="0.374302" style="--when:1.761s"/><stop offset="0.418994" style="--when:1.761s"/>
+    <stop offset="0.418994" style="--when:1.651s"/><stop offset="0.466480" style="--when:1.651s"/>
+    <stop offset="0.466480" style="--when:1.599s"/><stop offset="0.488827" style="--when:1.599s"/>
+  </linearGradient>
+  <linearGradient id="paint-70" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-8" y2="350" stop-color="#F7F3E6" style="--base:#F7F3E6;--lit:#c0f6ff;--hot:#ffffff">
+    <stop offset="0.000000" style="--when:2.629s"/><stop offset="0.044693" style="--when:2.629s"/>
+    <stop offset="0.044693" style="--when:2.519s"/><stop offset="0.092179" style="--when:2.519s"/>
+    <stop offset="0.092179" style="--when:2.416s"/><stop offset="0.136872" style="--when:2.416s"/>
+    <stop offset="0.136872" style="--when:2.312s"/><stop offset="0.181564" style="--when:2.312s"/>
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+    <stop offset="0.374302" style="--when:1.761s"/><stop offset="0.418994" style="--when:1.761s"/>
+    <stop offset="0.418994" style="--when:1.651s"/><stop offset="0.466480" style="--when:1.651s"/>
+  </linearGradient>
+  <linearGradient id="paint-71" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-74" y2="284" stop-color="#716D67" style="--base:#716D67;--lit:#1494bd;--hot:#6ce7ff">
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+  </linearGradient>
+  <linearGradient id="paint-72" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-33" y2="325" stop-color="#DDD5C6" style="--base:#DDD5C6;--lit:#5bdcff;--hot:#daffff">
+    <stop offset="0.092179" style="--when:2.416s"/><stop offset="0.136872" style="--when:2.416s"/>
+    <stop offset="0.136872" style="--when:2.312s"/><stop offset="0.181564" style="--when:2.312s"/>
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+    <stop offset="0.374302" style="--when:1.761s"/><stop offset="0.418994" style="--when:1.761s"/>
+    <stop offset="0.418994" style="--when:1.651s"/><stop offset="0.466480" style="--when:1.651s"/>
+    <stop offset="0.466480" style="--when:1.599s"/><stop offset="0.488827" style="--when:1.599s"/>
+  </linearGradient>
+  <linearGradient id="paint-73" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-41" y2="317" stop-color="#B8A58F" style="--base:#B8A58F;--lit:#13bde1;--hot:#ffffff">
+    <stop offset="0.092179" style="--when:2.416s"/><stop offset="0.136872" style="--when:2.416s"/>
+    <stop offset="0.136872" style="--when:2.312s"/><stop offset="0.181564" style="--when:2.312s"/>
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+    <stop offset="0.374302" style="--when:1.761s"/><stop offset="0.418994" style="--when:1.761s"/>
+    <stop offset="0.418994" style="--when:1.651s"/><stop offset="0.466480" style="--when:1.651s"/>
+    <stop offset="0.466480" style="--when:1.599s"/><stop offset="0.488827" style="--when:1.599s"/>
+  </linearGradient>
+  <linearGradient id="paint-74" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-167" y2="191" stop-color="#4F2E1B" style="--base:#4F2E1B;--lit:#148cbe;--hot:#5bdcfc">
+    <stop offset="0.466480" style="--when:1.599s"/><stop offset="0.488827" style="--when:1.599s"/>
+    <stop offset="0.488827" style="--when:1.541s"/><stop offset="0.513966" style="--when:1.541s"/>
+    <stop offset="0.513966" style="--when:1.489s"/><stop offset="0.536313" style="--when:1.489s"/>
+    <stop offset="0.536313" style="--when:1.431s"/><stop offset="0.561453" style="--when:1.431s"/>
+    <stop offset="0.561453" style="--when:1.327s"/><stop offset="0.606145" style="--when:1.327s"/>
+    <stop offset="0.606145" style="--when:1.254s"/><stop offset="0.650838" style="--when:1.254s"/>
+    <stop offset="0.650838" style="--when:1.14s"/><stop offset="0.720670" style="--when:1.14s"/>
+    <stop offset="0.720670" style="--when:1.021s"/><stop offset="0.770950" style="--when:1.021s"/>
+    <stop offset="0.770950" style="--when:0.909s"/><stop offset="0.818436" style="--when:0.909s"/>
+    <stop offset="0.818436" style="--when:0.797s"/><stop offset="0.865922" style="--when:0.797s"/>
+    <stop offset="0.865922" style="--when:0.691s"/><stop offset="0.910615" style="--when:0.691s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+    <stop offset="0.955307" style="--when:0.48s"/><stop offset="1.000000" style="--when:0.48s"/>
+  </linearGradient>
+  <linearGradient id="paint-75" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-192" y2="166" stop-color="#89603C" style="--base:#89603C;--lit:#2bdafa;--hot:#f8ffff">
+    <stop offset="0.536313" style="--when:1.431s"/><stop offset="0.561453" style="--when:1.431s"/>
+    <stop offset="0.561453" style="--when:1.327s"/><stop offset="0.606145" style="--when:1.327s"/>
+    <stop offset="0.650838" style="--when:1.14s"/><stop offset="0.720670" style="--when:1.14s"/>
+    <stop offset="0.720670" style="--when:1.021s"/><stop offset="0.770950" style="--when:1.021s"/>
+    <stop offset="0.770950" style="--when:0.909s"/><stop offset="0.818436" style="--when:0.909s"/>
+    <stop offset="0.818436" style="--when:0.797s"/><stop offset="0.865922" style="--when:0.797s"/>
+    <stop offset="0.865922" style="--when:0.691s"/><stop offset="0.910615" style="--when:0.691s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+  </linearGradient>
+  <linearGradient id="paint-76" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-175" y2="183" stop-color="#B67534" style="--base:#B67534;--lit:#149ec5;--hot:#78edff">
+    <stop offset="0.488827" style="--when:1.541s"/><stop offset="0.513966" style="--when:1.541s"/>
+    <stop offset="0.513966" style="--when:1.489s"/><stop offset="0.536313" style="--when:1.489s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+    <stop offset="0.955307" style="--when:0.48s"/><stop offset="1.000000" style="--when:0.48s"/>
+  </linearGradient>
+  <linearGradient id="paint-77" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-176" y2="182" stop-color="#F3BB62" style="--base:#F3BB62;--lit:#67eaff;--hot:#ffffff">
+    <stop offset="0.488827" style="--when:1.541s"/><stop offset="0.513966" style="--when:1.541s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+    <stop offset="0.955307" style="--when:0.48s"/><stop offset="1.000000" style="--when:0.48s"/>
+  </linearGradient>
+  <linearGradient id="paint-78" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-176" y2="182" stop-color="#FFE39A" style="--base:#FFE39A;--lit:#d5fcff;--hot:#ffffff">
+    <stop offset="0.488827" style="--when:1.541s"/><stop offset="0.513966" style="--when:1.541s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+    <stop offset="0.955307" style="--when:0.48s"/><stop offset="1.000000" style="--when:0.48s"/>
+  </linearGradient>
+
+  <radialGradient id="ink-halo">
+    <stop stop-color="#ffb22c" stop-opacity=".94"/>
+    <stop offset=".58" stop-color="#ffc339" stop-opacity=".64"/>
+    <stop offset="1" stop-color="#ffe397" stop-opacity="0"/>
+  </radialGradient>
   <linearGradient id="ssr-foil" x1="0" y1="1" x2="1" y2="0">
     <stop offset="0" class="ssr-gold"/>
     <stop offset=".28" class="ssr-pink"/>
@@ -148,8 +773,8 @@
     <stop offset=".64" stop-color="#fff" stop-opacity=".2"/>
     <stop offset="1" stop-color="#fff" stop-opacity="0"/>
   </linearGradient>
-  <mask id="ssr-mask" maskUnits="userSpaceOnUse" x="130" y="37" width="100" height="32">
-    <text class="rarity-mask" x="132" y="61" font-size="20">[SSR]</text>
+  <mask id="ssr-mask" maskUnits="userSpaceOnUse" x="127" y="32" width="100" height="36">
+    <path fill-rule="evenodd" class="rarity-mask" d="M132 42H138.84V44.88H135.06V60.36H138.84V63.24H132ZM153.42 49.2H150.18C149.82 46.5 145.5 46.68 145.5 48.84 145.5 50.28 147.12 50.28 148.92 50.64 151.8 51.18 153.24 52.62 153.24 55.32 153.24 58.38 150.9 60.18 147.66 60.18 144.6 60.18 142.44 58.56 142.08 55.5H145.32C145.86 57.84 150 57.66 150 55.5 150 54.06 148.38 54.06 146.4 53.7 143.88 53.34 142.26 51.72 142.26 49.02 142.26 46.14 144.6 44.16 147.84 44.16 150.9 44.16 153.06 46.14 153.42 49.2ZM166.74 49.2H163.5C163.14 46.5 158.82 46.68 158.82 48.84 158.82 50.28 160.44 50.28 162.24 50.64 165.12 51.18 166.56 52.62 166.56 55.32 166.56 58.38 164.22 60.18 160.98 60.18 157.92 60.18 155.76 58.56 155.4 55.5H158.64C159.18 57.84 163.32 57.66 163.32 55.5 163.32 54.06 161.7 54.06 159.72 53.7 157.2 53.34 155.58 51.72 155.58 49.02 155.58 46.14 157.92 44.16 161.16 44.16 164.22 44.16 166.38 46.14 166.74 49.2ZM169.08 44.52H175.02C181.68 44.52 181.86 52.26 176.82 53.52L180.6 59.82H176.82L173.4 53.88H172.5V59.82H169.08ZM172.5 47.76V51H175.02C177.36 51 177.36 47.76 175.02 47.76ZM183.12 42H189.96V63.24H183.12V60.36H186.72V44.88H183.12Z"/>
   </mask>
 
   <pattern id="halftone" width="4" height="4" patternUnits="userSpaceOnUse">
@@ -182,33 +807,33 @@
     <stop offset="1" stop-color="#ffb735" stop-opacity="0"/>
   </radialGradient>
 </defs>
-<rect class="paper line" x=".75" y=".75" width="358.5" height="927.5" stroke-width="1.5"/>
+<rect class="paper line" x=".75" y=".75" width="358.5" height="937.5" stroke-width="1.5"/>
 <g id="identity">
   <text x="15" y="32" font-size="27" class="heading">Pixelmancer</text>
   <text x="15" y="62" font-size="27" class="heading">Chris Yu</text>
   <g id="rarity">
-    <text class="rarity" x="132" y="61" font-size="20">[SSR]</text>
+    <path fill-rule="evenodd" class="rarity" d="M132 42H138.84V44.88H135.06V60.36H138.84V63.24H132ZM153.42 49.2H150.18C149.82 46.5 145.5 46.68 145.5 48.84 145.5 50.28 147.12 50.28 148.92 50.64 151.8 51.18 153.24 52.62 153.24 55.32 153.24 58.38 150.9 60.18 147.66 60.18 144.6 60.18 142.44 58.56 142.08 55.5H145.32C145.86 57.84 150 57.66 150 55.5 150 54.06 148.38 54.06 146.4 53.7 143.88 53.34 142.26 51.72 142.26 49.02 142.26 46.14 144.6 44.16 147.84 44.16 150.9 44.16 153.06 46.14 153.42 49.2ZM166.74 49.2H163.5C163.14 46.5 158.82 46.68 158.82 48.84 158.82 50.28 160.44 50.28 162.24 50.64 165.12 51.18 166.56 52.62 166.56 55.32 166.56 58.38 164.22 60.18 160.98 60.18 157.92 60.18 155.76 58.56 155.4 55.5H158.64C159.18 57.84 163.32 57.66 163.32 55.5 163.32 54.06 161.7 54.06 159.72 53.7 157.2 53.34 155.58 51.72 155.58 49.02 155.58 46.14 157.92 44.16 161.16 44.16 164.22 44.16 166.38 46.14 166.74 49.2ZM169.08 44.52H175.02C181.68 44.52 181.86 52.26 176.82 53.52L180.6 59.82H176.82L173.4 53.88H172.5V59.82H169.08ZM172.5 47.76V51H175.02C177.36 51 177.36 47.76 175.02 47.76ZM183.12 42H189.96V63.24H183.12V60.36H186.72V44.88H183.12Z"/>
     <g mask="url(#ssr-mask)" aria-hidden="true">
-      <rect class="ssr-sweep" x="112" y="39" width="38" height="28" fill="url(#ssr-glint)"/>
+      <rect class="ssr-sweep" x="107" y="32" width="38" height="36" fill="url(#ssr-glint)"/>
     </g>
   </g>
   <g id="experience" shape-rendering="geometricPrecision">
-    <g id="docusign" transform="translate(226 13) scale(1.3)">
+    <g id="docusign" transform="translate(240 25) scale(1.05)">
       <title>Docusign</title>
       <rect class="ink" width="20" height="20"/>
       <path class="mark" d="M6.8 3.4Q6.8 3 7.2 3H12C15.1 3 17 5.2 17 8S15.3 12.7 13 13V9.25L10.75 7H6.8Z M3 7.4Q3 7 3.4 7H6.8V12.6Q6.8 13 7.2 13H13V16.6Q13 17 12.6 17H3.4Q3 17 3 16.6Z"/>
     </g>
-    <g id="arista-networks" transform="translate(257 13) scale(1.3)">
+    <g id="arista-networks" transform="translate(268 25) scale(1.05)">
       <title>Arista Networks</title>
       <rect class="ink" width="20" height="20"/>
       <path class="mark" d="M1.5 16L8.85 4.65Q10 2.85 11.15 4.65L18.5 16H16.05L10 6.55L7.32 10.8H12.2L10.97 12.75H6.06L3.96 16Z"/>
     </g>
-    <g id="smartsheet" transform="translate(288 13) scale(1.3)">
+    <g id="smartsheet" transform="translate(296 25) scale(1.05)">
       <title>Smartsheet</title>
       <rect class="ink" width="20" height="20"/>
       <path class="mark" d="M4.35 2.85H15.7C13.35 5.1 11.77 7.38 10.17 10.4C8.76 8.02 7.62 7.1 6.25 8.68C7.6 8.86 8.73 11.13 9.88 14.33C11.95 9.67 13.3 7.28 15.7 3.89V12.9C15.7 16.59 15.03 16.38 13.46 13.65C11.51 15.02 8.13 16.77 4.2 17.37C4.35 16.58 4.35 16.05 4.35 15Z"/>
     </g>
-    <g id="bank-of-america" transform="translate(319 13) scale(1.3)">
+    <g id="bank-of-america" transform="translate(324 25) scale(1.05)">
       <title>Bank of America</title>
       <rect class="ink" width="20" height="20"/>
       <path class="mark" d="M1.5 9.6Q3.4 8.28 5.42 7.39L6.5 7.72Q4.31 8.83 2.54 10.07Z M3.62 10.59Q5.47 9.22 7.6 8.14L8.8 8.64Q6.51 9.9 4.77 11.28Z M6 12Q9.5 9.27 14.48 7.39L15.83 8.08Q10.94 9.99 7.28 12.87Z M8.51 13.84Q12.28 10.88 17.13 8.85L18.5 9.66Q13.22 12 10 15Z M6.65 6.88L7.81 6.4Q10 6.96 11.11 7.58L10.01 8.06Q8.51 7.33 6.65 6.88Z M8.9 6L10 5.66Q11.86 6.12 13.31 6.85L12.22 7.22Q10.53 6.47 8.9 6Z"/>
@@ -216,7 +841,7 @@
   </g>
 </g>
 <g id="portrait-field">
-<g id="hologram" transform="translate(15 80) scale(0.471429 0.734783)" clip-path="url(#field-clip)">
+<g id="hologram" transform="translate(15 80) scale(0.471 0.748)" clip-path="url(#field-clip)">
   <rect class="iridescence" width="700" height="460" fill="url(#pearl)"/>
   <!-- Facets share a reflection angle across the field. Fine edges catch a quicker glint. -->
   <g id="cracked-ice">
@@ -324,11 +949,37 @@
       <path fill="white" d="M701,355 720,332 720,335ZM389,390 410,365 413,370ZM550,264 586,223 586,226ZM720,38 660,96 657,93ZM505,80 560,34 557,40ZM500,224 450,267 449,266ZM168,251 209,224 210,229ZM552,111 590,88 590,90ZM222,289 267,265 265,270ZM478,420 524,397 525,403ZM555,178 573,170 574,173ZM-7,58 31,42 31,49ZM374,380 410,365 408,368ZM367,198 429,178 429,180ZM608,112 660,96 659,97ZM468,412 524,397 521,398ZM299,145 391,121 388,130ZM519,383 597,365 592,370ZM-20,428 43,418 43,420Z"/>
     </g>
   </g>
+<g id="foil-response"><g id="reflection-0-0"  opacity="0"><path fill="#58dbff" d="M247,306 267,265 295,287ZM222,289 267,265 247,306ZM247,306 267,265 270,267ZM222,289 267,265 265,270Z"/></g>
+<g id="reflection-0-1"  opacity="0"><path fill="#9988ff" d="M295,287 340,316 247,306ZM204,317 247,306 248,308ZM222,289 247,306 204,317ZM244,240 267,265 222,289Z"/></g>
+<g id="reflection-0-2"  opacity="0"><path fill="#43d4ef" d="M295,287 267,265 343,267ZM244,240 267,265 263,267ZM343,267 340,316 295,287ZM204,317 247,306 271,376Z"/></g>
+<g id="reflection-1-0"  opacity="0"><path fill="#58dbff" d="M262,185 209,224 201,191ZM251,224 262,185 263,186ZM262,185 201,191 241,150ZM251,224 262,185 274,204Z"/></g>
+<g id="reflection-1-1"  opacity="0"><path fill="#9988ff" d="M262,185 251,224 209,224ZM262,185 209,224 209,222ZM241,150 201,191 205,186ZM305,177 262,185 265,184Z"/></g>
+<g id="reflection-1-2"  opacity="0"><path fill="#43d4ef" d="M274,204 262,185 305,177ZM241,150 201,191 235,140ZM241,150 277,149 262,185ZM305,177 262,185 297,169Z"/></g>
+<g id="reflection-2-0"  opacity="0"><path fill="#58dbff" d="M186,94 226,86 235,140ZM235,140 170,145 186,94ZM261,85 235,140 226,86ZM186,94 170,145 177,86Z"/></g>
+<g id="reflection-2-1"  opacity="0"><path fill="#9988ff" d="M186,94 170,145 171,139ZM170,145 235,140 232,144ZM235,140 170,145 171,141ZM261,85 277,149 235,140Z"/></g>
+<g id="reflection-2-2"  opacity="0"><path fill="#43d4ef" d="M177,86 226,86 186,94ZM177,86 226,86 223,87ZM226,86 177,86 213,73ZM235,140 277,149 241,150Z"/></g>
+<g id="reflection-3-0"  opacity="0"><path fill="#58dbff" d="M98,36 180,39 178,43ZM98,36 180,39 163,77ZM200,15 201,54 180,39ZM180,39 201,54 213,73Z"/></g>
+<g id="reflection-3-1"  opacity="0"><path fill="#9988ff" d="M163,77 180,39 177,86ZM213,73 177,86 180,39ZM127,12 180,39 98,36ZM180,39 157,-12 200,15Z"/></g>
+<g id="reflection-3-2"  opacity="0"><path fill="#43d4ef" d="M157,-12 180,39 127,12ZM223,-12 201,54 200,15ZM213,73 177,86 177,82ZM213,73 201,54 226,86Z"/></g>
+<g id="reflection-4-0"  opacity="0"><path fill="#58dbff" d="M300,4 329,50 266,31ZM312,59 266,31 269,32ZM312,59 266,31 329,50ZM320,-12 329,50 327,47Z"/></g>
+<g id="reflection-4-1"  opacity="0"><path fill="#9988ff" d="M320,-12 329,50 300,4ZM261,85 266,31 312,59ZM266,31 251,-12 300,4ZM329,50 320,-12 321,-11Z"/></g>
+<g id="reflection-4-2"  opacity="0"><path fill="#43d4ef" d="M329,50 320,-12 362,12ZM329,50 315,94 312,59ZM251,-12 266,31 231,15ZM248,78 266,31 261,85Z"/></g>
+<g id="reflection-5-0"  opacity="0"><path fill="#58dbff" d="M436,89 445,56 479,60ZM418,102 445,56 444,58ZM479,60 486,89 436,89ZM385,47 445,56 443,57Z"/></g>
+<g id="reflection-5-1"  opacity="0"><path fill="#9988ff" d="M479,60 486,89 484,89ZM505,80 486,89 479,60ZM418,102 445,56 436,89ZM400,72 445,56 418,102Z"/></g>
+<g id="reflection-5-2"  opacity="0"><path fill="#43d4ef" d="M407,-12 479,60 445,56ZM385,47 445,56 400,72ZM436,89 486,89 418,102ZM479,60 560,34 505,80Z"/></g>
+<g id="reflection-6-0"  opacity="0"><path fill="#ffbd5b" d="M555,178 517,135 571,152ZM571,152 517,135 584,130ZM584,130 517,135 519,134ZM517,135 555,178 472,197Z"/></g>
+<g id="reflection-6-1"  opacity="0"><path fill="#ff9a78" d="M571,152 573,170 555,178ZM584,130 573,170 571,152ZM555,178 573,170 574,173ZM584,130 517,135 552,111Z"/></g>
+<g id="reflection-6-2"  opacity="0"><path fill="#ffe483" d="M501,119 517,135 461,149ZM517,135 472,197 461,149ZM584,130 622,171 573,170ZM530,98 517,135 501,119Z"/></g>
+<g id="reflection-7-0"  opacity="0"><path fill="#ffbd5b" d="M500,224 450,267 423,238ZM500,224 450,267 449,266ZM358,239 450,267 438,266ZM358,239 423,238 450,267Z"/></g>
+<g id="reflection-7-1"  opacity="0"><path fill="#ff9a78" d="M500,224 491,292 450,267ZM472,197 423,238 424,232ZM450,267 491,292 455,275ZM419,294 356,261 450,267Z"/></g>
+<g id="reflection-7-2"  opacity="0"><path fill="#ffe483" d="M455,275 418,311 450,267ZM472,197 500,224 423,238ZM358,239 450,267 356,261ZM500,224 491,292 487,289Z"/></g>
 </g>
-<rect class="line" x="15" y="80" width="330" height="338" fill="url(#halftone)"/>
-<path class="ink" d="M11.5 76.5h7v7h-7ZM341.5 76.5h7v7h-7ZM11.5 414.5h7v7h-7ZM341.5 414.5h7v7h-7Z"/>
+</g>
+<rect class="line" x="15" y="80" width="330" height="344" fill="url(#halftone)"/>
+<path class="ink" d="M11.5 76.5h7v7h-7ZM341.5 76.5h7v7h-7ZM341.5 420.5h7v7h-7ZM11.5 420.5h7v7h-7Z"/>
 <!-- Both faeries use the portrait scale and its approximate 7.5-unit pixel grid. -->
-<g id="blue-agent" transform="translate(55 210) scale(0.62)">
+<g id="blue-agent" transform="translate(54 208) scale(0.58)">
+  <g class="watch-tip">
   <g class="blue-familiar">
     <circle class="aura" fill="url(#blue-halo)" r="48"/>
     <g shape-rendering="crispEdges" fill="#294669" transform="scale(7.5) translate(-.5 -.5)">
@@ -350,7 +1001,9 @@
     </g>
   </g>
 </g>
-<g id="amber-agent" transform="translate(303 149) scale(0.62)">
+</g>
+<g id="amber-agent" transform="translate(301 146) scale(0.58)">
+  <g class="watch-ink">
   <g class="amber-familiar">
     <circle class="aura" fill="url(#amber-halo)" r="48"/>
     <g shape-rendering="crispEdges" fill="#75402a" transform="scale(7.5) translate(-.5 -.5)">
@@ -372,7 +1025,8 @@
     </g>
   </g>
 </g>
-<g transform="translate(180 219) scale(0.62) translate(-213.5 -444)">
+</g>
+<g transform="translate(180 231) scale(0.58) translate(-213.5 -444)">
 <g id="magic" transform="translate(0 32)" shape-rendering="crispEdges">
 <path d="M124 231h5v6h6v5h-6v6h-5v-6h-6v-5h6Z"/>
 <path class="two ice" d="M70 225h7v7h-7Z"/>
@@ -383,44 +1037,44 @@
 <path class="three ice" d="M76 526h5v5h5v5h-5v5h-5v-5h-5v-5h5Z"/>
 </g>
 <g id="Pixelmancer-11">
-<path id="Cast-shadow-12" transform="translate(127 600)" d="M0 7H23V0H187V7H201V15H187V23H165V31H45V23H24V15H0V7Z" fill="#afb1b8" />
+<path id="Cast-shadow-12" transform="translate(127 600)" d="M0 7H23V0H187V7H201V15H187V23H165V31H45V23H24V15H0V7Z" fill="#afb1b8"/>
 <g id="Cape-and-boots-13">
-<path id="Silhouette-14" transform="translate(119 401)" d="M0 150H7V118H22V81H37V56H45V48H53V32H60V23H75V8H149V0H172V7H180V23H188V31H194V56H198V73H209V99H216V115H223V132H230V149H237V182H230V190H223V199H202V182H187V190H166V199H173V214H166V222H130V190H104V214H53V199H67V190H60V182H45V174H29V198H15V190H7V182H0V150Z" fill="#1C1C20" />
-<path id="Cloak-15" transform="translate(127 421)" d="M0 136H7V111H15V86H29V54H37V37H51V20H59V8H103V0H163V5H173V21H179V41H186V68H200V87H207V104H215V126H222V159H213V170H202V152H178V145H141V136H66V140H28V137H17V161H0Z" fill="#232C40" />
-<path id="Velvet-lining-16" transform="translate(142 484)" d="M0 49H21V8H140V0H175V40H182V99H132V106H77V97H21V91H0V77Z" fill="#481C28" />
-<path id="Lower-cape-17" transform="translate(222 588)" d="M0 0h28v3h-28Z" fill="#1C1C20" />
-<path id="Crimson-folds-18" transform="translate(148 516)" d="M0 2h23v14h-23ZM6 25h12v28h-12ZM23 0h9v8h-9ZM28 52h22v7h-22ZM80 50h15v16h-15ZM136 51h22v14h-22ZM156 18h15v33h-15Z" fill="#812434" />
-<path id="Hem-19" transform="translate(134 517)" d="M187 0h7v40h-7ZM194 25h7v50h-7ZM201 58h7v16h-7ZM0 23h8v35h-8Z" fill="#C28644" />
-<path id="Fold-light-20" transform="translate(126 523)" d="M202 0h6v17h-6ZM209 18h7v34h-7ZM216 53h7v7h-7ZM0 28h8v24h-8Z" fill="#526783" />
-<path id="Boot-leather-21" transform="translate(179 575)" d="M7 0h30v32h-30ZM0 25h30v8h-30ZM70 6h30v34h-30ZM98 23h7v11h-7Z" fill="#3C3028" />
-<path id="Stitching-22" transform="translate(179 583)" d="M0 17h22v7h-22ZM15 0h7v17h-7ZM77 9h15v23h-15ZM92 24h7v8h-7Z" fill="#674D39" />
-<path id="Boot-cuffs-23" transform="translate(186 575)" d="M0 0h30v8h-30ZM63 7h29v9h-29Z" fill="#2F3540" />
+<path id="Silhouette-14" transform="translate(119 401)" d="M0 150H7V118H22V81H37V56H45V48H53V32H60V23H75V8H149V0H172V7H180V23H188V31H194V56H198V73H209V99H216V115H223V132H230V149H237V182H230V190H223V199H202V182H187V190H166V199H173V214H166V222H130V190H104V214H53V199H67V190H60V182H45V174H29V198H15V190H7V182H0V150Z" fill="#1C1C20"/>
+<path id="Cloak-15" transform="translate(127 421)" d="M0 136H7V111H15V86H29V54H37V37H51V20H59V8H103V0H163V5H173V21H179V41H186V68H200V87H207V104H215V126H222V159H213V170H202V152H178V145H141V136H66V140H28V137H17V161H0Z" fill="#232C40"/>
+<path id="Velvet-lining-16" transform="translate(142 484)" d="M0 49H21V8H140V0H175V40H182V99H132V106H77V97H21V91H0V77Z" fill="#481C28"/>
+<path id="Lower-cape-17" transform="translate(222 588)" d="M0 0h28v3h-28Z" fill="#1C1C20"/>
+<path id="Crimson-folds-18" transform="translate(148 516)" d="M0 2h23v14h-23ZM6 25h12v28h-12ZM23 0h9v8h-9ZM28 52h22v7h-22ZM80 50h15v16h-15ZM136 51h22v14h-22ZM156 18h15v33h-15Z" fill="#812434"/>
+<path id="Hem-19" transform="translate(134 517)" d="M187 0h7v40h-7ZM194 25h7v50h-7ZM201 58h7v16h-7ZM0 23h8v35h-8Z" fill="#C28644"/>
+<path id="Fold-light-20" transform="translate(126 523)" d="M202 0h6v17h-6ZM209 18h7v34h-7ZM216 53h7v7h-7ZM0 28h8v24h-8Z" fill="#526783"/>
+<path id="Boot-leather-21" transform="translate(179 575)" d="M7 0h30v32h-30ZM0 25h30v8h-30ZM70 6h30v34h-30ZM98 23h7v11h-7Z" fill="#3C3028"/>
+<path id="Stitching-22" transform="translate(179 583)" d="M0 17h22v7h-22ZM15 0h7v17h-7ZM77 9h15v23h-15ZM92 24h7v8h-7Z" fill="#674D39"/>
+<path id="Boot-cuffs-23" transform="translate(186 575)" d="M0 0h30v8h-30ZM63 7h29v9h-29Z" fill="#2F3540"/>
 </g>
 <g id="Tunic-and-clasp-24">
-<path id="Coat-outline-25" transform="translate(150 409)" d="M0 64H7V47H15V39H28V24H42V15H91V9H117V0H141V16H149V31H157V48H165V74H139V124H118V165H93V174H79V157H73V134H60V158H53V167H30V160H21V118H28V84H0Z" fill="#1C1C20" />
-<path id="Tunic-26" transform="translate(157 424)" d="M0 42H15V26H29V9H58V19H91V10H119V0H133V9H143V27H151V56H116V79H107V127H91V145H78V127H71V110H51V118H44V134H36V142H22V135V102H30V85V58H8V68H0V79Z" fill="#36435B" />
-<path id="Seams-27" transform="translate(164 440)" d="M0 26h9v33h-9ZM9 41h21v27h-21ZM30 35h9v16h-9ZM15 86h7v33h-7ZM38 84h7v16h-7ZM65 84h13v18h-13ZM78 15h22v45h-22ZM105 0h22v9h-22ZM120 9h20v9h-20ZM35 3h14v7h-14Z" fill="#232C40" />
-<path id="Woven-highlights-28" transform="translate(156 432)" d="M23 1h15v8h-15ZM30 9h15v8h-15ZM16 17h22v8h-22ZM8 25h14v8h-14ZM0 51h8v16h-8ZM46 50h7v18h-7ZM30 68h23v9h-23ZM86 9h20v8h-20ZM106 0h20v8h-20ZM113 17h22v8h-22ZM106 25h46v9h-46ZM30 94h15v17h-15ZM23 111h8v15h-8ZM73 94h13v8h-13Z" fill="#526783" />
-<path id="Sash-29" transform="translate(179 449)" d="M30 17h20v43h-20ZM22 0h8v23h-8ZM56 0h8v23h-8ZM30 77h20v16h-20ZM49 109h9v16h-9ZM0 109h9v9h-9Z" fill="#812434" />
-<path id="Piping-30" transform="translate(171 449)" d="M0 17h8v9h-8ZM7 25h16v8h-16ZM23 16h8v10h-8ZM30 0h8v8h-8ZM30 17h8v8h-8ZM38 8h27v9h-27ZM65 0h7v8h-7ZM65 17h7v8h-7ZM72 25h8v8h-8ZM44 25h8v36h-8ZM44 76h8v16h-8ZM37 92h8v9h-8ZM30 100h8v16h-8ZM23 109h8v16h-8ZM14 117h10v8h-10ZM58 93h7v16h-7ZM65 109h7v9h-7ZM72 118h9v7h-9Z" fill="#C28644" />
-<path id="Clasp-glint-31" transform="translate(171 449)" d="M0 17h7v7h-7ZM8 25h13v7h-13ZM30 0h6v7h-6ZM38 8h26v7h-26ZM65 1h7v6h-7ZM73 25h7v7h-7ZM45 34h6v17h-6ZM31 93h7v17h-7ZM23 110h7v14h-7ZM59 95h5v12h-5Z" fill="#F3BB62" />
-<path id="Belt-32" transform="translate(179 508)" d="M0 0h76v16h-76Z" fill="#261F1B" />
-<path id="Leather-33" transform="translate(187 508)" d="M0 0h59v9h-59Z" fill="#594332" />
-<path id="Buckle-34" transform="translate(209 508)" d="M0 0h14v9h-14Z" fill="#A88E73" />
+<path id="Coat-outline-25" transform="translate(150 409)" d="M0 64H7V47H15V39H28V24H42V15H91V9H117V0H141V16H149V31H157V48H165V74H139V124H118V165H93V174H79V157H73V134H60V158H53V167H30V160H21V118H28V84H0Z" fill="#1C1C20"/>
+<path id="Tunic-26" transform="translate(157 424)" d="M0 42H15V26H29V9H58V19H91V10H119V0H133V9H143V27H151V56H116V79H107V127H91V145H78V127H71V110H51V118H44V134H36V142H22V135V102H30V85V58H8V68H0V79Z" fill="#36435B"/>
+<path id="Seams-27" transform="translate(164 440)" d="M0 26h9v33h-9ZM9 41h21v27h-21ZM30 35h9v16h-9ZM15 86h7v33h-7ZM38 84h7v16h-7ZM65 84h13v18h-13ZM78 15h22v45h-22ZM105 0h22v9h-22ZM120 9h20v9h-20ZM35 3h14v7h-14Z" fill="#232C40"/>
+<path id="Woven-highlights-28" transform="translate(156 432)" d="M23 1h15v8h-15ZM30 9h15v8h-15ZM16 17h22v8h-22ZM8 25h14v8h-14ZM0 51h8v16h-8ZM46 50h7v18h-7ZM30 68h23v9h-23ZM86 9h20v8h-20ZM106 0h20v8h-20ZM113 17h22v8h-22ZM106 25h46v9h-46ZM30 94h15v17h-15ZM23 111h8v15h-8ZM73 94h13v8h-13Z" fill="#526783"/>
+<path id="Sash-29" transform="translate(179 449)" d="M30 17h20v43h-20ZM22 0h8v23h-8ZM56 0h8v23h-8ZM30 77h20v16h-20ZM49 109h9v16h-9ZM0 109h9v9h-9Z" fill="#812434"/>
+<path id="Piping-30" transform="translate(171 449)" d="M0 17h8v9h-8ZM7 25h16v8h-16ZM23 16h8v10h-8ZM30 0h8v8h-8ZM30 17h8v8h-8ZM38 8h27v9h-27ZM65 0h7v8h-7ZM65 17h7v8h-7ZM72 25h8v8h-8ZM44 25h8v36h-8ZM44 76h8v16h-8ZM37 92h8v9h-8ZM30 100h8v16h-8ZM23 109h8v16h-8ZM14 117h10v8h-10ZM58 93h7v16h-7ZM65 109h7v9h-7ZM72 118h9v7h-9Z" fill="#C28644"/>
+<path id="Clasp-glint-31" transform="translate(171 449)" d="M0 17h7v7h-7ZM8 25h13v7h-13ZM30 0h6v7h-6ZM38 8h26v7h-26ZM65 1h7v6h-7ZM73 25h7v7h-7ZM45 34h6v17h-6ZM31 93h7v17h-7ZM23 110h7v14h-7ZM59 95h5v12h-5Z" fill="#F3BB62"/>
+<path id="Belt-32" transform="translate(179 508)" d="M0 0h76v16h-76Z" fill="#261F1B"/>
+<path id="Leather-33" transform="translate(187 508)" d="M0 0h59v9h-59Z" fill="#594332"/>
+<path id="Buckle-34" transform="translate(209 508)" d="M0 0h14v9h-14Z" fill="#A88E73"/>
 </g>
 <g id="Portrait-35">
-<path id="Head-outline-36" transform="translate(149 281)" d="M0 50H7V42H15V16H37V8H59V0H107V8H121V16H135V24H143V33H150V41H158V84H150V92H158V117H150V126H142V133H128V142H113V151H98V160H86V168H59V160H44V152H37V143H30V118H22V84H15V58H0V50Z" fill="#261F1B" />
-<path id="Hair-37" transform="translate(158 288)" d="M0 43H13V16H28V9H51V0H97V8H110V17H126V26H134V34H142V69H132V78H115V93H102V66H52V50H27V65H13V51H0V43Z" fill="#342920" />
-<path id="Hair-midtones-38" transform="translate(171 289)" d="M0 18h16v8h-16ZM8 24h29v18h-29ZM16 8h30v18h-30ZM38 0h47v16h-47ZM46 16h32v9h-32ZM77 9h15v16h-15ZM92 33h22v9h-22ZM106 26h14v8h-14ZM113 41h8v10h-8ZM99 43h7v14h-7ZM25 34h14v8h-14Z" fill="#4E3C2F" />
-<path id="Reflected-light-39" transform="translate(171 297)" d="M15 0h16v10h-16ZM15 17h24v8h-24ZM39 9h7v8h-7ZM53 9h8v8h-8ZM107 25h7v9h-7ZM0 16h8v9h-8Z" fill="#705847" />
-<path id="Fringe-40" transform="translate(171 322)" d="M15 1h17v9h-17ZM31 0h16v19h-16ZM48 1h37v9h-37ZM85 8h7v9h-7ZM92 16h7v9h-7ZM99 25h7v19h-7ZM113 36h16v8h-16ZM0 17h9v18h-9Z" fill="#261F1B" />
-<path id="Face-outline-41" transform="translate(179 330)" d="M0 18H7V9H16V0H24V19H38V10H46V0H76V9H84V19H91V35H98V52H105V44H121V51H127V67H119V76H104V79H92V85H81V94H68V102H62V111H22V103H14V95H7V85H0V18Z" fill="#933F2B" />
-<path id="Shadow-42" transform="translate(179 331)" d="M0 19H8V9H15V0H23V17H31V9H46V0H77V8H84V15H90V34H97V52H105V44H120V67H113V75H91V83H83V93H68V102H14V92H7V84H0V19Z" fill="#DD9164" />
-<path id="Face-43" transform="translate(182 331)" d="M4 17H12V8H20V17H27V9H42V0H73V9H80V17H86V34H80V67H88V84H73V94H65V101H12V92H4V84H0V42H4V17Z" fill="#F7CB9D" />
-<path id="Ear-44" transform="translate(277 374)" d="M0 8h9v24h-9ZM8 0h14v8h-14ZM15 8h7v17h-7Z" fill="#F7CB9D" />
-<path id="Ear-shadow-45" transform="translate(285 382)" d="M0 0h7v16h-7Z" fill="#8E432D" />
-<path id="Jaw-shadow-46" transform="translate(179 399)" d="M0 0h7v16h-7ZM7 16h7v9h-7Z" fill="#933F2B" />
-<path id="Eyebrows-47" transform="translate(186 357)" d="M0 0h16v8h-16ZM50 0h20v8h-20Z" fill="#342920" />
+<path id="Head-outline-36" transform="translate(149 281)" d="M0 50H7V42H15V16H37V8H59V0H107V8H121V16H135V24H143V33H150V41H158V84H150V92H158V117H150V126H142V133H128V142H113V151H98V160H44V152H37V143H30V118H22V84H15V58H0V50Z" fill="#261F1B"/>
+<path id="Hair-37" transform="translate(158 288)" d="M0 43H13V16H28V9H51V0H97V8H110V17H126V26H134V34H142V69H132V78H115V93H102V66H52V50H27V65H13V51H0V43Z" fill="#342920"/>
+<path id="Hair-midtones-38" transform="translate(171 289)" d="M0 18h16v8h-16ZM8 24h29v18h-29ZM16 8h30v18h-30ZM38 0h47v16h-47ZM46 16h32v9h-32ZM77 9h15v16h-15ZM92 33h22v9h-22ZM106 26h14v8h-14ZM113 41h8v10h-8ZM99 43h7v14h-7ZM25 34h14v8h-14Z" fill="#4E3C2F"/>
+<path id="Reflected-light-39" transform="translate(171 297)" d="M15 0h16v10h-16ZM15 17h24v8h-24ZM39 9h7v8h-7ZM53 9h8v8h-8ZM107 25h7v9h-7ZM0 16h8v9h-8Z" fill="#705847"/>
+<path id="Fringe-40" transform="translate(171 322)" d="M15 1h17v9h-17ZM31 0h16v19h-16ZM48 1h37v9h-37ZM85 8h7v9h-7ZM92 16h7v9h-7ZM99 25h7v19h-7ZM113 36h16v8h-16ZM0 17h9v18h-9Z" fill="#261F1B"/>
+<path id="Face-outline-41" transform="translate(179 330)" d="M0 18H7V9H16V0H24V19H38V10H46V0H76V9H84V19H91V35H98V52H105V44H121V51H127V67H119V76H104V79H92V85H81V94H68V101H14V95H7V85H0V18Z" fill="#933F2B"/>
+<path id="Shadow-42" transform="translate(179 331)" d="M0 19H8V9H15V0H23V17H31V9H46V0H77V8H84V15H90V34H97V52H105V44H120V67H113V75H91V83H83V93H68V101H62V108H25.192V101H14V92H7V84H0V19Z" fill="#DD9164"/>
+<path id="Face-43" transform="translate(183.064 331)" d="M4 17H12V8H20V17H27V9H42V0H73V9H80V17H86V34H80V67H88V84H79.383V92.936H71.383V101H52.745V108H28.128V101H12V92H4V84H0V42H4V17Z" fill="#F7CB9D"/>
+<path id="Ear-44" transform="translate(277 374)" d="M0 8h9v24h-9ZM8 0h14v8h-14ZM15 8h7v17h-7Z" fill="#F7CB9D"/>
+<path id="Ear-shadow-45" transform="translate(285 382)" d="M0 0h7v16h-7Z" fill="#8E432D"/>
+<path id="Jaw-shadow-46" transform="translate(179 399)" d="M0 0h7v16h-7ZM7 16h7v9h-7Z" fill="#DD9164"/>
+<path id="Eyebrows-47" transform="translate(186 357)" d="M0 0h16v8h-16ZM50 0h20v8h-20Z" fill="#342920"/>
 <g id="eyes-open">
   <path id="Eyes-48" d="M184 381h18v18h-18ZM232 381h24v18h-24Z" fill="#FFF4DC"/>
   <g id="gaze">
@@ -430,61 +1084,96 @@
 <path id="sleep" d="M185 391h14v3h-14ZM235 391h16v3h-16Z" fill="#362823"/>
 <g id="expression">
   <path id="nose" d="M213 399h4v9h-9v-5h5Z" fill="#C36C49"/>
-  <path id="smile" d="M212 417h15v4h-15ZM227 413h4v4h-4Z" fill="#AC5539"/>
+  <path id="smile" d="M219.883 419.124h8.181v4h-8.181ZM228.064 415.124h4v4h-4Z" fill="#AC5539"/>
 </g>
-<path id="Highlights-50" transform="translate(194 331)" d="M0 0h7v8h-7ZM16 8h7v8h-7Z" fill="#99563B" />
+<path id="Highlights-50" transform="translate(194 331)" d="M0 0h7v8h-7ZM16 8h7v8h-7Z" fill="#99563B"/>
 <g id="Glasses-51">
   <path id="Frame-52" d="M171 373h38v26h-7v-18h-23v18h-8ZM225 373h38v26h-7v-18h-24v18h-7ZM209 383h16v8h-16ZM263 383h14v7h-14ZM277 375h8v8h-8Z" fill="#262632"/>
   <path id="Lower-rims" d="M179 399h23v8h-23ZM232 399h24v8h-24Z" fill="#302E36"/>
 </g>
 </g>
 <g id="Scroll-55">
-<path id="Parchment-contour-56" transform="translate(242 466)" d="M0 50H7V16H14V8H21V0H88V8H96V25H72V33H56V42H57V75H72V84H79V102H71V108H14V102H7V93H0V50Z" fill="#5C422A" />
-<path id="Parchment-shadows-57" transform="translate(248 470)" d="M0 47H7V20H14V4H24V0H81V6H84V18H65V24H45V37H46V72H65V81H68V95H15V99H2V88H0V47Z" fill="#B59E79" />
-<path id="Parchment-58" transform="translate(249 490)" d="M0 27H8V0H27V7H44V8H39V17H40V51H32V56H6V60V74H0V68V27Z" fill="#F1E2BA" />
-<path id="Rolled-edges-59" transform="translate(256 482)" d="M6 0h9v8h-9ZM15 8h9v8h-9ZM23 15h31v6h-31ZM37 8h20v7h-20ZM54 2h20v6h-20ZM1 64h39v6h-39ZM0 69h7v13h-7ZM8 77h8v8h-8ZM19 83h35v4h-35Z" fill="#876A4B" />
-<path id="Upper-roll-60" transform="translate(264 473)" d="M0 5H7V0H61V4H66V11H46V14H30V18H15V13H13V4H4V9H0V5Z" fill="#FAEDC8" />
-<path id="Lower-roll-61" transform="translate(267 552)" d="M0 0h46v8h-46ZM5 7h37v5h-37Z" fill="#EFDCB6" />
-<path id="Map-ink-62" transform="translate(258 498)" d="M5 0h9v5h-9ZM17 5h11v4h-11ZM1 10h10v4h-10ZM15 10h15v4h-15ZM4 18h9v4h-9ZM18 18h11v4h-11ZM0 26h10v4h-10ZM13 26h14v4h-14ZM1 33h20v4h-20Z" fill="#AB906A" />
-<path id="Hand-outline-63" transform="translate(289 499)" d="M0 7h33v25h-33ZM5 0h27v36h-27Z" fill="#4D291E" />
-<path id="Right-hand-64" transform="translate(295 507)" d="M0 0h19v24h-19Z" fill="#C27850" />
-<path id="Fingers-65" transform="translate(296 508)" d="M0 0h12v15h-12ZM12 8h6v8h-6Z" fill="#F7CB9D" />
-<path id="Cuff-66" transform="translate(315 500)" d="M0 0h12v22h-12Z" fill="#526783" />
-<path id="Cuff-trim-67" transform="translate(322 524)" d="M0 0h6v15h-6Z" fill="#C28644" />
+<path id="Parchment-contour-56" transform="translate(242 466)" d="M0 50H7V16H14V8H21V0H88V8H96V25H72V33H56V42H57V75H72V84H79V102H71V108H14V102H7V93H0V50Z" fill="#5C422A"/>
+<path id="Parchment-shadows-57" transform="translate(248 470)" d="M0 47H7V20H14V4H24V0H81V6H84V18H65V24H45V37H46V72H65V81H68V95H15V99H2V88H0V47Z" fill="#B59E79"/>
+<path id="Parchment-58" transform="translate(249 490)" d="M0 27H8V0H27V7H44V8H39V17H40V51H32V56H6V60V74H0V68V27Z" fill="#F1E2BA"/>
+<path id="Rolled-edges-59" transform="translate(256 482)" d="M6 0h9v8h-9ZM15 8h9v8h-9ZM23 15h31v6h-31ZM37 8h20v7h-20ZM54 2h20v6h-20ZM1 64h39v6h-39ZM0 69h7v13h-7ZM8 77h8v8h-8ZM19 83h35v4h-35Z" fill="#876A4B"/>
+<path id="Upper-roll-60" transform="translate(264 473)" d="M0 5H7V0H61V4H66V11H46V14H30V18H15V13H13V4H4V9H0V5Z" fill="#FAEDC8"/>
+<path id="Lower-roll-61" transform="translate(267 552)" d="M0 0h46v8h-46ZM5 7h37v5h-37Z" fill="#EFDCB6"/>
+<g id="Map-ink-62" transform="translate(258 498)" fill="#AB906A">
+  <ellipse id="paper-light" class="spell-light" cx="14" cy="19" rx="34" ry="39" fill="url(#ink-halo)"/>
+  <path d="M5 0h9v5h-9ZM17 5h11v4h-11Z"/>
+  <path style="animation-delay:.15s" d="M1 10h10v4h-10ZM15 10h15v4h-15Z"/>
+  <path style="animation-delay:.30s" d="M4 18h9v4h-9ZM18 18h11v4h-11Z"/>
+  <path style="animation-delay:.45s" d="M0 26h10v4h-10ZM13 26h14v4h-14Z"/>
+  <path style="animation-delay:.60s" d="M1 33h20v4h-20Z"/>
+</g>
+<g id="slate"><g id="light-slate"  opacity="0"><path fill="#ad6a20" d="M248 488h43v5h5v44h-5v5h-43v-5h-5v-44h5Z"/><path fill="#ffdf83" d="M249 491h41v5h3v38h-3v5h-41v-5h-3v-38h3Z"/><path fill="#293c59" d="M250 496h39v38h-39Z"/></g>
+<g id="script-0"  opacity="0"><path d="M255 502h10v4h-10ZM268 502h11v4h-11Z" fill="#fff3b8"/></g>
+<g id="script-1"  opacity="0"><path d="M255 510h16v4h-16ZM274 510h10v4h-10Z" fill="#ffcf6b"/></g>
+<g id="script-2"  opacity="0"><path d="M255 518h6v4h-6ZM264 518h15v4h-15Z" fill="#83ebff"/></g>
+<g id="script-3"  opacity="0"><path d="M255 526h19v4h-19Z" fill="#fff3b8"/></g>
+<g id="release-0"  opacity="0" transform="translate(244 502)"><path fill="#68d6ea" d="M-2.5 -2.5h5v5h-5Z"/></g>
+<g id="release-1"  opacity="0" transform="translate(292 508)"><path fill="#ffa936" d="M-2.5 -2.5h5v5h-5Z"/></g>
+<g id="release-2"  opacity="0" transform="translate(251 485)"><path fill="#68d6ea" d="M-2.5 -2.5h5v5h-5Z"/></g>
+<g id="release-3"  opacity="0" transform="translate(284 490)"><path fill="#ffa936" d="M-2.5 -2.5h5v5h-5Z"/></g>
+<g id="release-4"  opacity="0" transform="translate(268 479)"><path fill="#68d6ea" d="M-2.5 -2.5h5v5h-5Z"/></g>
+<g id="release-5"  opacity="0" transform="translate(299 499)"><path fill="#ffa936" d="M-2.5 -2.5h5v5h-5Z"/></g>
+</g>
+<path id="Hand-outline-63" transform="translate(289 499)" d="M0 7h33v25h-33ZM5 0h27v36h-27Z" fill="#4D291E"/>
+<path id="Right-hand-64" transform="translate(295 507)" d="M0 0h19v24h-19Z" fill="#C27850"/>
+<path id="Fingers-65" transform="translate(296 508)" d="M0 0h12v15h-12ZM12 8h6v8h-6Z" fill="#F7CB9D"/>
+<path id="Cuff-66" transform="translate(315 500)" d="M0 0h12v22h-12Z" fill="#526783"/>
+<path id="Cuff-trim-67" transform="translate(322 524)" d="M0 0h6v15h-6Z" fill="#C28644"/>
 </g>
 <g id="Quill-68">
-<path id="Feather-silhouette-69" transform="translate(71 257)" d="M0 24H7V8H15V0H23V8H32V16H40V24H47V41H55V65H63V91H70V133H78V150H70V175H40V168H32V159H23V150H15V133H23V125H15V117H7V88H15V82H7V74H0V24Z" fill="#6F6B64" />
-<path id="Feather-light-70" transform="translate(78 265)" d="M0 16H8V0H16V9H24V16H32V33H40V58H48V83H55V110H61V133H55V159H39V150H32V140H25V125H16V117H8V84H25V92H16V83H8V74H0V65V16Z" fill="#F7F3E6" />
-<path id="Vane-tips-71" transform="translate(79 331)" d="M0 0h7v8h-7ZM7 8h8v8h-8ZM7 43h8v16h-8ZM16 51h8v8h-8Z" fill="#716D67" />
-<path id="Feather-midtone-72" transform="translate(86 290)" d="M0 0h10v7h-10ZM8 9h8v16h-8ZM16 26h8v15h-8ZM0 25h8v7h-8ZM8 33h8v8h-8ZM17 41h8v9h-8ZM32 57h8v18h-8ZM40 75h7v24h-7ZM8 66h10v10h-10ZM17 76h8v7h-8ZM25 84h7v9h-7ZM17 102h15v6h-15ZM24 117h15v7h-15ZM33 125h14v10h-14Z" fill="#DDD5C6" />
-<path id="Spine-73" transform="translate(94 298)" d="M9 0h7v24h-7ZM16 24h7v43h-7ZM23 67h7v34h-7ZM30 101h7v26h-7ZM16 94h7v7h-7ZM0 42h8v8h-8ZM8 51h8v8h-8Z" fill="#B8A58F" />
-<path id="Pen-shaft-74" transform="translate(104 424)" d="M0 7H7V0H37V8H44V17H37V26H30V42H37V91H44V159H50V184H46V191H37V183H30V166H22V92H15V26H7V17H0V7Z" fill="#4F2E1B" />
-<path id="Walnut-75" transform="translate(125 449)" d="M0 0h7v24h-7ZM8 65h6v36h-6ZM16 101h6v34h-6Z" fill="#89603C" />
-<path id="Ferrule-76" transform="translate(111 432)" d="M0 0h30v8h-30ZM7 9h16v8h-16ZM29 157h11v18h-11Z" fill="#B67534" />
-<path id="Brass-77" transform="translate(118 433)" d="M0 0h16v7h-16ZM24 159h6v14h-6Z" fill="#F3BB62" />
-<path id="Glint-78" transform="translate(126 433)" d="M0 0h7v6h-7ZM15 159h3v8h-3Z" fill="#FFE39A" />
-<path id="Cuff-79" transform="translate(147 466)" d="M0 0h9v51h-9ZM8 34h10v17h-10Z" fill="#1C1C20" />
-<path id="Arm-band-80" transform="translate(156 482)" d="M0 0h7v17h-7Z" fill="#BA8140" />
-<path id="Hand-outline-81" transform="translate(111 474)" d="M0 0h38v34h-38ZM8 33h22v9h-22Z" fill="#63301D" />
-<path id="Hand-shadow-82" transform="translate(118 474)" d="M0 0h23v33h-23ZM23 1h7v17h-7Z" fill="#DD9164" />
-<path id="Hand-83" transform="translate(119 474)" d="M0 0h14v25h-14ZM7 17h15v15h-15ZM22 0h7v16h-7Z" fill="#F7CB9D" />
-<path id="Thumb-crease-84" transform="translate(133 474)" d="M0 0h8v17h-8ZM9 16h5v17h-5Z" fill="#A75538" />
+<path id="Feather-silhouette-69" transform="translate(71 257)" d="M0 24H7V8H15V0H23V8H32V16H40V24H47V41H55V65H63V91H70V133H78V150H70V175H40V168H32V159H23V150H15V133H23V125H15V117H7V88H15V82H7V74H0V24Z" fill="#6F6B64"/>
+<path id="Feather-light-70" transform="translate(78 265)" d="M0 16H8V0H16V9H24V16H32V33H40V58H48V83H55V110H61V133H55V159H39V150H32V140H25V125H16V117H8V84H25V92H16V83H8V74H0V65V16Z" fill="#F7F3E6"/>
+<path id="Vane-tips-71" transform="translate(79 331)" d="M0 0h7v8h-7ZM7 8h8v8h-8ZM7 43h8v16h-8ZM16 51h8v8h-8Z" fill="#716D67"/>
+<path id="Feather-midtone-72" transform="translate(86 290)" d="M0 0h10v7h-10ZM8 9h8v16h-8ZM16 26h8v15h-8ZM0 25h8v7h-8ZM8 33h8v8h-8ZM17 41h8v9h-8ZM32 57h8v18h-8ZM40 75h7v24h-7ZM8 66h10v10h-10ZM17 76h8v7h-8ZM25 84h7v9h-7ZM17 102h15v6h-15ZM24 117h15v7h-15ZM33 125h14v10h-14Z" fill="#DDD5C6"/>
+<path id="Spine-73" transform="translate(94 298)" d="M9 0h7v24h-7ZM16 24h7v43h-7ZM23 67h7v34h-7ZM30 101h7v26h-7ZM16 94h7v7h-7ZM0 42h8v8h-8ZM8 51h8v8h-8Z" fill="#B8A58F"/>
+<path id="Pen-shaft-74" transform="translate(104 424)" d="M0 7H7V0H37V8H44V17H37V26H30V42H37V91H44V159H50V184H46V191H37V183H30V166H22V92H15V26H7V17H0V7Z" fill="#4F2E1B"/>
+<path id="Walnut-75" transform="translate(125 449)" d="M0 0h7v24h-7ZM8 65h6v36h-6ZM16 101h6v34h-6Z" fill="#89603C"/>
+<path id="Ferrule-76" transform="translate(111 432)" d="M0 0h30v8h-30ZM7 9h16v8h-16ZM29 157h11v18h-11Z" fill="#B67534"/>
+<path id="Brass-77" transform="translate(118 433)" d="M0 0h16v7h-16ZM24 159h6v14h-6Z" fill="#F3BB62"/>
+<path id="Glint-78" transform="translate(126 433)" d="M0 0h7v6h-7ZM15 159h3v8h-3Z" fill="#FFE39A"/>
+<path id="Quill-sleeve" d="M150 474h23v27h-23Z" fill="#232C40"/>
+<path id="Sleeve-fold" d="M155 474h15v8h-15Z" fill="#526783"/>
+<path id="Cuff-79" transform="translate(147 466)" d="M0 0h9v51h-9ZM8 34h10v17h-10Z" fill="#1C1C20"/>
+<path id="Arm-band-80" transform="translate(156 482)" d="M0 0h7v17h-7Z" fill="#BA8140"/>
+<path id="Hand-outline-81" transform="translate(111 474)" d="M0 0h38v34h-38ZM8 33h22v9h-22Z" fill="#63301D"/>
+<path id="Hand-shadow-82" transform="translate(118 474)" d="M0 0h23v33h-23ZM23 1h7v17h-7Z" fill="#DD9164"/>
+<path id="Hand-83" transform="translate(119 474)" d="M0 0h14v25h-14ZM7 17h15v15h-15ZM22 0h7v16h-7Z" fill="#F7CB9D"/>
+<path id="Thumb-crease-84" transform="translate(133 474)" d="M0 0h8v17h-8ZM9 16h5v17h-5Z" fill="#A75538"/>
+<g id="staff-pulse"><g id="tip-seed"  opacity="0" transform="translate(90 260)"><path fill="#f7ffff" d="M-4 -4h8v8h-8Z"/></g>
+<g id="tip-pixel"  opacity="0" transform="translate(90 258)"><g class="square-pixel" shape-rendering="crispEdges"><g class="pixel-edge" opacity=".12"><path fill="#63eaff" d="M-12.25 -12.25h24.5v24.5h-24.5Z"/></g><g class="pixel-edge" opacity=".24"><path fill="#63eaff" d="M-9.24 -9.24h18.48v18.48h-18.48Z"/></g><path fill="#117fa9" d="M-7 -7h14v14h-14Z"/><path fill="#63eaff" d="M-5.04 -5.04h10.08v10.08h-10.08Z"/><path fill="#fffff2" d="M-2.94 -2.94h5.88v5.88h-5.88Z"/></g></g>
+<g id="tip-full"  opacity="0" transform="translate(90 258)"><g class="square-pixel" shape-rendering="crispEdges"><g class="pixel-edge" opacity=".12"><path fill="#63eaff" d="M-19.25 -19.25h38.5v38.5h-38.5Z"/></g><g class="pixel-edge" opacity=".24"><path fill="#63eaff" d="M-14.520000000000001 -14.520000000000001h29.040000000000003v29.040000000000003h-29.040000000000003Z"/></g><path fill="#117fa9" d="M-11 -11h22v22h-22Z"/><path fill="#63eaff" d="M-7.92 -7.92h15.84v15.84h-15.84Z"/><path fill="#fffff2" d="M-4.62 -4.62h9.24v9.24h-9.24Z"/></g></g>
+</g>
+</g>
+<g id="light-transfer"><g id="trail-7"  opacity="0" transform="translate(69 242)"><path fill="#55c9df" d="M-2.5 -2.5h5v5h-5Z"/></g>
+<g id="trail-6"  opacity="0" transform="translate(69 239)"><path fill="#7edffd" d="M-2.5 -2.5h5v5h-5Z"/></g>
+<g id="trail-5"  opacity="0" transform="translate(69 245)"><path fill="#7b94fe" d="M-3 -3h6v6h-6Z"/></g>
+<g id="trail-4"  opacity="0" transform="translate(69 236)"><path fill="#458ae8" d="M-3.5 -3.5h7v7h-7Z"/></g>
+<g id="trail-3"  opacity="0" transform="translate(69 239)"><path fill="#32c9fe" d="M-3.5 -3.5h7v7h-7Z"/></g>
+<g id="trail-2"  opacity="0" transform="translate(69 233)"><path fill="#65efff" d="M-4 -4h8v8h-8Z"/></g>
+<g id="trail-1"  opacity="0" transform="translate(69 242)"><path fill="#e6ffff" d="M-4.5 -4.5h9v9h-9Z"/></g>
+<g id="pixel-blue"  opacity="0" transform="translate(69 239)"><g class="square-pixel" shape-rendering="crispEdges"><g class="pixel-edge" opacity=".12"><path fill="#63eaff" d="M-19.25 -19.25h38.5v38.5h-38.5Z"/></g><g class="pixel-edge" opacity=".24"><path fill="#63eaff" d="M-14.520000000000001 -14.520000000000001h29.040000000000003v29.040000000000003h-29.040000000000003Z"/></g><path fill="#117fa9" d="M-11 -11h22v22h-22Z"/><path fill="#63eaff" d="M-7.92 -7.92h15.84v15.84h-15.84Z"/><path fill="#fffff2" d="M-4.62 -4.62h9.24v9.24h-9.24Z"/></g></g>
+<g id="pixel-gold"  opacity="0" transform="translate(69 239)"><g class="square-pixel" shape-rendering="crispEdges"><g class="pixel-edge" opacity=".12"><path fill="#ffce51" d="M-19.25 -19.25h38.5v38.5h-38.5Z"/></g><g class="pixel-edge" opacity=".24"><path fill="#ffce51" d="M-14.520000000000001 -14.520000000000001h29.040000000000003v29.040000000000003h-29.040000000000003Z"/></g><path fill="#a75c17" d="M-11 -11h22v22h-22Z"/><path fill="#ffce51" d="M-7.92 -7.92h15.84v15.84h-15.84Z"/><path fill="#fffff2" d="M-4.62 -4.62h9.24v9.24h-9.24Z"/></g></g>
 </g>
 </g>
 </g>
 </g>
 <g id="background">
-<rect class="paper line" x="23" y="352" width="314" height="111" fill="#f8f8f6"/>
-<path class="ink" d="M19.5 348.5h7v7h-7ZM333.5 348.5h7v7h-7ZM19.5 459.5h7v7h-7ZM333.5 459.5h7v7h-7Z"/>
-<text x="32" y="379" font-size="15.25"><tspan x="32" y="379">Chris is a product design</tspan><tspan x="32" y="400">leader who still builds.</tspan><tspan x="32" y="421">He hones his craft by coding</tspan><tspan x="32" y="442">prototypes &amp; design tools.</tspan></text>
+<rect class="paper line" x="23" y="363" width="314" height="107" fill="#f8f8f6"/>
+<path class="ink" d="M19.5 359.5h7v7h-7ZM333.5 359.5h7v7h-7ZM333.5 466.5h7v7h-7ZM19.5 466.5h7v7h-7Z"/>
+<text x="36" y="389" font-size="15.25"><tspan x="36" y="389">Chris leads product design.</tspan><tspan x="36" y="410">He codes prototypes,</tspan><tspan x="36" y="431">builds design tools</tspan><tspan x="36" y="452">&amp; tests new workflows.</tspan></text>
 </g>
-<g id="skills" transform="translate(0 -21)">
+<g id="skills" transform="translate(0 -15)">
   <g id="polymath">
     <g class="skill-symbol" transform="translate(15 516) scale(0.94)">
       <path d="M12 2.2 22 7.6 12 13 2 7.6Z M2 12l10 5.4L22 12M2 16.4l10 5.4 10-5.4"/>
     </g>
     <text x="47" y="534" font-size="18" class="skill">Polymath<tspan font-weight="400" font-size="15" opacity=".74" dx="9">(passive)</tspan></text>
-    <text x="15" y="560" font-size="16"><tspan x="15" y="560">Draws on architecture, art, and</tspan><tspan x="15" y="582">code to solve design problems.</tspan></text>
+    <text x="15" y="560" font-size="16"><tspan x="15" y="560">Draws on disparate experiences</tspan><tspan x="15" y="582">to solve design problems.</tspan></text>
   </g>
   <path class="line" opacity=".42" d="M15 605H345"/>
   <g id="sets-vision">
@@ -500,7 +1189,7 @@
       <circle cx="5" cy="15" r="2.6"/><circle cx="11" cy="5" r="2.6"/><circle cx="19" cy="17" r="2.6"/><path d="m6.35 12.8 3.3-5.6m2.8 0 5.1 7.6M7.6 15.4l8.8 1.2"/>
     </g>
     <text x="47" y="754" font-size="18" class="skill">Connect the Dots</text>
-    <text x="15" y="780" font-size="16"><tspan x="15" y="780">Finds the shared problem behind</tspan><tspan x="15" y="802">seemingly unrelated behavior.</tspan></text>
+    <text x="15" y="780" font-size="16"><tspan x="15" y="780">Finds the shared thread behind</tspan><tspan x="15" y="802">seemingly unrelated things.</tspan></text>
   </g>
   <path class="line" opacity=".42" d="M15 825H345"/>
   <g id="raise-tides">

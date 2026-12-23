@@ -8,14 +8,14 @@
 
 ### Pixelmancer Chris Yu [SSR]
 
-Chris is a product design leader who still builds. He hones his craft by coding prototypes & design tools.
+Chris leads product design. He codes prototypes, builds design tools & tests new workflows.
 
 **Experience**　Docusign · Arista Networks · Smartsheet · Bank of America
 
 ### Skills
 
 **Polymath** *(passive)*  
-Draws on architecture, art, and code to solve design problems.
+Draws on disparate experiences to solve design problems.
 
 ---
 
@@ -25,7 +25,7 @@ Builds working prototypes to show teams what’s possible.
 ---
 
 **Connect the Dots**  
-Finds the shared problem behind seemingly unrelated behavior.
+Finds the shared thread behind seemingly unrelated things.
 
 ---
 
