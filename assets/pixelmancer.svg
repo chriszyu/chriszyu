@@ -26,7 +26,7 @@
   @keyframes blink { 0%,25%,27%,76%,78%,100% {opacity:1} 26%,77% {opacity:0} }
   @keyframes lids { 0%,25%,27%,76%,78%,100% {opacity:0} 26%,77% {opacity:1} }
 
-  /* The staff rises, transfers the orb, then settles as the slate writes. */
+  /* The staff rises, releases the pixel, then settles as the slate writes. */
   @keyframes quill {
     0%,6%,52%,100% {transform:translate(0,0) rotate(0deg)}
     9% {transform:translate(0,3px) rotate(1deg)}
@@ -74,185 +74,34 @@
     .watch-tip {animation:follow-quill 12s steps(7) infinite}
     .watch-ink {animation:follow-scroll 12s steps(8) infinite}
   }
-  @keyframes pulse-5 {
-    0% {opacity:0;transform:translate(139px,600px)}
-    6.9% {opacity:0;transform:translate(139px,600px)}
-    7.4% {opacity:0.5;transform:translate(139px,600px)}
-    7.9% {opacity:1;transform:translate(139px,595.5px)}
-    9.4% {opacity:1;transform:translate(139px,582px)}
-    12.4% {opacity:1;transform:translate(131px,533px)}
-    14.4% {opacity:1;transform:translate(126px,503px)}
-    17.4% {opacity:1;transform:translate(121px,439px)}
-    19.4% {opacity:1;transform:translate(121px,418px)}
-    22.4% {opacity:1;transform:translate(109px,363px)}
-    24.4% {opacity:1;transform:translate(100px,317px)}
-    25.95% {opacity:1;transform:translate(87.6px,272.825px)}
-    26.4% {opacity:0.571;transform:translate(84px,260px)}
-    27% {opacity:0;transform:translate(84px,260px)}
-    100% {opacity:0;transform:translate(84px,260px)}
+  /* The wood, brass and feather light up one row at a time. */
+  @keyframes quill-light {
+    0%,4.2%,100% {stop-color:var(--base)}
+    .72%,2.7% {stop-color:var(--lit)}
+    1.34%,1.91% {stop-color:var(--hot)}
   }
-  @keyframes pulse-4 {
-    0% {opacity:0;transform:translate(153px,600px)}
-    6.42% {opacity:0;transform:translate(153px,600px)}
-    6.92% {opacity:0.5;transform:translate(153px,600px)}
-    7.42% {opacity:1;transform:translate(153px,595.5px)}
-    8.92% {opacity:1;transform:translate(153px,582px)}
-    11.92% {opacity:1;transform:translate(145px,533px)}
-    13.92% {opacity:1;transform:translate(140px,503px)}
-    16.92% {opacity:1;transform:translate(135px,439px)}
-    18.92% {opacity:1;transform:translate(135px,418px)}
-    21.92% {opacity:1;transform:translate(123px,363px)}
-    23.92% {opacity:1;transform:translate(114px,317px)}
-    25.47% {opacity:1;transform:translate(101.6px,272.825px)}
-    25.92% {opacity:0.571;transform:translate(98px,260px)}
-    26.52% {opacity:0;transform:translate(98px,260px)}
-    100% {opacity:0;transform:translate(98px,260px)}
-  }
-  @keyframes pulse-3 {
-    0% {opacity:0;transform:translate(143px,600px)}
-    5.94% {opacity:0;transform:translate(143px,600px)}
-    6.44% {opacity:0.5;transform:translate(143px,600px)}
-    6.94% {opacity:1;transform:translate(143px,595.5px)}
-    8.44% {opacity:1;transform:translate(143px,582px)}
-    11.44% {opacity:1;transform:translate(135px,533px)}
-    13.44% {opacity:1;transform:translate(130px,503px)}
-    16.44% {opacity:1;transform:translate(125px,439px)}
-    18.44% {opacity:1;transform:translate(125px,418px)}
-    21.44% {opacity:1;transform:translate(113px,363px)}
-    23.44% {opacity:1;transform:translate(104px,317px)}
-    24.99% {opacity:1;transform:translate(91.6px,272.825px)}
-    25.44% {opacity:0.571;transform:translate(88px,260px)}
-    26.04% {opacity:0;transform:translate(88px,260px)}
-    100% {opacity:0;transform:translate(88px,260px)}
-  }
-  @keyframes pulse-2 {
-    0% {opacity:0;transform:translate(150px,600px)}
-    5.46% {opacity:0;transform:translate(150px,600px)}
-    5.96% {opacity:0.5;transform:translate(150px,600px)}
-    6.46% {opacity:1;transform:translate(150px,595.5px)}
-    7.96% {opacity:1;transform:translate(150px,582px)}
-    10.96% {opacity:1;transform:translate(142px,533px)}
-    12.96% {opacity:1;transform:translate(137px,503px)}
-    15.96% {opacity:1;transform:translate(132px,439px)}
-    17.96% {opacity:1;transform:translate(132px,418px)}
-    20.96% {opacity:1;transform:translate(120px,363px)}
-    22.96% {opacity:1;transform:translate(111px,317px)}
-    24.51% {opacity:1;transform:translate(98.6px,272.825px)}
-    24.96% {opacity:0.571;transform:translate(95px,260px)}
-    25.56% {opacity:0;transform:translate(95px,260px)}
-    100% {opacity:0;transform:translate(95px,260px)}
-  }
-  @keyframes pulse-1 {
-    0% {opacity:0;transform:translate(138px,600px)}
-    4.98% {opacity:0;transform:translate(138px,600px)}
-    5.48% {opacity:0.5;transform:translate(138px,600px)}
-    5.98% {opacity:1;transform:translate(138px,595.5px)}
-    7.48% {opacity:1;transform:translate(138px,582px)}
-    10.48% {opacity:1;transform:translate(130px,533px)}
-    12.48% {opacity:1;transform:translate(125px,503px)}
-    15.48% {opacity:1;transform:translate(120px,439px)}
-    17.48% {opacity:1;transform:translate(120px,418px)}
-    20.48% {opacity:1;transform:translate(108px,363px)}
-    22.48% {opacity:1;transform:translate(99px,317px)}
-    24.03% {opacity:1;transform:translate(86.6px,272.825px)}
-    24.48% {opacity:0.571;transform:translate(83px,260px)}
-    25.08% {opacity:0;transform:translate(83px,260px)}
-    100% {opacity:0;transform:translate(83px,260px)}
-  }
-  @keyframes pulse-0 {
-    0% {opacity:0;transform:translate(145px,600px)}
-    4.5% {opacity:0;transform:translate(145px,600px)}
-    5% {opacity:0.5;transform:translate(145px,600px)}
-    5.5% {opacity:1;transform:translate(145px,595.5px)}
-    7% {opacity:1;transform:translate(145px,582px)}
-    10% {opacity:1;transform:translate(137px,533px)}
-    12% {opacity:1;transform:translate(132px,503px)}
-    15% {opacity:1;transform:translate(127px,439px)}
-    17% {opacity:1;transform:translate(127px,418px)}
-    20% {opacity:1;transform:translate(115px,363px)}
-    22% {opacity:1;transform:translate(106px,317px)}
-    23.55% {opacity:1;transform:translate(93.6px,272.825px)}
-    24% {opacity:0.571;transform:translate(90px,260px)}
-    24.6% {opacity:0;transform:translate(90px,260px)}
+  @keyframes tip-seed {
+    0% {opacity:0;transform:translate(90px,260px)}
+    22.55% {opacity:0;transform:translate(90px,260px)}
+    22.95% {opacity:1;transform:translate(90px,260px)}
+    23.65% {opacity:1;transform:translate(90px,260px)}
+    23.9% {opacity:0;transform:translate(90px,260px)}
     100% {opacity:0;transform:translate(90px,260px)}
   }
-  @keyframes pulse-ring {
-    0% {opacity:0;transform:translate(145px,600px)}
-    5% {opacity:0;transform:translate(145px,600px)}
-    7% {opacity:0;transform:translate(145px,582px)}
-    9% {opacity:1;transform:translate(139.667px,549.333px)}
-    10% {opacity:1;transform:translate(137px,533px)}
-    12% {opacity:1;transform:translate(132px,503px)}
-    15% {opacity:1;transform:translate(127px,439px)}
-    17% {opacity:1;transform:translate(127px,418px)}
-    20% {opacity:1;transform:translate(115px,363px)}
-    22% {opacity:0.333;transform:translate(106px,317px)}
-    23% {opacity:0;transform:translate(98px,288.5px)}
-    24% {opacity:0;transform:translate(90px,260px)}
-    100% {opacity:0;transform:translate(90px,260px)}
-  }
-  @keyframes charge-3 {
+  @keyframes tip-pixel {
     0% {opacity:0;transform:translate(90px,258px)}
-    17% {opacity:0;transform:translate(90px,258px)}
-    18% {opacity:1;transform:translate(90px,258px)}
-    19.2% {opacity:1;transform:translate(90px,258px)}
-    20.5% {opacity:0;transform:translate(90px,258px)}
+    23.5% {opacity:0;transform:translate(90px,258px)}
+    23.85% {opacity:1;transform:translate(90px,258px)}
+    24.34% {opacity:1;transform:translate(90px,258px)}
+    24.55% {opacity:0;transform:translate(90px,258px)}
     100% {opacity:0;transform:translate(90px,258px)}
   }
-  @keyframes charge-2 {
+  @keyframes tip-full {
     0% {opacity:0;transform:translate(90px,258px)}
-    19% {opacity:0;transform:translate(90px,258px)}
-    20% {opacity:1;transform:translate(90px,258px)}
-    21.5% {opacity:1;transform:translate(90px,258px)}
-    23% {opacity:0;transform:translate(90px,258px)}
-    100% {opacity:0;transform:translate(90px,258px)}
-  }
-  @keyframes charge-1 {
-    0% {opacity:0;transform:translate(90px,258px)}
-    21.2% {opacity:0;transform:translate(90px,258px)}
-    23% {opacity:1;transform:translate(90px,258px)}
-    25.95% {opacity:1;transform:translate(90px,258px)}
+    24.28% {opacity:0;transform:translate(90px,258px)}
+    24.52% {opacity:1;transform:translate(90px,258px)}
+    25.98% {opacity:1;transform:translate(90px,258px)}
     26% {opacity:0;transform:translate(90px,258px)}
-    100% {opacity:0;transform:translate(90px,258px)}
-  }
-  @keyframes attract-0 {
-    0% {opacity:0;transform:translate(50px,287px)}
-    17% {opacity:0;transform:translate(50px,287px)}
-    19% {opacity:1;transform:translate(63.333px,277.333px)}
-    22% {opacity:1;transform:translate(83.333px,262.833px)}
-    23% {opacity:0;transform:translate(90px,258px)}
-    100% {opacity:0;transform:translate(90px,258px)}
-  }
-  @keyframes attract-1 {
-    0% {opacity:0;transform:translate(126px,272px)}
-    17.54% {opacity:0;transform:translate(126px,272px)}
-    19.54% {opacity:1;transform:translate(114px,267.333px)}
-    22.54% {opacity:1;transform:translate(96px,260.333px)}
-    23.54% {opacity:0;transform:translate(90px,258px)}
-    100% {opacity:0;transform:translate(90px,258px)}
-  }
-  @keyframes attract-2 {
-    0% {opacity:0;transform:translate(63px,241px)}
-    18.08% {opacity:0;transform:translate(63px,241px)}
-    20.08% {opacity:1;transform:translate(72px,246.667px)}
-    23.08% {opacity:1;transform:translate(85.5px,255.167px)}
-    24.08% {opacity:0;transform:translate(90px,258px)}
-    100% {opacity:0;transform:translate(90px,258px)}
-  }
-  @keyframes attract-3 {
-    0% {opacity:0;transform:translate(129px,243px)}
-    18.62% {opacity:0;transform:translate(129px,243px)}
-    20.62% {opacity:1;transform:translate(116px,248px)}
-    23.62% {opacity:1;transform:translate(96.5px,255.5px)}
-    24.62% {opacity:0;transform:translate(90px,258px)}
-    100% {opacity:0;transform:translate(90px,258px)}
-  }
-  @keyframes attract-4 {
-    0% {opacity:0;transform:translate(57px,264px)}
-    19.16% {opacity:0;transform:translate(57px,264px)}
-    21.16% {opacity:1;transform:translate(68px,262px)}
-    24.16% {opacity:1;transform:translate(84.5px,259px)}
-    25.16% {opacity:0;transform:translate(90px,258px)}
     100% {opacity:0;transform:translate(90px,258px)}
   }
   @keyframes trail-7 {
@@ -360,7 +209,7 @@
     42.36% {opacity:0;transform:translate(272px,507px)}
     100% {opacity:0;transform:translate(272px,507px)}
   }
-  @keyframes orb-blue {
+  @keyframes pixel-blue {
     0% {opacity:0;transform:translate(69px,239px)}
     25.94% {opacity:0;transform:translate(69px,239px)}
     26% {opacity:1;transform:translate(69px,239px)}
@@ -375,7 +224,7 @@
     42% {opacity:0;transform:translate(272px,504px)}
     100% {opacity:0;transform:translate(272px,504px)}
   }
-  @keyframes orb-gold {
+  @keyframes pixel-gold {
     0% {opacity:0;transform:translate(69px,239px)}
     26% {opacity:0;transform:translate(69px,239px)}
     27% {opacity:0;transform:translate(89px,236px)}
@@ -648,21 +497,20 @@
     100% {opacity:0}
   }
   @media (prefers-reduced-motion:no-preference) {
-    #pulse-5 {animation:pulse-5 12s linear infinite}
-    #pulse-4 {animation:pulse-4 12s linear infinite}
-    #pulse-3 {animation:pulse-3 12s linear infinite}
-    #pulse-2 {animation:pulse-2 12s linear infinite}
-    #pulse-1 {animation:pulse-1 12s linear infinite}
-    #pulse-0 {animation:pulse-0 12s linear infinite}
-    #pulse-ring {animation:pulse-ring 12s linear infinite}
-    #charge-3 {animation:charge-3 12s linear infinite}
-    #charge-2 {animation:charge-2 12s linear infinite}
-    #charge-1 {animation:charge-1 12s linear infinite}
-    #attract-0 {animation:attract-0 12s linear infinite}
-    #attract-1 {animation:attract-1 12s linear infinite}
-    #attract-2 {animation:attract-2 12s linear infinite}
-    #attract-3 {animation:attract-3 12s linear infinite}
-    #attract-4 {animation:attract-4 12s linear infinite}
+    .quill-paint stop {stop-color:var(--base);animation:quill-light 12s linear var(--when) infinite backwards}
+    #Feather-silhouette-69 {fill:url(#paint-69)}
+    #Feather-light-70 {fill:url(#paint-70)}
+    #Vane-tips-71 {fill:url(#paint-71)}
+    #Feather-midtone-72 {fill:url(#paint-72)}
+    #Spine-73 {fill:url(#paint-73)}
+    #Pen-shaft-74 {fill:url(#paint-74)}
+    #Walnut-75 {fill:url(#paint-75)}
+    #Ferrule-76 {fill:url(#paint-76)}
+    #Brass-77 {fill:url(#paint-77)}
+    #Glint-78 {fill:url(#paint-78)}
+    #tip-seed {animation:tip-seed 12s linear infinite}
+    #tip-pixel {animation:tip-pixel 12s linear infinite}
+    #tip-full {animation:tip-full 12s linear infinite}
     #trail-7 {animation:trail-7 12s linear infinite}
     #trail-6 {animation:trail-6 12s linear infinite}
     #trail-5 {animation:trail-5 12s linear infinite}
@@ -670,8 +518,8 @@
     #trail-3 {animation:trail-3 12s linear infinite}
     #trail-2 {animation:trail-2 12s linear infinite}
     #trail-1 {animation:trail-1 12s linear infinite}
-    #orb-blue {animation:orb-blue 12s linear infinite}
-    #orb-gold {animation:orb-gold 12s linear infinite}
+    #pixel-blue {animation:pixel-blue 12s linear infinite}
+    #pixel-gold {animation:pixel-gold 12s linear infinite}
     #light-slate {animation:light-slate 12s linear infinite}
     #script-0 {animation:script-0 12s linear infinite}
     #script-1 {animation:script-1 12s linear infinite}
@@ -811,6 +659,101 @@
   }
 </style>
 <defs>
+  <linearGradient id="paint-69" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="0" y2="358" stop-color="#6F6B64" style="--base:#6F6B64;--lit:#239ecb;--hot:#7bebff">
+    <stop offset="0.000000" style="--when:2.629s"/><stop offset="0.044693" style="--when:2.629s"/>
+    <stop offset="0.044693" style="--when:2.519s"/><stop offset="0.092179" style="--when:2.519s"/>
+    <stop offset="0.092179" style="--when:2.416s"/><stop offset="0.136872" style="--when:2.416s"/>
+    <stop offset="0.136872" style="--when:2.312s"/><stop offset="0.181564" style="--when:2.312s"/>
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+    <stop offset="0.374302" style="--when:1.761s"/><stop offset="0.418994" style="--when:1.761s"/>
+    <stop offset="0.418994" style="--when:1.651s"/><stop offset="0.466480" style="--when:1.651s"/>
+    <stop offset="0.466480" style="--when:1.599s"/><stop offset="0.488827" style="--when:1.599s"/>
+  </linearGradient>
+  <linearGradient id="paint-70" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-8" y2="350" stop-color="#F7F3E6" style="--base:#F7F3E6;--lit:#c0f6ff;--hot:#ffffff">
+    <stop offset="0.000000" style="--when:2.629s"/><stop offset="0.044693" style="--when:2.629s"/>
+    <stop offset="0.044693" style="--when:2.519s"/><stop offset="0.092179" style="--when:2.519s"/>
+    <stop offset="0.092179" style="--when:2.416s"/><stop offset="0.136872" style="--when:2.416s"/>
+    <stop offset="0.136872" style="--when:2.312s"/><stop offset="0.181564" style="--when:2.312s"/>
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+    <stop offset="0.374302" style="--when:1.761s"/><stop offset="0.418994" style="--when:1.761s"/>
+    <stop offset="0.418994" style="--when:1.651s"/><stop offset="0.466480" style="--when:1.651s"/>
+  </linearGradient>
+  <linearGradient id="paint-71" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-74" y2="284" stop-color="#716D67" style="--base:#716D67;--lit:#1494bd;--hot:#6ce7ff">
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+  </linearGradient>
+  <linearGradient id="paint-72" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-33" y2="325" stop-color="#DDD5C6" style="--base:#DDD5C6;--lit:#5bdcff;--hot:#daffff">
+    <stop offset="0.092179" style="--when:2.416s"/><stop offset="0.136872" style="--when:2.416s"/>
+    <stop offset="0.136872" style="--when:2.312s"/><stop offset="0.181564" style="--when:2.312s"/>
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+    <stop offset="0.374302" style="--when:1.761s"/><stop offset="0.418994" style="--when:1.761s"/>
+    <stop offset="0.418994" style="--when:1.651s"/><stop offset="0.466480" style="--when:1.651s"/>
+    <stop offset="0.466480" style="--when:1.599s"/><stop offset="0.488827" style="--when:1.599s"/>
+  </linearGradient>
+  <linearGradient id="paint-73" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-41" y2="317" stop-color="#B8A58F" style="--base:#B8A58F;--lit:#13bde1;--hot:#ffffff">
+    <stop offset="0.092179" style="--when:2.416s"/><stop offset="0.136872" style="--when:2.416s"/>
+    <stop offset="0.136872" style="--when:2.312s"/><stop offset="0.181564" style="--when:2.312s"/>
+    <stop offset="0.181564" style="--when:2.195s"/><stop offset="0.231844" style="--when:2.195s"/>
+    <stop offset="0.231844" style="--when:2.085s"/><stop offset="0.279330" style="--when:2.085s"/>
+    <stop offset="0.279330" style="--when:1.968s"/><stop offset="0.329609" style="--when:1.968s"/>
+    <stop offset="0.329609" style="--when:1.865s"/><stop offset="0.374302" style="--when:1.865s"/>
+    <stop offset="0.374302" style="--when:1.761s"/><stop offset="0.418994" style="--when:1.761s"/>
+    <stop offset="0.418994" style="--when:1.651s"/><stop offset="0.466480" style="--when:1.651s"/>
+    <stop offset="0.466480" style="--when:1.599s"/><stop offset="0.488827" style="--when:1.599s"/>
+  </linearGradient>
+  <linearGradient id="paint-74" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-167" y2="191" stop-color="#4F2E1B" style="--base:#4F2E1B;--lit:#148cbe;--hot:#5bdcfc">
+    <stop offset="0.466480" style="--when:1.599s"/><stop offset="0.488827" style="--when:1.599s"/>
+    <stop offset="0.488827" style="--when:1.541s"/><stop offset="0.513966" style="--when:1.541s"/>
+    <stop offset="0.513966" style="--when:1.489s"/><stop offset="0.536313" style="--when:1.489s"/>
+    <stop offset="0.536313" style="--when:1.431s"/><stop offset="0.561453" style="--when:1.431s"/>
+    <stop offset="0.561453" style="--when:1.327s"/><stop offset="0.606145" style="--when:1.327s"/>
+    <stop offset="0.606145" style="--when:1.254s"/><stop offset="0.650838" style="--when:1.254s"/>
+    <stop offset="0.650838" style="--when:1.14s"/><stop offset="0.720670" style="--when:1.14s"/>
+    <stop offset="0.720670" style="--when:1.021s"/><stop offset="0.770950" style="--when:1.021s"/>
+    <stop offset="0.770950" style="--when:0.909s"/><stop offset="0.818436" style="--when:0.909s"/>
+    <stop offset="0.818436" style="--when:0.797s"/><stop offset="0.865922" style="--when:0.797s"/>
+    <stop offset="0.865922" style="--when:0.691s"/><stop offset="0.910615" style="--when:0.691s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+    <stop offset="0.955307" style="--when:0.48s"/><stop offset="1.000000" style="--when:0.48s"/>
+  </linearGradient>
+  <linearGradient id="paint-75" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-192" y2="166" stop-color="#89603C" style="--base:#89603C;--lit:#2bdafa;--hot:#f8ffff">
+    <stop offset="0.536313" style="--when:1.431s"/><stop offset="0.561453" style="--when:1.431s"/>
+    <stop offset="0.561453" style="--when:1.327s"/><stop offset="0.606145" style="--when:1.327s"/>
+    <stop offset="0.650838" style="--when:1.14s"/><stop offset="0.720670" style="--when:1.14s"/>
+    <stop offset="0.720670" style="--when:1.021s"/><stop offset="0.770950" style="--when:1.021s"/>
+    <stop offset="0.770950" style="--when:0.909s"/><stop offset="0.818436" style="--when:0.909s"/>
+    <stop offset="0.818436" style="--when:0.797s"/><stop offset="0.865922" style="--when:0.797s"/>
+    <stop offset="0.865922" style="--when:0.691s"/><stop offset="0.910615" style="--when:0.691s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+  </linearGradient>
+  <linearGradient id="paint-76" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-175" y2="183" stop-color="#B67534" style="--base:#B67534;--lit:#149ec5;--hot:#78edff">
+    <stop offset="0.488827" style="--when:1.541s"/><stop offset="0.513966" style="--when:1.541s"/>
+    <stop offset="0.513966" style="--when:1.489s"/><stop offset="0.536313" style="--when:1.489s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+    <stop offset="0.955307" style="--when:0.48s"/><stop offset="1.000000" style="--when:0.48s"/>
+  </linearGradient>
+  <linearGradient id="paint-77" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-176" y2="182" stop-color="#F3BB62" style="--base:#F3BB62;--lit:#67eaff;--hot:#ffffff">
+    <stop offset="0.488827" style="--when:1.541s"/><stop offset="0.513966" style="--when:1.541s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+    <stop offset="0.955307" style="--when:0.48s"/><stop offset="1.000000" style="--when:0.48s"/>
+  </linearGradient>
+  <linearGradient id="paint-78" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-176" y2="182" stop-color="#FFE39A" style="--base:#FFE39A;--lit:#d5fcff;--hot:#ffffff">
+    <stop offset="0.488827" style="--when:1.541s"/><stop offset="0.513966" style="--when:1.541s"/>
+    <stop offset="0.910615" style="--when:0.586s"/><stop offset="0.955307" style="--when:0.586s"/>
+    <stop offset="0.955307" style="--when:0.48s"/><stop offset="1.000000" style="--when:0.48s"/>
+  </linearGradient>
+
   <radialGradient id="ink-halo">
     <stop stop-color="#ffb22c" stop-opacity=".94"/>
     <stop offset=".58" stop-color="#ffc339" stop-opacity=".64"/>
@@ -1200,21 +1143,9 @@
 <path id="Hand-shadow-82" transform="translate(118 474)" d="M0 0h23v33h-23ZM23 1h7v17h-7Z" fill="#DD9164"/>
 <path id="Hand-83" transform="translate(119 474)" d="M0 0h14v25h-14ZM7 17h15v15h-15ZM22 0h7v16h-7Z" fill="#F7CB9D"/>
 <path id="Thumb-crease-84" transform="translate(133 474)" d="M0 0h8v17h-8ZM9 16h5v17h-5Z" fill="#A75538"/>
-<g id="staff-pulse"><g id="pulse-5"  opacity="0" transform="translate(139 600)"><path fill="#7bcde9" d="M-2 -2h4v4h-4Z"/></g>
-<g id="pulse-4"  opacity="0" transform="translate(153 600)"><path fill="#2387bc" d="M-2.5 -2.5h5v5h-5Z"/></g>
-<g id="pulse-3"  opacity="0" transform="translate(143 600)"><path fill="#61eaff" d="M-3 -3h6v6h-6Z"/></g>
-<g id="pulse-2"  opacity="0" transform="translate(150 600)"><path fill="#239fdf" d="M-3 -3h6v6h-6Z"/></g>
-<g id="pulse-1"  opacity="0" transform="translate(138 600)"><path fill="#87fbff" d="M-3.5 -3.5h7v7h-7Z"/></g>
-<g id="pulse-0"  opacity="0" transform="translate(145 600)"><circle r="22" fill="url(#blue-halo)"/><path fill="#1c9fd1" d="M-5 -5h10v10h-10Z"/><path fill="white" d="M-3 -3h6v6h-6Z"/></g>
-<g id="pulse-ring"  opacity="0" transform="translate(145 600)"><path fill="#2286bd" d="M-23-4h10v4h-10ZM13-4h10v4H13ZM-27 0h5v5h-5ZM22 0h5v5h-5Z"/><path fill="#8bfbff" d="M-23 4h10v4h-10ZM13 4h10v4H13Z"/><path fill="#fff" d="M-14 7h28v4h-28Z"/></g>
-<g id="charge-3"  opacity="0" transform="translate(90 258)"><circle r="15" fill="url(#blue-halo)"/><path fill="#178ec8" d="M-6-2H-4V-4H-2V-6H2V-4H4V-2H6V2H4V4H2V6H-2V4H-4V2H-6Z"/><path fill="#69edff" d="M-4.44-1.48H-2.96V-2.96H-1.48V-4.44H1.48V-2.96H2.96V-1.48H4.44V1.48H2.96V2.96H1.48V4.44H-1.48V2.96H-2.96V1.48H-4.44Z"/><path fill="#ffffef" d="M-2.7 -2.7h5.4v5.4h-5.4Z"/><path fill="#fff" d="M-3.8 -3.8h2v2h-2Z"/></g>
-<g id="charge-2"  opacity="0" transform="translate(90 258)"><circle r="26.25" fill="url(#blue-halo)"/><path fill="#178ec8" d="M-10.5-3.5H-7V-7H-3.5V-10.5H3.5V-7H7V-3.5H10.5V3.5H7V7H3.5V10.5H-3.5V7H-7V3.5H-10.5Z"/><path fill="#69edff" d="M-7.77-2.59H-5.18V-5.18H-2.59V-7.77H2.59V-5.18H5.18V-2.59H7.77V2.59H5.18V5.18H2.59V7.77H-2.59V5.18H-5.18V2.59H-7.77Z"/><path fill="#ffffef" d="M-4.7250000000000005 -4.7250000000000005h9.450000000000001v9.450000000000001h-9.450000000000001Z"/><path fill="#fff" d="M-6.6499999999999995 -6.6499999999999995h3.5v3.5h-3.5Z"/></g>
-<g id="charge-1"  opacity="0" transform="translate(90 258)"><circle r="37.5" fill="url(#blue-halo)"/><path fill="#178ec8" d="M-15-5H-10V-10H-5V-15H5V-10H10V-5H15V5H10V10H5V15H-5V10H-10V5H-15Z"/><path fill="#69edff" d="M-11.1-3.7H-7.4V-7.4H-3.7V-11.1H3.7V-7.4H7.4V-3.7H11.1V3.7H7.4V7.4H3.7V11.1H-3.7V7.4H-7.4V3.7H-11.1Z"/><path fill="#ffffef" d="M-6.75 -6.75h13.5v13.5h-13.5Z"/><path fill="#fff" d="M-9.5 -9.5h5v5h-5Z"/></g>
-<g id="attract-0"  opacity="0" transform="translate(50 287)"><path fill="#338bbe" d="M-3 -3h6v6h-6Z"/></g>
-<g id="attract-1"  opacity="0" transform="translate(126 272)"><path fill="#54e9ff" d="M-2.5 -2.5h5v5h-5Z"/></g>
-<g id="attract-2"  opacity="0" transform="translate(63 241)"><path fill="#338bbe" d="M-3 -3h6v6h-6Z"/></g>
-<g id="attract-3"  opacity="0" transform="translate(129 243)"><path fill="#54e9ff" d="M-2.5 -2.5h5v5h-5Z"/></g>
-<g id="attract-4"  opacity="0" transform="translate(57 264)"><path fill="#338bbe" d="M-3 -3h6v6h-6Z"/></g>
+<g id="staff-pulse"><g id="tip-seed"  opacity="0" transform="translate(90 260)"><path fill="#f7ffff" d="M-4 -4h8v8h-8Z"/></g>
+<g id="tip-pixel"  opacity="0" transform="translate(90 258)"><g class="square-pixel" shape-rendering="crispEdges"><g class="pixel-edge" opacity=".12"><path fill="#63eaff" d="M-12.25 -12.25h24.5v24.5h-24.5Z"/></g><g class="pixel-edge" opacity=".24"><path fill="#63eaff" d="M-9.24 -9.24h18.48v18.48h-18.48Z"/></g><path fill="#117fa9" d="M-7 -7h14v14h-14Z"/><path fill="#63eaff" d="M-5.04 -5.04h10.08v10.08h-10.08Z"/><path fill="#fffff2" d="M-2.94 -2.94h5.88v5.88h-5.88Z"/></g></g>
+<g id="tip-full"  opacity="0" transform="translate(90 258)"><g class="square-pixel" shape-rendering="crispEdges"><g class="pixel-edge" opacity=".12"><path fill="#63eaff" d="M-19.25 -19.25h38.5v38.5h-38.5Z"/></g><g class="pixel-edge" opacity=".24"><path fill="#63eaff" d="M-14.520000000000001 -14.520000000000001h29.040000000000003v29.040000000000003h-29.040000000000003Z"/></g><path fill="#117fa9" d="M-11 -11h22v22h-22Z"/><path fill="#63eaff" d="M-7.92 -7.92h15.84v15.84h-15.84Z"/><path fill="#fffff2" d="M-4.62 -4.62h9.24v9.24h-9.24Z"/></g></g>
 </g>
 </g>
 <g id="light-transfer"><g id="trail-7"  opacity="0" transform="translate(69 242)"><path fill="#55c9df" d="M-2.5 -2.5h5v5h-5Z"/></g>
@@ -1224,8 +1155,8 @@
 <g id="trail-3"  opacity="0" transform="translate(69 239)"><path fill="#32c9fe" d="M-3.5 -3.5h7v7h-7Z"/></g>
 <g id="trail-2"  opacity="0" transform="translate(69 233)"><path fill="#65efff" d="M-4 -4h8v8h-8Z"/></g>
 <g id="trail-1"  opacity="0" transform="translate(69 242)"><path fill="#e6ffff" d="M-4.5 -4.5h9v9h-9Z"/></g>
-<g id="orb-blue"  opacity="0" transform="translate(69 239)"><circle r="37.5" fill="url(#blue-halo)"/><path fill="#178ec8" d="M-15-5H-10V-10H-5V-15H5V-10H10V-5H15V5H10V10H5V15H-5V10H-10V5H-15Z"/><path fill="#69edff" d="M-11.1-3.7H-7.4V-7.4H-3.7V-11.1H3.7V-7.4H7.4V-3.7H11.1V3.7H7.4V7.4H3.7V11.1H-3.7V7.4H-7.4V3.7H-11.1Z"/><path fill="#ffffef" d="M-6.75 -6.75h13.5v13.5h-13.5Z"/><path fill="#fff" d="M-9.5 -9.5h5v5h-5Z"/></g>
-<g id="orb-gold"  opacity="0" transform="translate(69 239)"><circle r="33.75" fill="url(#amber-halo)"/><path fill="#b4671e" d="M-13.5-4.5H-9V-9H-4.5V-13.5H4.5V-9H9V-4.5H13.5V4.5H9V9H4.5V13.5H-4.5V9H-9V4.5H-13.5Z"/><path fill="#ffdb55" d="M-9.99-3.33H-6.66V-6.66H-3.33V-9.99H3.33V-6.66H6.66V-3.33H9.99V3.33H6.66V6.66H3.33V9.99H-3.33V6.66H-6.66V3.33H-9.99Z"/><path fill="#ffffef" d="M-6.075 -6.075h12.15v12.15h-12.15Z"/><path fill="#fff" d="M-8.55 -8.55h4.5v4.5h-4.5Z"/></g>
+<g id="pixel-blue"  opacity="0" transform="translate(69 239)"><g class="square-pixel" shape-rendering="crispEdges"><g class="pixel-edge" opacity=".12"><path fill="#63eaff" d="M-19.25 -19.25h38.5v38.5h-38.5Z"/></g><g class="pixel-edge" opacity=".24"><path fill="#63eaff" d="M-14.520000000000001 -14.520000000000001h29.040000000000003v29.040000000000003h-29.040000000000003Z"/></g><path fill="#117fa9" d="M-11 -11h22v22h-22Z"/><path fill="#63eaff" d="M-7.92 -7.92h15.84v15.84h-15.84Z"/><path fill="#fffff2" d="M-4.62 -4.62h9.24v9.24h-9.24Z"/></g></g>
+<g id="pixel-gold"  opacity="0" transform="translate(69 239)"><g class="square-pixel" shape-rendering="crispEdges"><g class="pixel-edge" opacity=".12"><path fill="#ffce51" d="M-19.25 -19.25h38.5v38.5h-38.5Z"/></g><g class="pixel-edge" opacity=".24"><path fill="#ffce51" d="M-14.520000000000001 -14.520000000000001h29.040000000000003v29.040000000000003h-29.040000000000003Z"/></g><path fill="#a75c17" d="M-11 -11h22v22h-22Z"/><path fill="#ffce51" d="M-7.92 -7.92h15.84v15.84h-15.84Z"/><path fill="#fffff2" d="M-4.62 -4.62h9.24v9.24h-9.24Z"/></g></g>
 </g>
 </g>
 </g>
