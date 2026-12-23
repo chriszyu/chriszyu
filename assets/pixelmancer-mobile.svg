@@ -23,11 +23,88 @@
     #Cast-shadow-12 { fill:#343e4b }
   }
   @keyframes idle { 0%,100% {transform:translateY(0)} 45%,55% {transform:translateY(-5px)} }
-  @keyframes read { 0%,40%,100% {transform:translate(0,0)} 49%,66% {transform:translate(4px,2px)} 77%,86% {transform:translate(-3px,0)} }
   @keyframes blink { 0%,25%,27%,76%,78%,100% {opacity:1} 26%,77% {opacity:0} }
   @keyframes lids { 0%,25%,27%,76%,78%,100% {opacity:0} 26%,77% {opacity:1} }
-  @keyframes quill { 0%,50%,100% {transform:rotate(0)} 12%,21% {transform:rotate(3deg)} 28% {transform:rotate(1deg)} 34% {transform:rotate(2deg)} }
-  @keyframes parchment { 0%,40%,100% {transform:translateY(0)} 49%,64% {transform:translateY(-6px)} }
+  /* One 12s cast. The hand, cuff and staff move together around the grip. */
+  @keyframes quill {
+    0%,8%,44%,52%,100% {transform:translate(0,0) rotate(0deg)}
+    10% {transform:translate(0,3px) rotate(1deg)}
+    15%,21% {transform:translate(-5px,-22px) rotate(-4deg)}
+    25%,34% {transform:translate(-3px,-20px) rotate(0deg)}
+    38% {transform:translate(-2px,-13px) rotate(1deg)}
+    62%,68% {transform:translate(0,0) rotate(3deg)}
+    76% {transform:translate(0,0) rotate(1deg)}
+    81% {transform:translate(0,0) rotate(2deg)}
+    89% {transform:translate(0,0) rotate(0deg)}
+  }
+  @keyframes read {
+    0%,8%,46%,63%,100% {transform:translate(0,0)}
+    13%,21% {transform:translate(-3px,-2px)}
+    27% {transform:translate(4px,-2px)}
+    31%,40%,72%,83% {transform:translate(4px,2px)}
+  }
+  @keyframes parchment {
+    0%,25%,44%,63%,100% {transform:translateY(0)}
+    30%,39%,72%,83% {transform:translateY(-6px)}
+  }
+  @keyframes gather {
+    0%,12%,22%,100% {opacity:0}
+    15%,19% {opacity:1}
+  }
+  @keyframes draw-in {
+    0%,12% {transform:translate(var(--dx),var(--dy))}
+    20%,100% {transform:translate(0,0)}
+  }
+  @keyframes charge {
+    0%,15%,24%,100% {opacity:0}
+    18%,21% {opacity:1}
+  }
+  /* The quill tip is near (69,239). The lifted scroll starts at (263,492). */
+  @keyframes weave {
+    0%,17% {transform:translate(69px,240px);opacity:0;fill:#28b4dd}
+    19% {transform:translate(73px,240px);opacity:1}
+    21% {transform:translate(113px,249px)}
+    22.5% {transform:translate(177px,242px);fill:#28b4dd}
+    24% {transform:translate(250px,250px)}
+    25.5% {transform:translate(310px,282px);fill:#9482ed}
+    27% {transform:translate(350px,342px)}
+    28.5% {transform:translate(353px,411px);fill:#ed9b26}
+    30% {transform:translate(319px,461px)}
+    31.5% {transform:translate(272px,496px);opacity:1;fill:#ffca52}
+    32.5%,100% {transform:translate(268px,500px);opacity:0}
+  }
+  @keyframes illuminate {
+    0%,30%,42%,100% {opacity:0}
+    33%,36% {opacity:1}
+  }
+  @keyframes write {
+    0%,31%,41%,100% {fill:#ab906a}
+    31.5% {fill:#bf641b}
+    32.5%,34% {fill:#fffef2}
+    36% {fill:#e38916}
+  }
+  @keyframes follow-quill {
+    0%,9%,33%,100% {transform:translate(0,0)}
+    18%,22% {transform:translate(0,-28px)}
+  }
+  @keyframes follow-scroll {
+    0%,21%,46%,100% {transform:translate(0,0)}
+    31%,35% {transform:translate(-4px,30px)}
+  }
+  .spell-light, .spark {opacity:0}
+  @media (prefers-reduced-motion:no-preference) {
+    #Quill-68 {transform-origin:132px 493px; animation:quill 12s steps(5) infinite}
+    #Scroll-55 {animation:parchment 12s steps(4) infinite}
+    #gaze {animation:read 12s steps(3) infinite}
+    #tip-sparks {animation:gather 12s ease-in-out infinite}
+    #tip-sparks path {animation:draw-in 12s steps(6) infinite}
+    #tip-flash {animation:charge 12s ease-in-out infinite}
+    .spark {animation:weave 12s steps(7) infinite}
+    #paper-light {animation:illuminate 12s ease-in-out infinite}
+    #Map-ink-62 path {animation:write 12s linear infinite}
+    .watch-tip {animation:follow-quill 12s steps(7) infinite}
+    .watch-ink {animation:follow-scroll 12s steps(8) infinite}
+  }
   @keyframes mote {
     0%,82%,100% {opacity:0; transform:translate(0,10px) scale(.4)}
     18% {opacity:.85; transform:translate(0,0) scale(1)}
@@ -38,9 +115,6 @@
     #Portrait-35 {animation:idle 3.6s steps(5) infinite}
     #eyes-open {animation:blink 7.2s steps(1,end) infinite}
     #sleep {animation:lids 7.2s steps(1,end) infinite}
-    #gaze {animation:read 7.2s steps(3) infinite}
-    #Quill-68 {transform-origin:132px 493px; animation:quill 7.2s steps(5) infinite}
-    #Scroll-55 {animation:parchment 7.2s steps(4) infinite}
     #magic path {transform-box:fill-box;transform-origin:center;animation:mote 3.6s steps(6) infinite}
     #magic .two {animation-delay:-1.2s}
     #magic .three {animation-delay:-2.4s}
@@ -134,6 +208,11 @@
   }
 </style>
 <defs>
+  <radialGradient id="ink-halo">
+    <stop stop-color="#ffb22c" stop-opacity=".94"/>
+    <stop offset=".58" stop-color="#ffc339" stop-opacity=".64"/>
+    <stop offset="1" stop-color="#ffe397" stop-opacity="0"/>
+  </radialGradient>
   <linearGradient id="ssr-foil" x1="0" y1="1" x2="1" y2="0">
     <stop offset="0" class="ssr-gold"/>
     <stop offset=".28" class="ssr-pink"/>
@@ -329,6 +408,7 @@
 <path class="ink" d="M11.5 76.5h7v7h-7ZM341.5 76.5h7v7h-7ZM11.5 414.5h7v7h-7ZM341.5 414.5h7v7h-7Z"/>
 <!-- Both faeries use the portrait scale and its approximate 7.5-unit pixel grid. -->
 <g id="blue-agent" transform="translate(55 210) scale(0.62)">
+  <g class="watch-tip">
   <g class="blue-familiar">
     <circle class="aura" fill="url(#blue-halo)" r="48"/>
     <g shape-rendering="crispEdges" fill="#294669" transform="scale(7.5) translate(-.5 -.5)">
@@ -350,7 +430,9 @@
     </g>
   </g>
 </g>
+</g>
 <g id="amber-agent" transform="translate(303 149) scale(0.62)">
+  <g class="watch-ink">
   <g class="amber-familiar">
     <circle class="aura" fill="url(#amber-halo)" r="48"/>
     <g shape-rendering="crispEdges" fill="#75402a" transform="scale(7.5) translate(-.5 -.5)">
@@ -371,6 +453,7 @@
       <path fill="white" d="M0-1h1v2H0ZM-1 0h3v1h-3Z"/>
     </g>
   </g>
+</g>
 </g>
 <g transform="translate(180 219) scale(0.62) translate(-213.5 -444)">
 <g id="magic" transform="translate(0 32)" shape-rendering="crispEdges">
@@ -409,17 +492,17 @@
 <path id="Buckle-34" transform="translate(209 508)" d="M0 0h14v9h-14Z" fill="#A88E73" />
 </g>
 <g id="Portrait-35">
-<path id="Head-outline-36" transform="translate(149 281)" d="M0 50H7V42H15V16H37V8H59V0H107V8H121V16H135V24H143V33H150V41H158V84H150V92H158V117H150V126H142V133H128V142H113V151H98V160H86V168H59V160H44V152H37V143H30V118H22V84H15V58H0V50Z" fill="#261F1B" />
+<path id="Head-outline-36" transform="translate(149 281)" d="M0 50H7V42H15V16H37V8H59V0H107V8H121V16H135V24H143V33H150V41H158V84H150V92H158V117H150V126H142V133H128V142H113V151H98V160H44V152H37V143H30V118H22V84H15V58H0V50Z" fill="#261F1B" />
 <path id="Hair-37" transform="translate(158 288)" d="M0 43H13V16H28V9H51V0H97V8H110V17H126V26H134V34H142V69H132V78H115V93H102V66H52V50H27V65H13V51H0V43Z" fill="#342920" />
 <path id="Hair-midtones-38" transform="translate(171 289)" d="M0 18h16v8h-16ZM8 24h29v18h-29ZM16 8h30v18h-30ZM38 0h47v16h-47ZM46 16h32v9h-32ZM77 9h15v16h-15ZM92 33h22v9h-22ZM106 26h14v8h-14ZM113 41h8v10h-8ZM99 43h7v14h-7ZM25 34h14v8h-14Z" fill="#4E3C2F" />
 <path id="Reflected-light-39" transform="translate(171 297)" d="M15 0h16v10h-16ZM15 17h24v8h-24ZM39 9h7v8h-7ZM53 9h8v8h-8ZM107 25h7v9h-7ZM0 16h8v9h-8Z" fill="#705847" />
 <path id="Fringe-40" transform="translate(171 322)" d="M15 1h17v9h-17ZM31 0h16v19h-16ZM48 1h37v9h-37ZM85 8h7v9h-7ZM92 16h7v9h-7ZM99 25h7v19h-7ZM113 36h16v8h-16ZM0 17h9v18h-9Z" fill="#261F1B" />
-<path id="Face-outline-41" transform="translate(179 330)" d="M0 18H7V9H16V0H24V19H38V10H46V0H76V9H84V19H91V35H98V52H105V44H121V51H127V67H119V76H104V79H92V85H81V94H68V102H62V111H22V103H14V95H7V85H0V18Z" fill="#933F2B" />
-<path id="Shadow-42" transform="translate(179 331)" d="M0 19H8V9H15V0H23V17H31V9H46V0H77V8H84V15H90V34H97V52H105V44H120V67H113V75H91V83H83V93H68V102H14V92H7V84H0V19Z" fill="#DD9164" />
-<path id="Face-43" transform="translate(182 331)" d="M4 17H12V8H20V17H27V9H42V0H73V9H80V17H86V34H80V67H88V84H73V94H65V101H12V92H4V84H0V42H4V17Z" fill="#F7CB9D" />
+<path id="Face-outline-41" transform="translate(179 330)" d="M0 18H7V9H16V0H24V19H38V10H46V0H76V9H84V19H91V35H98V52H105V44H121V51H127V67H119V76H104V79H92V85H81V94H68V101H14V95H7V85H0V18Z" fill="#933F2B" />
+<path id="Shadow-42" transform="translate(179 331)" d="M0 19H8V9H15V0H23V17H31V9H46V0H77V8H84V15H90V34H97V52H105V44H120V67H113V75H91V83H83V93H68V101H62V108H22V101H14V92H7V84H0V19Z" fill="#DD9164" />
+<path id="Face-43" transform="translate(182 331)" d="M4 17H12V8H20V17H27V9H42V0H73V9H80V17H86V34H80V67H88V84H73V94H65V101H57V108H26V101H12V92H4V84H0V42H4V17Z" fill="#F7CB9D" />
 <path id="Ear-44" transform="translate(277 374)" d="M0 8h9v24h-9ZM8 0h14v8h-14ZM15 8h7v17h-7Z" fill="#F7CB9D" />
 <path id="Ear-shadow-45" transform="translate(285 382)" d="M0 0h7v16h-7Z" fill="#8E432D" />
-<path id="Jaw-shadow-46" transform="translate(179 399)" d="M0 0h7v16h-7ZM7 16h7v9h-7Z" fill="#933F2B" />
+<path id="Jaw-shadow-46" transform="translate(179 399)" d="M0 0h7v16h-7ZM7 16h7v9h-7Z" fill="#DD9164" />
 <path id="Eyebrows-47" transform="translate(186 357)" d="M0 0h16v8h-16ZM50 0h20v8h-20Z" fill="#342920" />
 <g id="eyes-open">
   <path id="Eyes-48" d="M184 381h18v18h-18ZM232 381h24v18h-24Z" fill="#FFF4DC"/>
@@ -445,7 +528,14 @@
 <path id="Rolled-edges-59" transform="translate(256 482)" d="M6 0h9v8h-9ZM15 8h9v8h-9ZM23 15h31v6h-31ZM37 8h20v7h-20ZM54 2h20v6h-20ZM1 64h39v6h-39ZM0 69h7v13h-7ZM8 77h8v8h-8ZM19 83h35v4h-35Z" fill="#876A4B" />
 <path id="Upper-roll-60" transform="translate(264 473)" d="M0 5H7V0H61V4H66V11H46V14H30V18H15V13H13V4H4V9H0V5Z" fill="#FAEDC8" />
 <path id="Lower-roll-61" transform="translate(267 552)" d="M0 0h46v8h-46ZM5 7h37v5h-37Z" fill="#EFDCB6" />
-<path id="Map-ink-62" transform="translate(258 498)" d="M5 0h9v5h-9ZM17 5h11v4h-11ZM1 10h10v4h-10ZM15 10h15v4h-15ZM4 18h9v4h-9ZM18 18h11v4h-11ZM0 26h10v4h-10ZM13 26h14v4h-14ZM1 33h20v4h-20Z" fill="#AB906A" />
+<g id="Map-ink-62" transform="translate(258 498)" fill="#AB906A">
+  <ellipse id="paper-light" class="spell-light" cx="14" cy="19" rx="34" ry="39" fill="url(#ink-halo)"/>
+  <path d="M5 0h9v5h-9ZM17 5h11v4h-11Z"/>
+  <path style="animation-delay:.15s" d="M1 10h10v4h-10ZM15 10h15v4h-15Z"/>
+  <path style="animation-delay:.30s" d="M4 18h9v4h-9ZM18 18h11v4h-11Z"/>
+  <path style="animation-delay:.45s" d="M0 26h10v4h-10ZM13 26h14v4h-14Z"/>
+  <path style="animation-delay:.60s" d="M1 33h20v4h-20Z"/>
+</g>
 <path id="Hand-outline-63" transform="translate(289 499)" d="M0 7h33v25h-33ZM5 0h27v36h-27Z" fill="#4D291E" />
 <path id="Right-hand-64" transform="translate(295 507)" d="M0 0h19v24h-19Z" fill="#C27850" />
 <path id="Fingers-65" transform="translate(296 508)" d="M0 0h12v15h-12ZM12 8h6v8h-6Z" fill="#F7CB9D" />
@@ -463,12 +553,36 @@
 <path id="Ferrule-76" transform="translate(111 432)" d="M0 0h30v8h-30ZM7 9h16v8h-16ZM29 157h11v18h-11Z" fill="#B67534" />
 <path id="Brass-77" transform="translate(118 433)" d="M0 0h16v7h-16ZM24 159h6v14h-6Z" fill="#F3BB62" />
 <path id="Glint-78" transform="translate(126 433)" d="M0 0h7v6h-7ZM15 159h3v8h-3Z" fill="#FFE39A" />
+<path id="Quill-sleeve" d="M150 474h23v27h-23Z" fill="#232C40"/>
+<path id="Sleeve-fold" d="M155 474h15v8h-15Z" fill="#526783"/>
 <path id="Cuff-79" transform="translate(147 466)" d="M0 0h9v51h-9ZM8 34h10v17h-10Z" fill="#1C1C20" />
 <path id="Arm-band-80" transform="translate(156 482)" d="M0 0h7v17h-7Z" fill="#BA8140" />
 <path id="Hand-outline-81" transform="translate(111 474)" d="M0 0h38v34h-38ZM8 33h22v9h-22Z" fill="#63301D" />
 <path id="Hand-shadow-82" transform="translate(118 474)" d="M0 0h23v33h-23ZM23 1h7v17h-7Z" fill="#DD9164" />
 <path id="Hand-83" transform="translate(119 474)" d="M0 0h14v25h-14ZM7 17h15v15h-15ZM22 0h7v16h-7Z" fill="#F7CB9D" />
 <path id="Thumb-crease-84" transform="translate(133 474)" d="M0 0h8v17h-8ZM9 16h5v17h-5Z" fill="#A75538" />
+<g id="tip-sparks" class="spell-light" shape-rendering="crispEdges" fill="#269cc5">
+  <path style="--dx:-31px;--dy:13px" d="M78 262h7v7h-7Z"/>
+  <path style="--dx:25px;--dy:-7px" d="M97 253h7v7h-7Z"/>
+  <path style="--dx:30px;--dy:22px" d="M99 261h5v5h-5Z"/>
+  <path style="--dx:-23px;--dy:-9px" fill="#51cdea" d="M80 254h6v6h-6Z"/>
+  <path style="--dx:-13px;--dy:30px" fill="#51cdea" d="M80 268h5v5h-5Z"/>
+</g>
+<g id="tip-flash" class="spell-light" shape-rendering="crispEdges">
+  <ellipse cx="90" cy="258" rx="27" ry="17" fill="url(#blue-halo)"/>
+  <path fill="#269cc5" d="M86 247h8v7h7v8h-7v7h-8v-7h-7v-8h7Z"/>
+  <path fill="#fff" d="M87 251h6v4h4v6h-4v4h-6v-4h-4v-6h4Z"/>
+  <path fill="#4acbf2" d="M101 254h8v-6h10v4h-6v6h-12Z"/>
+</g>
+</g>
+<g id="weave-pixels" shape-rendering="crispEdges">
+  <path class="spark" d="M-5-5h10v10H-5Z"/>
+  <path class="spark" style="animation-delay:.10s" d="M-3 6h7v7h-7Z"/>
+  <path class="spark" style="animation-delay:.21s" d="M-4-10h6v6h-6Z"/>
+  <path class="spark" style="animation-delay:.30s" d="M-4-2h9v9h-9Z"/>
+  <path class="spark" style="animation-delay:.41s" d="M-2-6h5v5h-5Z"/>
+  <path class="spark" style="animation-delay:.50s" d="M-4 5h7v7h-7Z"/>
+  <path class="spark" style="animation-delay:.59s" d="M-3-3h6v6h-6Z"/>
 </g>
 </g>
 </g>
