@@ -421,15 +421,20 @@
 <path id="Jaw-shadow-46" transform="translate(179 399)" d="M0 0h7v16h-7ZM7 16h7v9h-7Z" fill="#933F2B" />
 <path id="Eyebrows-47" transform="translate(186 357)" d="M0 0h16v8h-16ZM50 0h20v8h-20Z" fill="#342920" />
 <g id="eyes-open">
-<path id="Eyes-48" transform="translate(185 380)" d="M0 1h23v19h-23ZM46 0h29v21h-29Z" fill="#FFF4DC" />
-<g id="gaze"><path id="Pupils-49" transform="translate(194 381)" d="M0 0h8v18h-8ZM46 0h8v18h-8Z" fill="#261F1B" /></g>
+  <path id="Eyes-48" d="M184 381h18v18h-18ZM232 381h24v18h-24Z" fill="#FFF4DC"/>
+  <g id="gaze">
+    <path id="Pupils-49" d="M190 381h8v18h-8ZM240 381h8v18h-8Z" fill="#261F1B"/>
+  </g>
 </g>
-<path id="sleep" d="M187 391h14v3h-14ZM235 391h16v3h-16Z" fill="#362823"/>
+<path id="sleep" d="M185 391h14v3h-14ZM235 391h16v3h-16Z" fill="#362823"/>
+<g id="expression">
+  <path id="nose" d="M213 399h4v9h-9v-5h5Z" fill="#C36C49"/>
+  <path id="smile" d="M212 417h15v4h-15ZM227 413h4v4h-4Z" fill="#AC5539"/>
+</g>
 <path id="Highlights-50" transform="translate(194 331)" d="M0 0h7v8h-7ZM16 8h7v8h-7Z" fill="#99563B" />
 <g id="Glasses-51">
-<path id="Frame-52" transform="translate(171 373)" d="M0 0h38v8h-38ZM1 8h7v17h-7ZM31 8h7v18h-7ZM38 9h16v8h-16ZM54 0h38v8h-38ZM54 8h7v18h-7ZM85 8h7v18h-7ZM92 9h14v8h-14ZM105 1h9v9h-9Z" fill="#29292D" />
-<path id="Pewter-53" transform="translate(179 382)" d="M0 17h23v8h-23ZM23 8h7v9h-7ZM53 17h24v8h-24ZM46 8h7v9h-7ZM76 8h8v9h-8ZM38 0h8v8h-8Z" fill="#817972" />
-<path id="Reflections-54" transform="translate(186 382)" d="M0 0h6v16h-6ZM46 0h6v16h-6ZM63 0h6v16h-6Z" fill="#D9D4C5" />
+  <path id="Frame-52" d="M171 373h38v26h-7v-18h-23v18h-8ZM225 373h38v26h-7v-18h-24v18h-7ZM209 383h16v8h-16ZM263 383h14v7h-14ZM277 375h8v8h-8Z" fill="#262632"/>
+  <path id="Lower-rims" d="M179 399h23v8h-23ZM232 399h24v8h-24Z" fill="#302E36"/>
 </g>
 </g>
 <g id="Scroll-55">
