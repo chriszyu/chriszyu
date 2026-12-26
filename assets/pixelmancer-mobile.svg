@@ -534,13 +534,25 @@
     22.778%,27.222% {transform:translate(4px,2px)}
     30.556% {transform:translate(0px,0px)}
     35.648% {transform:translate(0px,0px)}
-    38.657%,43.981% {transform:translate(5px,-2px)}
-    48.38%,55.556% {transform:translate(4px,3px)}
+    38.657%,41.019% {transform:translate(5px,-2px)}
+    43.796%,46.019% {transform:translate(5px,1px)}
+    47.407%,50.833% {transform:translate(5px,3px)}
+    52.778%,55.556% {transform:translate(3px,3px)}
     58.333%,66.204% {transform:translate(0px,0px)}
-    69.444%,74.074% {transform:translate(-4px,0px)}
-    78.241% {transform:translate(-2px,3px)}
-    84.028%,88.889% {transform:translate(4px,3px)}
-    92.593%,100% {transform:translate(0px,0px)}
+    69.444%,72.87% {transform:translate(-4px,0px)}
+    75.926%,78.611% {transform:translate(-5px,1px)}
+    80.556%,83.472% {transform:translate(-5px,3px)}
+    84.815% {transform:translate(0px,3px)}
+    86.111%,96.944% {transform:translate(4px,3px)}
+    99.769% {transform:translate(0px,0px)}
+    100% {transform:translate(0px,0px)}
+  }
+  @keyframes review-nod {
+    0%,47.222% {transform:translate(0px,0px)}
+    48.519% {transform:translate(2px,6px)}
+    49.676%,80.556% {transform:translate(0px,0px)}
+    81.852% {transform:translate(-2px,6px)}
+    83.009%,100% {transform:translate(0px,0px)}
   }
   @keyframes parchment {
     0%,17.222% {transform:translate(0px,0px)}
@@ -563,22 +575,25 @@
     0%,27.222% {opacity:0;transform:scaleX(0);fill:#fffef4}
     27.87% {opacity:1;transform:scaleX(.35);fill:#fffef4}
     29.12% {opacity:1;transform:scaleX(1);fill:#9e4b08}
-    31.806%,95.278% {opacity:1;transform:scaleX(1);fill:#896b46}
-    98.519%,100% {opacity:0;transform:scaleX(1);fill:#896b46}
+    31.806%,100% {opacity:1;transform:scaleX(1);fill:#896b46}
   }
   @keyframes ink-amber {
     0%,52.639% {opacity:0;transform:scaleX(0);fill:#fffef4}
     53.287% {opacity:1;transform:scaleX(.35);fill:#fffef4}
     54.537% {opacity:1;transform:scaleX(1);fill:#a04702}
-    57.222%,95.278% {opacity:1;transform:scaleX(1);fill:#896b46}
-    98.519%,100% {opacity:0;transform:scaleX(1);fill:#896b46}
+    57.222%,100% {opacity:1;transform:scaleX(1);fill:#896b46}
   }
   @keyframes ink-blue {
     0%,85.972% {opacity:0;transform:scaleX(0);fill:#fffef4}
     86.62% {opacity:1;transform:scaleX(.35);fill:#fffef4}
     87.87% {opacity:1;transform:scaleX(1);fill:#086c96}
-    90.556%,95.278% {opacity:1;transform:scaleX(1);fill:#896b46}
-    98.519%,100% {opacity:0;transform:scaleX(1);fill:#896b46}
+    90.556%,100% {opacity:1;transform:scaleX(1);fill:#896b46}
+  }
+  @keyframes scroll-script {
+    0%,92.546% {transform:translate(0px,0px)}
+    93.657% {transform:translate(0px,-4px)}
+    98.102% {transform:translate(0px,-44px)}
+    99.213%,100% {transform:translate(0px,-48px)}
   }
   @keyframes azure-light {
     0%,84.491% {opacity:0}
@@ -594,35 +609,41 @@
   @keyframes amber-flight {
     0% {transform:translate(405px,307px)}
     38.426% {transform:translate(405px,307px)}
-    39.815% {transform:translate(433px,352px)}
-    41.435% {transform:translate(431px,394px)}
-    42.963% {transform:translate(415px,431px)}
-    44.398% {transform:translate(395px,445px)}
-    45.972% {transform:translate(380px,449px)}
-    47.361% {transform:translate(373px,449px)}
-    50.37% {transform:translate(373px,449px)}
-    51.528% {transform:translate(338px,476px)}
-    52.87% {transform:translate(263px,518px)}
-    100% {transform:translate(263px,518px)}
+    39.815% {transform:translate(436px,341px)}
+    41.435% {transform:translate(433px,381px)}
+    43.056% {transform:translate(413px,414px)}
+    44.074% {transform:translate(393px,427px)}
+    49.815% {transform:translate(393px,427px)}
+    50.648% {transform:translate(378px,444px)}
+    51.481% {transform:translate(339px,464px)}
+    52.222% {transform:translate(292px,485px)}
+    52.87% {transform:translate(263px,524px)}
+    100% {transform:translate(263px,524px)}
   }
   @keyframes amber-tail {
     0%,38.426% {opacity:0}
     39.167% {opacity:1}
-    44.815% {opacity:0.95}
-    46.713%,100% {opacity:0}
+    42.685% {opacity:0.95}
+    44.398%,100% {opacity:0}
   }
   @keyframes amber-bit {
     0%,38.148% {opacity:0}
-    38.796%,45.463% {opacity:1}
-    46.898%,100% {opacity:0}
+    38.796%,43.287% {opacity:1}
+    44.306%,49.491% {opacity:0}
+    50.602%,52.5% {opacity:1}
+    53.241%,100% {opacity:0}
   }
-  @keyframes amber-code {
-    0%,45.278% {opacity:0;transform:scale(.2)}
-    47.176% {opacity:1;transform:scale(1.08)}
-    48.241% {opacity:1;transform:scale(1)}
-    50.556% {opacity:1;transform:scale(1)}
-    52.778% {opacity:1;transform:scale(.26)}
-    53.519%,100% {opacity:0;transform:scale(.1)}
+  @keyframes amber-approved {
+    0%,48.194% {opacity:0}
+    48.426%,50.093% {opacity:1}
+    50.463%,100% {opacity:0}
+  }
+  @keyframes amber-review {
+    0%,43.102% {opacity:0;transform:scale(.16)}
+    43.843% {opacity:1;transform:scale(.82,.36)}
+    44.491%,49.676% {opacity:1;transform:scale(1)}
+    50.231% {opacity:1;transform:scale(.67,.28)}
+    50.694%,100% {opacity:0;transform:scale(.16)}
   }
   @keyframes blue-gather {
     0%,68.75% {opacity:0;transform:scale(1.5)}
@@ -633,40 +654,48 @@
   @keyframes blue-flight {
     0% {transform:translate(5px,393px)}
     71.759% {transform:translate(5px,393px)}
-    73.102% {transform:translate(23px,451px)}
-    74.583% {transform:translate(49px,504px)}
-    76.157% {transform:translate(90px,539px)}
-    77.778% {transform:translate(141px,550px)}
-    79.352% {transform:translate(183px,540px)}
-    80.694% {transform:translate(199px,526px)}
-    83.704% {transform:translate(199px,526px)}
-    84.861% {transform:translate(223px,521px)}
-    86.204% {transform:translate(263px,525px)}
-    100% {transform:translate(263px,525px)}
+    73.148% {transform:translate(1px,414px)}
+    74.769% {transform:translate(6px,452px)}
+    76.389% {transform:translate(21px,478px)}
+    77.407% {transform:translate(38px,487px)}
+    83.148% {transform:translate(38px,487px)}
+    83.981% {transform:translate(63px,507px)}
+    84.815% {transform:translate(124px,530px)}
+    85.556% {transform:translate(204px,534px)}
+    86.204% {transform:translate(263px,531px)}
+    100% {transform:translate(263px,531px)}
   }
   @keyframes blue-tail {
     0%,71.759% {opacity:0}
     72.5% {opacity:1}
-    78.148% {opacity:0.95}
-    80.046%,100% {opacity:0}
+    76.019% {opacity:0.95}
+    77.731%,100% {opacity:0}
   }
   @keyframes blue-bit {
     0%,71.481% {opacity:0}
-    72.13%,78.796% {opacity:1}
-    80.231%,100% {opacity:0}
+    72.13%,76.62% {opacity:1}
+    77.639%,82.824% {opacity:0}
+    83.935%,85.833% {opacity:1}
+    86.574%,100% {opacity:0}
   }
-  @keyframes blue-code {
-    0%,78.611% {opacity:0;transform:scale(.2)}
-    80.509% {opacity:1;transform:scale(1.08)}
-    81.574% {opacity:1;transform:scale(1)}
-    83.889% {opacity:1;transform:scale(1)}
-    86.111% {opacity:1;transform:scale(.26)}
-    86.852%,100% {opacity:0;transform:scale(.1)}
+  @keyframes blue-approved {
+    0%,81.528% {opacity:0}
+    81.759%,83.426% {opacity:1}
+    83.796%,100% {opacity:0}
+  }
+  @keyframes blue-review {
+    0%,76.435% {opacity:0;transform:scale(.16)}
+    77.176% {opacity:1;transform:scale(.82,.36)}
+    77.824%,83.009% {opacity:1;transform:scale(1)}
+    83.565% {opacity:1;transform:scale(.67,.28)}
+    84.028%,100% {opacity:0;transform:scale(.16)}
   }
   @media (prefers-reduced-motion:no-preference) {
+    #review-nod {animation:review-nod 21.6s steps(3) infinite}
     #ink-quill {animation:ink-quill 21.6s linear infinite}
     #ink-amber {animation:ink-amber 21.6s linear infinite}
     #ink-blue {animation:ink-blue 21.6s linear infinite}
+    #moving-ink {animation:scroll-script 21.6s linear infinite}
     #azure-light {animation:azure-light 21.6s linear infinite}
     #amber-gather {animation:amber-gather 21.6s linear infinite}
     #amber-trail-4 {animation:amber-flight 21.6s linear 0.332s infinite}
@@ -678,7 +707,8 @@
     #amber-trail-1 {animation:amber-flight 21.6s linear 0.083s infinite}
     #amber-trail-1 path {animation:amber-tail 21.6s linear 0.083s infinite}
     #amber-bit {animation:amber-bit 21.6s linear infinite}
-    #amber-code {animation:amber-code 21.6s linear infinite}
+    #amber-approved {animation:amber-approved 21.6s linear infinite}
+    #amber-review {animation:amber-review 21.6s linear infinite}
     #amber-shot {animation:amber-flight 21.6s linear infinite}
     #blue-gather {animation:blue-gather 21.6s linear infinite}
     #blue-trail-4 {animation:blue-flight 21.6s linear 0.332s infinite}
@@ -690,7 +720,8 @@
     #blue-trail-1 {animation:blue-flight 21.6s linear 0.083s infinite}
     #blue-trail-1 path {animation:blue-tail 21.6s linear 0.083s infinite}
     #blue-bit {animation:blue-bit 21.6s linear infinite}
-    #blue-code {animation:blue-code 21.6s linear infinite}
+    #blue-approved {animation:blue-approved 21.6s linear infinite}
+    #blue-review {animation:blue-review 21.6s linear infinite}
     #blue-shot {animation:blue-flight 21.6s linear infinite}
   }
   @keyframes mote {
@@ -796,6 +827,7 @@
   }
 </style>
 <defs>
+  <clipPath id="writing-area"><rect x="-1" y="0" width="31" height="39"/></clipPath>
   <linearGradient id="paint-69" class="quill-paint" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="0" y2="358" stop-color="#6F6B64" style="--base:#6F6B64;--lit:#239ecb;--hot:#7bebff">
     <stop offset="0.000000" style="--when:2.629s"/><stop offset="0.044693" style="--when:2.629s"/>
     <stop offset="0.044693" style="--when:2.519s"/><stop offset="0.092179" style="--when:2.519s"/>
@@ -1201,7 +1233,7 @@
 <path id="Leather-33" transform="translate(187 508)" d="M0 0h59v9h-59Z" fill="#594332"/>
 <path id="Buckle-34" transform="translate(209 508)" d="M0 0h14v9h-14Z" fill="#A88E73"/>
 </g>
-<g id="Portrait-35">
+<g id="review-nod"><g id="Portrait-35">
 <path id="Head-outline-36" transform="translate(149 281)" d="M0 50H7V42H15V16H37V8H59V0H107V8H121V16H135V24H143V33H150V41H158V84H150V92H158V117H150V126H142V133H128V142H113V151H98V160H44V152H37V143H30V118H22V84H15V58H0V50Z" fill="#261F1B"/>
 <path id="Hair-37" transform="translate(158 288)" d="M0 43H13V16H28V9H51V0H97V8H110V17H126V26H134V34H142V69H132V78H115V93H102V66H52V50H27V65H13V51H0V43Z" fill="#342920"/>
 <path id="Hair-midtones-38" transform="translate(171 289)" d="M0 18h16v8h-16ZM8 24h29v18h-29ZM16 8h30v18h-30ZM38 0h47v16h-47ZM46 16h32v9h-32ZM77 9h15v16h-15ZM92 33h22v9h-22ZM106 26h14v8h-14ZM113 41h8v10h-8ZM99 43h7v14h-7ZM25 34h14v8h-14Z" fill="#4E3C2F"/>
@@ -1231,6 +1263,7 @@
   <path id="Lower-rims" d="M179 399h23v8h-23ZM232 399h24v8h-24Z" fill="#302E36"/>
 </g>
 </g>
+</g>
 <g id="Scroll-55">
 <path id="Parchment-contour-56" transform="translate(242 466)" d="M0 50H7V16H14V8H21V0H88V8H96V25H72V33H56V42H57V75H72V84H79V102H71V108H14V102H7V93H0V50Z" fill="#5C422A"/>
 <path id="Parchment-shadows-57" transform="translate(248 470)" d="M0 47H7V20H14V4H24V0H81V6H84V18H65V24H45V37H46V72H65V81H68V95H15V99H2V88H0V47Z" fill="#B59E79"/>
@@ -1241,11 +1274,18 @@
 <g id="Map-ink-62" transform="translate(258 498)" fill="#AB906A">
   <ellipse id="paper-light" class="spell-light" cx="14" cy="19" rx="34" ry="39" fill="url(#ink-halo)"/>
   <ellipse id="azure-light" opacity="0" cx="10" cy="31" rx="38" ry="30" fill="url(#blue-halo)"/>
-  <path d="M5 0h9v5h-9ZM17 5h11v4h-11Z"/>
+  <g transform="translate(0 6)" clip-path="url(#writing-area)">
+    <g id="moving-ink">
+      <path d="M5 0h9v5h-9ZM17 5h11v4h-11Z"/>
   <path d="M1 10h10v4h-10ZM15 10h15v4h-15Z"/>
   <path id="ink-quill" d="M4 18h9v4h-9ZM18 18h11v4h-11Z"/>
   <path id="ink-amber" d="M0 26h10v4h-10ZM13 26h14v4h-14Z"/>
   <path id="ink-blue" d="M1 33h20v4h-20Z"/>
+      <g transform="translate(0 48)"><path d="M5 0h9v5h-9ZM17 5h11v4h-11Z"/>
+  <path d="M1 10h10v4h-10ZM15 10h15v4h-15Z"/>
+  </g>
+    </g>
+  </g>
 </g>
 <g id="slate"><g id="light-slate"  opacity="0"><path fill="#ad6a20" d="M248 488h43v5h5v44h-5v5h-43v-5h-5v-44h5Z"/><path fill="#ffdf83" d="M249 491h41v5h3v38h-3v5h-41v-5h-3v-38h3Z"/><path fill="#293c59" d="M250 496h39v38h-39Z"/></g>
 <g id="script-0"  opacity="0"><path d="M255 506h10v4h-10ZM268 506h11v4h-11Z" fill="#fff3b8"/></g>
@@ -1293,12 +1333,12 @@
 <g id="amber-trail-3"><path opacity="0" fill="#ff9b19" d="M-3.5 -3.5h7v7h-7Z"/></g>
 <g id="amber-trail-2"><path opacity="0" fill="#ffda6b" d="M-4.5 -4.5h9v9h-9Z"/></g>
 <g id="amber-trail-1"><path opacity="0" fill="#fffefa" d="M-5.5 -5.5h11v11h-11Z"/></g>
-<g id="amber-shot"><g id="amber-bit" opacity="0"><g opacity=".18"><path fill="#ffda6b" d="M-17 -17h34v34h-34Z"/></g><path fill="#a6550d" d="M-11 -11h22v22h-22Z"/><path fill="#ffda6b" d="M-8 -8h16v16h-16Z"/><path fill="#fffefa" d="M-5 -5h10v10h-10Z"/></g><g id="amber-code" opacity="0"><path d="M-14-11h-6v6h-6v5h-5v5h5v5h6v5h6v-6h-5V4h-6V1h6v-6h5ZM14-11h6v6h6v5h5v5h-5v5h-6v5h-6v-6h5V4h6V1h-6v-6h-5ZM3-14h6v8H6v8H2v8h-3v7h-7V8h4V0h3v-7h4Z" fill="#ffda6b" stroke="#142841" stroke-width="6" paint-order="stroke"/></g></g>
+<g id="amber-shot"><g id="amber-bit" opacity="0"><g opacity=".18"><path fill="#ffda6b" d="M-17 -17h34v34h-34Z"/></g><path fill="#a6550d" d="M-11 -11h22v22h-22Z"/><path fill="#ffda6b" d="M-8 -8h16v16h-16Z"/><path fill="#fffefa" d="M-5 -5h10v10h-10Z"/></g><g id="amber-review" opacity="0"><path fill="#142338" d="M-46-36H46V-30H52V30H46V36H-46V30H-52V-30H-46Z"/><path fill="#ffda6b" d="M-43-32H43V-26H48V26H43V32H-43V26H-48V-26H-43Z"/><path fill="#15253a" d="M-41-28H41V-23H44V23H41V28H-41V23H-44V-23H-41Z"/><path fill="#ffda6b" d="M-37-22h11v6h-11ZM-22-22h21v6h-21Z"/><path fill="#7794af" d="M4-22h9v6H4Z"/><path fill="#482c3f" d="M-40-10H40V5H-40Z"/><path fill="#ff9893" d="M-36-5h12v5h-12ZM-16-5h26v5h-26ZM15-5h17v5H15Z"/><path fill="#124541" d="M-40 8H40V24H-40Z"/><path fill="#7effbf" d="M-36 14h4v-4h5v4h4v5h-4v4h-5v-4h-4ZM-16 14h16v5h-16ZM6 14h25v5H6Z"/><g id="amber-approved" opacity="0"><path fill="#7effbf" d="M21-21h5v4h4v-5h5v-5h5v7h-4v5h-5v4h-6v-4h-4Z"/></g></g></g>
 <g id="blue-trail-4"><path opacity="0" fill="#0a79ae" d="M-2.5 -2.5h5v5h-5Z"/></g>
 <g id="blue-trail-3"><path opacity="0" fill="#10c9ff" d="M-3.5 -3.5h7v7h-7Z"/></g>
 <g id="blue-trail-2"><path opacity="0" fill="#74f5ff" d="M-4.5 -4.5h9v9h-9Z"/></g>
 <g id="blue-trail-1"><path opacity="0" fill="#fffefa" d="M-5.5 -5.5h11v11h-11Z"/></g>
-<g id="blue-shot"><g id="blue-bit" opacity="0"><g opacity=".18"><path fill="#74f5ff" d="M-17 -17h34v34h-34Z"/></g><path fill="#0a79ae" d="M-11 -11h22v22h-22Z"/><path fill="#74f5ff" d="M-8 -8h16v16h-16Z"/><path fill="#fffefa" d="M-5 -5h10v10h-10Z"/></g><g id="blue-code" opacity="0"><path d="M-14-11h-6v6h-6v5h-5v5h5v5h6v5h6v-6h-5V4h-6V1h6v-6h5ZM14-11h6v6h6v5h5v5h-5v5h-6v5h-6v-6h5V4h6V1h-6v-6h-5ZM3-14h6v8H6v8H2v8h-3v7h-7V8h4V0h3v-7h4Z" fill="#74f5ff" stroke="#142841" stroke-width="6" paint-order="stroke"/></g></g>
+<g id="blue-shot"><g id="blue-bit" opacity="0"><g opacity=".18"><path fill="#74f5ff" d="M-17 -17h34v34h-34Z"/></g><path fill="#0a79ae" d="M-11 -11h22v22h-22Z"/><path fill="#74f5ff" d="M-8 -8h16v16h-16Z"/><path fill="#fffefa" d="M-5 -5h10v10h-10Z"/></g><g id="blue-review" opacity="0"><path fill="#142338" d="M-46-36H46V-30H52V30H46V36H-46V30H-52V-30H-46Z"/><path fill="#74f5ff" d="M-43-32H43V-26H48V26H43V32H-43V26H-48V-26H-43Z"/><path fill="#15253a" d="M-41-28H41V-23H44V23H41V28H-41V23H-44V-23H-41Z"/><path fill="#74f5ff" d="M-37-22h11v6h-11ZM-22-22h21v6h-21Z"/><path fill="#7794af" d="M4-22h9v6H4Z"/><path fill="#482c3f" d="M-40-10H40V5H-40Z"/><path fill="#ff9893" d="M-36-5h12v5h-12ZM-16-5h14v5h-14ZM3-5h23v5H3Z"/><path fill="#124541" d="M-40 8H40V24H-40Z"/><path fill="#7effbf" d="M-36 14h4v-4h5v4h4v5h-4v4h-5v-4h-4ZM-16 14h36v5h-36Z"/><g id="blue-approved" opacity="0"><path fill="#7effbf" d="M21-21h5v4h4v-5h5v-5h5v7h-4v5h-5v4h-6v-4h-4Z"/></g></g></g>
 </g>
 <g id="light-transfer"><g id="trail-7"  opacity="0" transform="translate(69 242)"><path fill="#55c9df" d="M-2.5 -2.5h5v5h-5Z"/></g>
 <g id="trail-6"  opacity="0" transform="translate(69 239)"><path fill="#7edffd" d="M-2.5 -2.5h5v5h-5Z"/></g>
