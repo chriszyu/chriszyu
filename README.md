@@ -33,3 +33,18 @@ Finds the shared thread behind seemingly unrelated things.
 Builds a culture where people help each other grow.
 
 </details>
+
+## Chris Yu
+
+Product designer and design engineer. I build design tools, AI agent skills and interactive experiments that make complex work easier to understand.
+
+[Portfolio and writing](https://www.chriszyu.com/)
+
+### Public projects
+
+- [Visual Taxonomy](https://github.com/chriszyu/visual-taxonomy) — machine-readable visual storytelling techniques and an interactive design reference graph.
+- [Design Storytelling](https://github.com/chriszyu/design-storytelling) — an AI agent skill for structuring, critiquing and rehearsing product design stories.
+- [UX Redesign Video Skill](https://github.com/chriszyu/ux-redesign-video-skill) — turn before-and-after UI states into animated redesign videos.
+- [Career Dashboard](https://github.com/chriszyu/career-dashboard) — a local-first career CRM and application tracker.
+
+[Storytelling for UX Designers](https://www.chriszyu.com/writing/storytelling-for-ux-designers) · [Repository discoverability standard](docs/repository-discoverability.md)
